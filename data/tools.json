@@ -47,5 +47,21 @@
       "production"
     ],
     "desc": "Estimate how many eggs your flock will lay each week."
+  },
+  {
+    "label": "Coop Care Checklist",
+    "url": "/chicken-coop-care-checklist/",
+    "icon": "✅",
+    "match": [
+      "coop",
+      "clean",
+      "bedding",
+      "mites",
+      "lice",
+      "predator",
+      "water",
+      "winter"
+    ],
+    "desc": "Daily to seasonal coop chores in one list, with a free printable PDF."
   }
 ]

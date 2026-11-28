@@ -1,0 +1,132 @@
+{
+ "title": "Official tools and next steps",
+ "intro": "Free official sites where you can check your own situation:",
+ "items": [
+  {
+   "name": "Defend the Flock biosecurity (USDA APHIS)",
+   "url": "https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock",
+   "note": "Free checklists to keep disease out of a backyard flock.",
+   "match": [
+    "disease",
+    "biosecurity",
+    "quarantine",
+    "sick",
+    "new birds",
+    "wild bird",
+    "predator"
+   ],
+   "default": true
+  },
+  {
+   "name": "Avian influenza and reporting sick birds (USDA APHIS)",
+   "url": "https://www.aphis.usda.gov/livestock-poultry-disease/avian/avian-influenza",
+   "note": "Current bird flu status and how to report sudden deaths in your flock.",
+   "match": [
+    "bird flu",
+    "avian",
+    "influenza",
+    "h5n1",
+    "sudden death",
+    "sick",
+    "dying"
+   ]
+  },
+  {
+   "name": "Backyard poultry and Salmonella (CDC)",
+   "url": "https://www.cdc.gov/healthy-pets/about/backyard-poultry.html",
+   "note": "How to handle chicks and hens without getting sick.",
+   "match": [
+    "chicks",
+    "baby chick",
+    "salmonella",
+    "kids",
+    "children",
+    "handling",
+    "cuddl",
+    "indoor"
+   ],
+   "default": true
+  },
+  {
+   "name": "Egg safety basics (FDA)",
+   "url": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+   "note": "Storing, washing and cooking eggs safely.",
+   "match": [
+    "egg safety",
+    "wash",
+    "storage",
+    "store eggs",
+    "fresh eggs",
+    "sell",
+    "eating eggs",
+    "refrigerat",
+    "raw egg",
+    "salmonella"
+   ]
+  },
+  {
+   "name": "National Poultry Improvement Plan",
+   "url": "https://www.poultryimprovement.org/",
+   "note": "Find NPIP-certified hatcheries and flocks tested for disease.",
+   "match": [
+    "breed",
+    "hatchery",
+    "buy",
+    "chicks",
+    "sell",
+    "hatch",
+    "npip"
+   ]
+  },
+  {
+   "name": "Search your city's code (Municode)",
+   "url": "https://library.municode.com/",
+   "note": "Read your local rules on backyard chickens, roosters and coop setbacks.",
+   "match": [
+    "legal",
+    "law",
+    "ordinance",
+    "city",
+    "local",
+    "neighbor",
+    "rooster",
+    "how many chickens",
+    "allowed",
+    "zoning"
+   ]
+  },
+  {
+   "name": "Poultry diseases (Merck Veterinary Manual)",
+   "url": "https://www.merckvetmanual.com/poultry",
+   "note": "Veterinary reference for poultry diseases, parasites and treatment.",
+   "match": [
+    "disease",
+    "parasite",
+    "mite",
+    "lice",
+    "worm",
+    "treatment",
+    "symptom",
+    "respiratory",
+    "egg binding",
+    "bumblefoot"
+   ]
+  },
+  {
+   "name": "Find your Cooperative Extension office",
+   "url": "https://extension.org/find-cooperative-extension-in-your-state/",
+   "note": "Your state university's free poultry guides and local experts.",
+   "match": [
+    "coop",
+    "feed",
+    "feeding",
+    "winter",
+    "breed",
+    "beginner",
+    "basics",
+    "local"
+   ],
+   "default": true
+  }
+ ]
+}

@@ -1,1 +1,771 @@
-{"products":[{"asin":"B0BZ3Z2STW","title":"VEVOR Large Metal Walk-In Chicken Coop 9.8x6.5 ft","desc":"Heavy-duty metal walk-in coop with waterproof cover and dome roof for flocks of 6 to 10 chickens.","tags":["chicken coop","backyard chickens","hen house","flock housing"]},{"asin":"B0DDT3BM2W","title":"Outdoor Wooden Chicken Coop for 2-4 Chickens","desc":"80-inch wooden hen house with waterproof asphalt roof, ramp, nesting box, and wire fence run.","tags":["chicken coop","small flock","nesting box","backyard chickens"]},{"asin":"B0GJ37H24Q","title":"Automatic Chicken Waterer and Feeder Set","desc":"Float-valve 3-gallon automatic waterer with elevated dispenser keeps water clean and always filled.","tags":["chicken waterer","automatic feeder","poultry supplies","backyard chickens"]},{"asin":"B072268L9T","title":"6-Egg Paper Pulp Cartons 50-Pack","desc":"Biodegradable paper pulp egg cartons for storing, selling, or gifting fresh eggs from your backyard flock.","tags":["egg cartons","backyard eggs","chicken keeper","selling eggs"]},{"asin":"B0GHCDKHJM","title":"Fvlotrik 3-Gallon Automatic Chicken Waterer","desc":"Float-controlled chicken watering system with 2.75-inch cups and 60-inch hose for hands-free hydration.","tags":["chicken waterer","automatic watering","poultry water","backyard flock"]},{"asin":"B00002ND64","title":"Kidde Multi-Purpose Fire Extinguisher","desc":"1A:10-B:C rated fire extinguisher,  essential safety equipment for any backyard homestead.","tags":["homestead safety","fire safety","chicken keeper","farm safety"]}]}
+{
+  "products": [
+    {
+      "asin": "B0BZ3Z2STW",
+      "title": "VEVOR Large Metal Walk-In Chicken Coop 9.8x6.5 ft",
+      "desc": "Heavy-duty metal walk-in coop with waterproof cover and dome roof for flocks of 6 to 10 chickens.",
+      "tags": [
+        "chicken coop",
+        "backyard chickens",
+        "hen house",
+        "flock housing"
+      ]
+    },
+    {
+      "asin": "B0DDT3BM2W",
+      "title": "Outdoor Wooden Chicken Coop for 2-4 Chickens",
+      "desc": "80-inch wooden hen house with waterproof asphalt roof, ramp, nesting box, and wire fence run.",
+      "tags": [
+        "chicken coop",
+        "small flock",
+        "nesting box",
+        "backyard chickens"
+      ]
+    },
+    {
+      "asin": "B0GJ37H24Q",
+      "title": "Automatic Chicken Waterer and Feeder Set",
+      "desc": "Float-valve 3-gallon automatic waterer with elevated dispenser keeps water clean and always filled.",
+      "tags": [
+        "chicken waterer",
+        "automatic feeder",
+        "poultry supplies",
+        "backyard chickens"
+      ]
+    },
+    {
+      "asin": "B072268L9T",
+      "title": "6-Egg Paper Pulp Cartons 50-Pack",
+      "desc": "Biodegradable paper pulp egg cartons for storing, selling, or gifting fresh eggs from your backyard flock.",
+      "tags": [
+        "egg cartons",
+        "backyard eggs",
+        "chicken keeper",
+        "selling eggs"
+      ]
+    },
+    {
+      "asin": "B0GHCDKHJM",
+      "title": "Fvlotrik 3-Gallon Automatic Chicken Waterer",
+      "desc": "Float-controlled chicken watering system with 2.75-inch cups and 60-inch hose for hands-free hydration.",
+      "tags": [
+        "chicken waterer",
+        "automatic watering",
+        "poultry water",
+        "backyard flock"
+      ]
+    },
+    {
+      "asin": "B00002ND64",
+      "title": "Kidde Multi-Purpose Fire Extinguisher",
+      "desc": "1A:10-B:C rated fire extinguisher,  essential safety equipment for any backyard homestead.",
+      "tags": [
+        "homestead safety",
+        "fire safety",
+        "chicken keeper",
+        "farm safety"
+      ]
+    },
+    {
+      "query": "chicken coop nesting boxes",
+      "title": "Wooden Chicken Nesting Box",
+      "desc": "Enclosed nesting box for hens to lay eggs in coop.",
+      "tags": [
+        "coop",
+        "nesting",
+        "eggs"
+      ]
+    },
+    {
+      "query": "chicken feed storage container",
+      "title": "Galvanized Metal Feed Storage Bin",
+      "desc": "Sealed container for storing dry chicken feed.",
+      "tags": [
+        "feed",
+        "coop"
+      ]
+    },
+    {
+      "query": "chicken waterer bell drinker",
+      "title": "Bell Chicken Waterer",
+      "desc": "Simple waterer attachment for chicken coops.",
+      "tags": [
+        "chickens",
+        "coop"
+      ]
+    },
+    {
+      "query": "chicken roost bar perch",
+      "title": "Wooden Chicken Roost Bar",
+      "desc": "Perch for chickens to sleep on in coop.",
+      "tags": [
+        "coop",
+        "chickens"
+      ]
+    },
+    {
+      "query": "heated chicken waterer winter",
+      "title": "Heated Chicken Waterer",
+      "desc": "Electric waterer that prevents freezing in winter.",
+      "tags": [
+        "winter",
+        "chickens"
+      ]
+    },
+    {
+      "query": "chicken coop predator lock",
+      "title": "Automatic Coop Door Opener",
+      "desc": "Opens and closes coop door to protect chickens.",
+      "tags": [
+        "coop",
+        "chickens"
+      ]
+    },
+    {
+      "query": "chick heat lamp brooder",
+      "title": "Heat Lamp for Chicks",
+      "desc": "Heating lamp for raising baby chicks indoors.",
+      "tags": [
+        "chicks",
+        "heat"
+      ]
+    },
+    {
+      "query": "chicken egg incubator automatic",
+      "title": "Automatic Egg Incubator",
+      "desc": "Device for hatching eggs with automatic turning.",
+      "tags": [
+        "incubator",
+        "eggs"
+      ]
+    },
+    {
+      "query": "chicken fencing poultry netting",
+      "title": "Poultry Netting Fencing",
+      "desc": "Lightweight fencing to contain and protect chickens.",
+      "tags": [
+        "fence",
+        "chickens"
+      ]
+    },
+    {
+      "query": "chick starter feed crumbles",
+      "title": "Chick Starter Feed Crumbles",
+      "desc": "Specialized feed formulated for baby chicks.",
+      "tags": [
+        "chicks",
+        "feed",
+        "starter"
+      ]
+    },
+    {
+      "query": "chicken coop thermometer",
+      "title": "Digital Coop Thermometer",
+      "desc": "Thermometer to monitor temperature inside coop.",
+      "tags": [
+        "coop",
+        "winter"
+      ]
+    },
+    {
+      "query": "chicken first aid kit",
+      "title": "Poultry First Aid Supplies",
+      "desc": "Medical supplies for treating common chicken injuries.",
+      "tags": [
+        "chickens",
+        "flock"
+      ]
+    },
+    {
+      "query": "laying hen pellet feed",
+      "title": "Layer Hen Pellet Feed",
+      "desc": "Balanced feed designed for egg-laying hens.",
+      "tags": [
+        "laying",
+        "feed"
+      ]
+    },
+    {
+      "query": "chicken coop bedding material",
+      "title": "Pine Shavings Chicken Bedding",
+      "desc": "Absorbent bedding for chicken coop floors.",
+      "tags": [
+        "coop",
+        "chickens"
+      ]
+    },
+    {
+      "query": "chicken waterer nipple drinker",
+      "title": "Chicken Nipple Drinker",
+      "desc": "Individual drinking nipple for chicken waterers.",
+      "tags": [
+        "chickens",
+        "coop"
+      ]
+    },
+    {
+      "query": "broody hen isolation cage",
+      "title": "Broody Hen Isolation Box",
+      "desc": "Cage to isolate broody hens during breeding.",
+      "tags": [
+        "broody",
+        "coop"
+      ]
+    },
+    {
+      "query": "chicken feeder treadle anti-waste",
+      "title": "Treadle Chicken Feeder",
+      "desc": "Feeder that opens when chickens step on pedal.",
+      "tags": [
+        "feed",
+        "coop"
+      ]
+    },
+    {
+      "query": "egg collection basket farm",
+      "title": "Woven Egg Collection Basket",
+      "desc": "Basket for gathering and collecting eggs daily.",
+      "tags": [
+        "eggs",
+        "production"
+      ]
+    },
+    {
+      "query": "chicken breed identification guide",
+      "title": "Chicken Breeds Reference Book",
+      "desc": "Guide identifying common chicken breeds and characteristics.",
+      "tags": [
+        "breeds",
+        "chickens"
+      ]
+    },
+    {
+      "query": "run chicken coop mobile",
+      "title": "Mobile Chicken Run Coop",
+      "desc": "Portable coop for moving chickens around yard.",
+      "tags": [
+        "coop",
+        "backyard"
+      ]
+    },
+    {
+      "query": "chicken waterer upgrade kit",
+      "title": "Waterer Upgrade Bracket Set",
+      "desc": "Hardware kit for mounting waterers in coop.",
+      "tags": [
+        "coop",
+        "chickens"
+      ]
+    },
+    {
+      "query": "chicken door hinge latch",
+      "title": "Heavy-Duty Coop Door Hinge",
+      "desc": "Durable hinge for chicken coop access doors.",
+      "tags": [
+        "coop",
+        "chickens"
+      ]
+    },
+    {
+      "query": "chick quarantine brooder box",
+      "title": "Chick Quarantine Brooder",
+      "desc": "Separate brooder for isolating new chicks.",
+      "tags": [
+        "quarantine",
+        "chicks"
+      ]
+    },
+    {
+      "query": "chicken treat seed ball",
+      "title": "Millet Seed Treat Ball",
+      "desc": "Hanging treat toy for enriching chicken activity.",
+      "tags": [
+        "chickens",
+        "backyard"
+      ]
+    },
+    {
+      "query": "chicken coop predator protection",
+      "title": "Coop Hardware Cloth Kit",
+      "desc": "Metal mesh for securing coop against predators.",
+      "tags": [
+        "coop",
+        "chickens"
+      ]
+    },
+    {
+      "query": "chick grit and oyster shell",
+      "title": "Poultry Grit Oyster Shell Mix",
+      "desc": "Essential minerals for chick digestion and shells.",
+      "tags": [
+        "chicks",
+        "shell"
+      ]
+    },
+    {
+      "query": "chicken rooster crow collar",
+      "title": "Rooster Crow Collar",
+      "desc": "Collar to reduce rooster noise levels.",
+      "tags": [
+        "rooster",
+        "chickens"
+      ]
+    },
+    {
+      "query": "laying box ceramic nest egg",
+      "title": "Ceramic Nest Eggs",
+      "desc": "Fake eggs to encourage hens to lay in boxes.",
+      "tags": [
+        "nesting",
+        "laying"
+      ]
+    },
+    {
+      "query": "chicken coop tarp cover",
+      "title": "Weather-Resistant Coop Tarp",
+      "desc": "Protective cover for chicken coop roof.",
+      "tags": [
+        "coop",
+        "winter"
+      ]
+    },
+    {
+      "query": "chick heat pad brooder base",
+      "title": "Chick Heat Pad",
+      "desc": "Warm mat for brooding chicks safely.",
+      "tags": [
+        "chicks",
+        "heat"
+      ]
+    },
+    {
+      "query": "egg handling and storage carton",
+      "title": "Reusable Egg Storage Container",
+      "desc": "Container for storing and organizing farm eggs.",
+      "tags": [
+        "eggs"
+      ]
+    },
+    {
+      "query": "chicken antibiotics and medications",
+      "title": "Poultry Electrolyte Solution",
+      "desc": "Electrolyte drink for supporting chicken hydration.",
+      "tags": [
+        "flock",
+        "disease"
+      ]
+    },
+    {
+      "query": "rooster nesting box divider",
+      "title": "Nesting Box Divider Insert",
+      "desc": "Separates nesting boxes for individual hens.",
+      "tags": [
+        "nesting",
+        "coop"
+      ]
+    },
+    {
+      "query": "chicken garden pest control",
+      "title": "Chicken Garden Fencing Kit",
+      "desc": "Fencing to contain chickens in garden areas.",
+      "tags": [
+        "fence",
+        "garden"
+      ]
+    },
+    {
+      "query": "pullet starter grower feed",
+      "title": "Pullet Grower Feed",
+      "desc": "Transitional feed for young developing chickens.",
+      "tags": [
+        "feed",
+        "starter"
+      ]
+    },
+    {
+      "query": "chicken coop ventilation fan",
+      "title": "Coop Ventilation Fan",
+      "desc": "Fan for improving air circulation in coop.",
+      "tags": [
+        "coop",
+        "chickens"
+      ]
+    },
+    {
+      "query": "chick waterer cup drinker",
+      "title": "Chick Cup Waterer",
+      "desc": "Small waterer designed for baby chicks.",
+      "tags": [
+        "chicks",
+        "chickens"
+      ]
+    },
+    {
+      "query": "chicken flock health monitor",
+      "title": "Chicken Health Observation Log",
+      "desc": "Journal for tracking flock health records.",
+      "tags": [
+        "flock",
+        "disease"
+      ]
+    },
+    {
+      "query": "broody hen breaking supplies",
+      "title": "Broody Cage Break Kit",
+      "desc": "Equipment for helping stop broody behavior.",
+      "tags": [
+        "broody",
+        "chickens"
+      ]
+    },
+    {
+      "query": "egg cleaning brush set",
+      "title": "Egg Cleaning Brush Set",
+      "desc": "Soft brushes for cleaning farm eggs.",
+      "tags": [
+        "eggs",
+        "production"
+      ]
+    },
+    {
+      "query": "chicken winterization bedding",
+      "title": "Deep Litter Winter Bedding",
+      "desc": "Heavy bedding for winter coop insulation.",
+      "tags": [
+        "winter",
+        "coop"
+      ]
+    },
+    {
+      "query": "rooster behavior training guide",
+      "title": "Raising Roosters Book",
+      "desc": "Guide for managing rooster behavior safely.",
+      "tags": [
+        "rooster",
+        "raising"
+      ]
+    },
+    {
+      "query": "laying nest box privacy",
+      "title": "Privacy Flap Nesting Box",
+      "desc": "Covered nesting box for hen privacy.",
+      "tags": [
+        "nesting",
+        "laying"
+      ]
+    },
+    {
+      "query": "chick imprinting and socialization",
+      "title": "Chick Socialization Toy Balls",
+      "desc": "Toys for socializing and enriching chicks.",
+      "tags": [
+        "chicks",
+        "baby"
+      ]
+    },
+    {
+      "query": "chicken coop predator lock system",
+      "title": "Coop Locking Mechanism",
+      "desc": "Latch system for securing coop against predators.",
+      "tags": [
+        "coop",
+        "chickens"
+      ]
+    },
+    {
+      "query": "feeders and drinkers maintenance",
+      "title": "Feeder and Waterer Cleaning Kit",
+      "desc": "Brushes for cleaning chicken feeders regularly.",
+      "tags": [
+        "feed",
+        "coop"
+      ]
+    },
+    {
+      "query": "chicken escape run prevention",
+      "title": "Chicken Run Roof Cover",
+      "desc": "Cover for containment run preventing escapes.",
+      "tags": [
+        "fence",
+        "chickens"
+      ]
+    },
+    {
+      "query": "coop bedding compost bin",
+      "title": "Poultry Bedding Compost Bin",
+      "desc": "Bin for composting used chicken coop bedding.",
+      "tags": [
+        "coop",
+        "garden"
+      ]
+    },
+    {
+      "query": "chicken coop rain gutter",
+      "title": "Coop Drainage Gutter System",
+      "desc": "Gutter to manage water drainage in coop.",
+      "tags": [
+        "coop",
+        "winter"
+      ]
+    },
+    {
+      "query": "broody hen incubation temperature",
+      "title": "Incubation Temperature Monitor",
+      "desc": "Device for monitoring egg incubation temps.",
+      "tags": [
+        "broody",
+        "incubator"
+      ]
+    },
+    {
+      "query": "chicken flock introduction gate",
+      "title": "Flock Introduction Barrier Panel",
+      "desc": "Panel for safely introducing new chickens.",
+      "tags": [
+        "flocks",
+        "chickens"
+      ]
+    },
+    {
+      "query": "egg carton labeling sticker set",
+      "title": "Egg Carton Labels",
+      "desc": "Stickers for dating and labeling eggs.",
+      "tags": [
+        "eggs",
+        "boxes"
+      ]
+    },
+    {
+      "query": "chicken pecking order management",
+      "title": "Pecking Reduction Glasses",
+      "desc": "Red-tinted glasses to reduce aggressive pecking.",
+      "tags": [
+        "pecking",
+        "chickens"
+      ]
+    },
+    {
+      "query": "disease prevention disinfectant spray",
+      "title": "Poultry Coop Disinfectant",
+      "desc": "Sanitizer for preventing disease in coops.",
+      "tags": [
+        "disease",
+        "coop"
+      ]
+    },
+    {
+      "query": "rooster containment portable run",
+      "title": "Rooster Portable Enclosure",
+      "desc": "Mobile pen for separating roosters temporarily.",
+      "tags": [
+        "rooster",
+        "coop"
+      ]
+    },
+    {
+      "query": "laying box straw nest padding",
+      "title": "Nesting Box Straw Padding",
+      "desc": "Soft straw for lining laying boxes.",
+      "tags": [
+        "nesting",
+        "coop"
+      ]
+    },
+    {
+      "query": "chicken waterer frost prevention",
+      "title": "Waterer Heater Ring",
+      "desc": "Heater element preventing waterer freezing.",
+      "tags": [
+        "winter",
+        "chickens"
+      ]
+    },
+    {
+      "query": "chick starter kit essentials",
+      "title": "Complete Chick Starter Kit",
+      "desc": "Bundle with brooder basics for baby chicks.",
+      "tags": [
+        "chicks",
+        "starter"
+      ]
+    },
+    {
+      "query": "chicken coop secure latch bolt",
+      "title": "Heavy Duty Coop Door Bolt",
+      "desc": "Secure bolt latch for coop doors.",
+      "tags": [
+        "coop",
+        "chickens"
+      ]
+    },
+    {
+      "query": "laying productivity boost food",
+      "title": "Layer Crumble Feed",
+      "desc": "Nutrient-rich feed formulation for layers.",
+      "tags": [
+        "laying",
+        "feed"
+      ]
+    },
+    {
+      "query": "egg washable collection basket",
+      "title": "Mesh Egg Collection Basket",
+      "desc": "Washable basket for daily egg gathering.",
+      "tags": [
+        "eggs",
+        "production"
+      ]
+    },
+    {
+      "query": "broody hen breaking kit supplies",
+      "title": "Broody Breaking Isolation Pen",
+      "desc": "Pen designed for breaking broody behavior.",
+      "tags": [
+        "broody",
+        "coop"
+      ]
+    },
+    {
+      "query": "chicken flock record keeping forms",
+      "title": "Flock Management Record Book",
+      "desc": "Journal for recording flock performance data.",
+      "tags": [
+        "flock",
+        "production"
+      ]
+    },
+    {
+      "query": "chick heat source lamp watt",
+      "title": "Adjustable Heat Lamp Fixture",
+      "desc": "Adjustable lamp fixture for chick heat.",
+      "tags": [
+        "chicks",
+        "heat"
+      ]
+    },
+    {
+      "query": "chicken feed bulk storage silo",
+      "title": "Large Feed Storage Silo",
+      "desc": "Large capacity storage container for bulk feed.",
+      "tags": [
+        "feed"
+      ]
+    },
+    {
+      "query": "coop pest control netting",
+      "title": "Anti-Pest Coop Netting",
+      "desc": "Fine netting to exclude insects from coop.",
+      "tags": [
+        "coop",
+        "chickens"
+      ]
+    },
+    {
+      "query": "chicken medicine cabinet kit",
+      "title": "Poultry Medicine Cabinet",
+      "desc": "Kit containing common chicken medications.",
+      "tags": [
+        "disease",
+        "flock"
+      ]
+    },
+    {
+      "query": "chick paper towel brooder flooring",
+      "title": "Brooder Paper Towel Rolls",
+      "desc": "Paper towels for temporary chick bedding.",
+      "tags": [
+        "chicks",
+        "broody"
+      ]
+    },
+    {
+      "query": "chicken escape proof fence",
+      "title": "Escape-Proof Poultry Fence",
+      "desc": "High fence preventing chicken escape.",
+      "tags": [
+        "fence",
+        "chickens"
+      ]
+    },
+    {
+      "query": "egg incubator humidity controller",
+      "title": "Incubator Humidity Control System",
+      "desc": "Device for maintaining incubator humidity levels.",
+      "tags": [
+        "incubator",
+        "eggs"
+      ]
+    },
+    {
+      "query": "rooster crow deterrent sound device",
+      "title": "Rooster Noise Reduction Device",
+      "desc": "Device for minimizing rooster noise.",
+      "tags": [
+        "rooster",
+        "city"
+      ]
+    },
+    {
+      "query": "laying box interior lighting",
+      "title": "Nesting Box LED Light",
+      "desc": "Light to encourage laying in boxes.",
+      "tags": [
+        "nesting",
+        "laying"
+      ]
+    },
+    {
+      "query": "chicken waterer cleaning wire brush",
+      "title": "Waterer Cleaning Brush",
+      "desc": "Brush for scrubbing inside waterers.",
+      "tags": [
+        "coop",
+        "chickens"
+      ]
+    },
+    {
+      "query": "chick temperature control thermometer",
+      "title": "Brooder Thermometer Gauge",
+      "desc": "Temperature gauge for monitoring chick heat.",
+      "tags": [
+        "chicks",
+        "heat"
+      ]
+    },
+    {
+      "query": "chicken flock size planning worksheet",
+      "title": "Flock Planning Calculator",
+      "desc": "Tool for determining appropriate flock size.",
+      "tags": [
+        "flocks",
+        "beginners"
+      ]
+    },
+    {
+      "query": "chicken backyard shade structure",
+      "title": "Portable Chicken Shade Canopy",
+      "desc": "Canopy for providing chickens yard shade.",
+      "tags": [
+        "backyard",
+        "chickens"
+      ]
+    },
+    {
+      "query": "egg handling transport cooler",
+      "title": "Insulated Egg Transport Cooler",
+      "desc": "Cooler for transporting eggs safely.",
+      "tags": [
+        "eggs"
+      ]
+    },
+    {
+      "query": "chicken waterer upgrade platform stand",
+      "title": "Waterer Platform Stand",
+      "desc": "Elevated stand for holding waterers.",
+      "tags": [
+        "coop",
+        "chickens"
+      ]
+    }
+  ]
+}

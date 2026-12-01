@@ -32,7 +32,7 @@ Here's what I tell people: avian influenza is genuinely serious, and a lot of th
 
 ## What You're Actually Dealing With
 
-Highly pathogenic avian influenza, the strain that's been circulating in North America with alarming persistence, doesn't behave the way a lot of backyard keepers expect it to. It's not like a respiratory illness that creeps through your flock over two weeks. High-path HPAI can kill a bird within 24 to 48 hours of symptoms appearing, and sometimes birds die before you notice anything wrong at all. Sudden, unexplained death in multiple birds is often the first sign.
+Highly pathogenic avian influenza, the strain that's been circulating in North America with alarming persistence, doesn't behave the way a lot of backyard keepers expect it to. It's not like a respiratory illness that creeps through your flock over two weeks. High-path HPAI can kill a bird within 24 to 48 hours of symptoms appearing, and sometimes birds die before you notice anything wrong at all. Sudden, unexplained death in multiple birds is often the first sign. To see how many backyard flocks in your state have had confirmed cases, check our [bird flu tracker by state](/bird-flu-backyard-flocks-by-state/), updated weekly from USDA data.
 
 The virus spreads primarily through wild waterfowl, which are often asymptomatic carriers. Ducks and geese can carry HPAI without showing a single symptom and shed the virus in their droppings. If a wild mallard walks through your run, wades in a puddle near your birds' water source, or flies overhead and deposits droppings, the exposure risk is real.
 

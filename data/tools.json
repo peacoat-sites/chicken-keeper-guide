@@ -63,5 +63,19 @@
       "winter"
     ],
     "desc": "Daily to seasonal coop chores in one list, with a free printable PDF."
+  },
+  {
+    "label": "Bird Flu Tracker by State",
+    "url": "/bird-flu-backyard-flocks-by-state/",
+    "icon": "📊",
+    "match": [
+      "bird flu",
+      "avian",
+      "hpai",
+      "h5n1",
+      "biosecurity",
+      "sick"
+    ],
+    "desc": "Confirmed bird flu cases in backyard and commercial flocks in your state."
   }
 ]

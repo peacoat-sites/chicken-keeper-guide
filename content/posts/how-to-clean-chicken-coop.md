@@ -59,7 +59,7 @@ Getting set up before you open that coop door makes the whole job faster and les
 - Garden hose or pressure washer if the coop can handle it
 
 **Fresh supplies:**
-- [Pine shavings](/pine-shavings-vs-straw-for-chickens/) (avoid cedar, which has aromatic oils that irritate respiratory tracts)
+- Pine shavings (avoid cedar, which has aromatic oils that irritate respiratory tracts)
 - Food-grade diatomaceous earth (optional but useful for mite prevention)
 - Fresh nesting box material, like these [Precision Pet nesting pads](https://www.amazon.com/s?k=chicken+nesting+box+pads) that are easy to swap out
 

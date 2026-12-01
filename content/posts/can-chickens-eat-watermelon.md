@@ -3,7 +3,7 @@ title: "Can Chickens Eat Watermelon? 96% Safe and Refreshing"
 date: 2026-07-15T07:22:49.772188+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Learn whether chickens can safely eat watermelon, nutritional benefits, and how to serve it properly to your flock."
 image: "/img/heroes/5216248.jpg"
 categories: ["Can Chickens Eat"]

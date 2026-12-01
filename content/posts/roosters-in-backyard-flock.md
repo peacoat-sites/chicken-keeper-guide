@@ -47,7 +47,7 @@ There's also a flock cohesion angle. A rooster breaks up hen squabbles, calls he
 
 What you don't need a rooster for: keeping hens from being "bored," making eggs taste better, or convincing hens to use their nesting boxes. Those myths circulate endlessly and none of them hold water.
 
-Before any of this matters, [check your local ordinances](/rooster-laws-backyard-chickens/). Many suburban municipalities ban roosters outright, and a surprising number of rural zoning codes have noise restrictions that apply. Get that answer first.
+Before any of this matters, check your local ordinances. Many suburban municipalities ban roosters outright, and a surprising number of rural zoning codes have noise restrictions that apply. Get that answer first.
 
 ## Breed Selection Is Where Most People Go Wrong
 

@@ -57,7 +57,7 @@ They're not particularly flighty. They rarely try to escape a fenced run, and th
 | Size (Hen) | 7-8 lbs | Smaller | Medium |
 | Size (Rooster) | ~10 lbs | Smaller | Medium |
 
-Orpingtons are classified as [dual-purpose birds](/dual-purpose-chicken-breeds/), but let's be honest: if you're keeping them primarily for eggs, you're accepting a trade-off. A healthy Buff Orpington hen will lay somewhere between 150 and 200 large, light brown eggs per year. Compare that to a production Leghorn pushing 280 to 300 eggs annually, and you can see the gap clearly.
+Orpingtons are classified as dual-purpose birds, but let's be honest: if you're keeping them primarily for eggs, you're accepting a trade-off. A healthy Buff Orpington hen will lay somewhere between 150 and 200 large, light brown eggs per year. Compare that to a production Leghorn pushing 280 to 300 eggs annually, and you can see the gap clearly.
 
 Orpingtons offer consistency in cold weather. Their heavy feathering insulates them well, and many keepers report continued laying through winter months when thinner-feathered breeds slow down significantly.
 

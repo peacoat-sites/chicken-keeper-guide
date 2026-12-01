@@ -59,7 +59,7 @@ Not all symptoms point to the same problem. Misreading them can cost you a bird.
 
 **Pale or discolored comb:** A healthy laying hen has a bright red, plump comb. Pale pink or shrunken means anemia (often from lice or mites), dehydration, or serious internal illness. Purple or blue-tinged is a respiratory emergency. Separate that bird now.
 
-**Labored breathing, open-mouth breathing, rattling sounds:** These point to respiratory infection, and the list is long: Mycoplasma gallisepticum, Infectious Bronchitis, [Newcastle Disease](/newcastle-disease-chickens/), Aspergillosis (from moldy bedding), or gapeworm. Don't assume it's minor.
+**Labored breathing, open-mouth breathing, rattling sounds:** These point to respiratory infection, and the list is long: Mycoplasma gallisepticum, Infectious Bronchitis, Newcastle Disease, Aspergillosis (from moldy bedding), or gapeworm. Don't assume it's minor.
 
 **Discharge from eyes or nostrils:** Watery eyes alone can be dust irritation. Thick, foamy, or yellow discharge alongside respiratory sounds is almost certainly bacterial or viral respiratory disease.
 

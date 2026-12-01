@@ -73,7 +73,7 @@ Leave her alone. That's most of it.
 
 Check on her once a day. Make sure she's eating and drinking. A good broody will take one break per day, usually in the morning, for 15 to 30 minutes. She'll eat, drink, poop (broody hen poop is genuinely spectacular in size and odor), and get back on the nest. If she's not getting up at all in three or four days, lift her off yourself once a day and set her in front of food and water until she eats.
 
-[Candling is optional](/candling-eggs-guide/) under a broody, but I do it once at day 7 to pull clear (infertile) eggs and once at day 14 to remove any that have quit. Use a small LED flashlight in a dark space. Fertile, developing eggs will show a distinct spiderweb of blood vessels by day 7. Infertile eggs look clear. Quitters will show a dark ring or a scrambled mess. Rotting eggs can explode if they're left too long, and the contamination can kill viable embryos nearby.
+Candling is optional under a broody, but I do it once at day 7 to pull clear (infertile) eggs and once at day 14 to remove any that have quit. Use a small LED flashlight in a dark space. Fertile, developing eggs will show a distinct spiderweb of blood vessels by day 7. Infertile eggs look clear. Quitters will show a dark ring or a scrambled mess. Rotting eggs can explode if they're left too long, and the contamination can kill viable embryos nearby.
 
 Around day 18, she'll go into "lockdown" mode on her own. She'll barely leave the nest, and you'll sometimes hear her making soft, low clucks into the eggs. The embryos can hear her at this point and are responding.
 

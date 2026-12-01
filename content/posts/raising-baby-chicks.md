@@ -57,7 +57,7 @@ Purina Flock Raiser or Medicated Chick Starter are reliable choices. Reliable, a
 
 Water is where I see more mistakes than anywhere else.
 
-Baby chicks will drown in a standard waterer if the trough is too deep. They'll also soil their water within about four minutes of it being cleaned, and wet litter leads to [pasty butt](/pasty-butt-in-chicks/), respiratory issues, and coccidiosis pressure. For the first two weeks, use a one-quart mason jar waterer (the kind with the red base) and put clean marbles or pebbles in the trough. Seriously, it works. The chicks can still drink but can't fall in.
+Baby chicks will drown in a standard waterer if the trough is too deep. They'll also soil their water within about four minutes of it being cleaned, and wet litter leads to pasty butt, respiratory issues, and coccidiosis pressure. For the first two weeks, use a one-quart mason jar waterer (the kind with the red base) and put clean marbles or pebbles in the trough. Seriously, it works. The chicks can still drink but can't fall in.
 
 For the longer term, a nipple waterer keeps litter dramatically drier. [Horizontal chicken nipple waterers on Amazon](https://www.amazon.com/s?k=horizontal+chicken+nipple+waterers) are inexpensive, about $10 for a pack of 10, and you can drill them into the bottom of a PVC pipe or a bucket. Chicks typically figure out horizontal nipples by day two or three.
 
@@ -73,7 +73,7 @@ Check for pasty butt twice daily for the first week. This is when poop dries and
 
 ## Brooder to Coop: Getting the Timing Right
 
-People ask me all the time [when chicks can go outside](/when-can-chicks-go-outside/), and the answer is genuinely "it depends." Here's my working rule: fully feathered (no more fluffy down showing, real feathers covering the body) and nighttime temps above 50°F consistently. For most breeds, that's around six to eight weeks. Cold-hardy breeds like Plymouth Rocks or Wyandottes transition more easily than Mediterranean breeds like Leghorns or Anconas, which handle cold less gracefully.
+People ask me all the time when chicks can go outside, and the answer is genuinely "it depends." Here's my working rule: fully feathered (no more fluffy down showing, real feathers covering the body) and nighttime temps above 50°F consistently. For most breeds, that's around six to eight weeks. Cold-hardy breeds like Plymouth Rocks or Wyandottes transition more easily than Mediterranean breeds like Leghorns or Anconas, which handle cold less gracefully.
 
 Don't just open the door and shove them out. Move the brooder or a heat source into the coop for a few days if temperatures are iffy. Let them get used to the space before they're expected to regulate their own temperature in it. And if you're integrating into a flock with existing adult hens, that's a whole separate conversation with its own set of landmines. Short version: wait until the chicks are close to adult size before direct contact, and expect pecking order drama for two to three weeks.
 

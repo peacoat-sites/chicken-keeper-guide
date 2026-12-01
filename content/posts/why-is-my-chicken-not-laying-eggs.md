@@ -3,7 +3,7 @@ title: "Why Is My Chicken Not Laying Eggs: Common Causes and Fixes"
 date: 2026-07-09T08:39:18.384410+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Find out exactly why your chicken stopped laying eggs and what you can do to get her back on track fast with these proven solutions."
 image: "/img/heroes/31056807.jpg"
 categories: ["health"]

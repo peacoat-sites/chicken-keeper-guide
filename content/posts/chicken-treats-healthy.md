@@ -2,7 +2,7 @@
 title: "The Best Chicken Treats Your Flock Will Actually Eat"
 date: 2026-06-12T09:11:44.271340+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover delicious and nutritious chicken treats your whole family will love. From baked bites to grilled snacks, enjoy healthy, protein-packed recipes guilt-fr"
 image: "/img/heroes/6441.jpg"
 categories: ["feeding"]

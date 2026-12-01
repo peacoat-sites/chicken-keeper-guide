@@ -70,7 +70,7 @@ Never count down from when you think they might be fine. Count from the day they
 
 Quarantine isn't passive. You're not just warehousing birds until a timer goes off. You're actively observing every day.
 
-**[Respiratory symptoms](/respiratory-illness-chickens/)** are the big ones: rattling breath, open-mouth breathing, watery eyes, nasal discharge, swollen sinuses, sneezing. Any of these warrant a call to a poultry vet, not just watchful waiting.
+**Respiratory symptoms** are the big ones: rattling breath, open-mouth breathing, watery eyes, nasal discharge, swollen sinuses, sneezing. Any of these warrant a call to a poultry vet, not just watchful waiting.
 
 **Digestive signs**: watery or bloody droppings (bloody stool in young birds is often coccidiosis), droppings that smell significantly worse than normal, dramatic weight loss.
 

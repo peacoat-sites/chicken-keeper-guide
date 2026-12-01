@@ -35,7 +35,7 @@ The core problem with most hatchery reviews is source bias. Forum posts on Backy
 
 ## What NPIP Certification Actually Tells You
 
-Every reputable hatchery will display [NPIP certification](/is-npip-certification-worth-it-for-backyard-flocks/) (National Poultry Improvement Plan), and you should verify it independently through your state's NPIP office rather than taking the hatchery's word for it. NPIP tests for Pullorum and Typhoid at minimum. Some states require additional testing for Avian Influenza or Mycoplasma. What NPIP does not tell you is anything about hatch rates, shipping practices, breed accuracy, or how the hatchery handles customer complaints.
+Every reputable hatchery will display NPIP certification (National Poultry Improvement Plan), and you should verify it independently through your state's NPIP office rather than taking the hatchery's word for it. NPIP tests for Pullorum and Typhoid at minimum. Some states require additional testing for Avian Influenza or Mycoplasma. What NPIP does not tell you is anything about hatch rates, shipping practices, breed accuracy, or how the hatchery handles customer complaints.
 
 A common misconception is that "NPIP certified" means the birds are tested clean for every disease of concern. It doesn't. If you're adding birds to an existing flock, ask specifically whether the breeding stock is tested for Mycoplasma gallisepticum (MG) and Mycoplasma synoviae (MS). Most large commercial hatcheries don't test for these routinely, and MG in particular can devastate a flock that's otherwise been disease-free.
 

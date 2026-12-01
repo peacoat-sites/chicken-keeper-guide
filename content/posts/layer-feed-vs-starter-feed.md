@@ -49,7 +49,7 @@ This is where it gets serious. The high calcium in layer feed is appropriate for
 
 Going the other direction has its own problems. If you're feeding starter to a laying hen, she's getting almost no dietary calcium. You might crack open eggs and find paper-thin shells, or she'll start laying shell-less eggs. Internally, she's depleting her own skeletal calcium, which leads to egg binding as her muscles weaken and to long-term bone fragility.
 
-There's also a flock management reality that trips up a lot of people. If you're raising chicks and adults together, or if you have pullets transitioning to lay at different times, feeding one universal ration becomes tricky. The practical solution many experienced keepers use is to offer an all-flock or flock raiser feed (typically 18-20% protein) to everyone, and then provide [free-choice oyster shell](/oyster-shell-for-chickens/) on the side. The laying hens will self-regulate and eat the oyster shell as they need it. Young birds generally won't bother with it. I've run mixed flocks this way for years and it works consistently well.
+There's also a flock management reality that trips up a lot of people. If you're raising chicks and adults together, or if you have pullets transitioning to lay at different times, feeding one universal ration becomes tricky. The practical solution many experienced keepers use is to offer an all-flock or flock raiser feed (typically 18-20% protein) to everyone, and then provide free-choice oyster shell on the side. The laying hens will self-regulate and eat the oyster shell as they need it. Young birds generally won't bother with it. I've run mixed flocks this way for years and it works consistently well.
 
 ## Starter to Layer: How and When to Transition
 
@@ -71,7 +71,7 @@ Here's a practical timeline:
 
 **Ongoing:** Layer feed with 15-17% protein and 3.5-4.5% calcium. Add free-choice oyster shell alongside the feeder regardless. Some hens need more calcium than the feed provides, especially heavy producers.
 
-This applies to standard breeds. If you're raising meat-heavy dual-purpose breeds or high-production layers, protein requirements can differ slightly. [Dual purpose chicken breeds](/dual-purpose-chicken-breeds/) sometimes benefit from staying on a higher-protein grower feed a bit longer given their heavier frame development.
+This applies to standard breeds. If you're raising meat-heavy dual-purpose breeds or high-production layers, protein requirements can differ slightly. Dual purpose chicken breeds sometimes benefit from staying on a higher-protein grower feed a bit longer given their heavier frame development.
 
 ## Choosing the Right Feed Product
 

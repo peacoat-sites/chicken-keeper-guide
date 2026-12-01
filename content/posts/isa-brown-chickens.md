@@ -68,7 +68,7 @@ There's no judgment in either approach. You just need to go in knowing.
 
 ## Temperament and Flock Dynamics
 
-Genuinely one of the nicest production birds you'll keep. ISA Browns tend to be curious, calm, and quick to bond with their keepers. They're not as lap-chicken tame as a [Silkie](/silkie-chickens/), but compared to Leghorns, which can be flighty and high-strung, ISA Browns are remarkably easy to handle. I've recommended them to people with kids specifically for this reason.
+Genuinely one of the nicest production birds you'll keep. ISA Browns tend to be curious, calm, and quick to bond with their keepers. They're not as lap-chicken tame as a Silkie, but compared to Leghorns, which can be flighty and high-strung, ISA Browns are remarkably easy to handle. I've recommended them to people with kids specifically for this reason.
 
 In a mixed flock, they hold their own without being aggressive. They're not dominant birds, so if you're mixing them with assertive breeds like Rhode Island Reds or Welsummers, keep an eye on pecking order dynamics during integration. Standard integration protocols apply: divide the coop with hardware cloth for a week or two before combining the groups.
 

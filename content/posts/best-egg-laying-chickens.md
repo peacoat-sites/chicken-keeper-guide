@@ -51,13 +51,13 @@ The White Leghorn is the gold standard of egg production in commercial settings.
 
 The Rhode Island Red is probably the most forgiving breed on this list. They lay 250 to 300 brown eggs per year, they're cold-hardy, they tolerate heat reasonably well, and their temperament is generally calm. Rhode Island Reds are consistent layers for keepers who want solid production without drama. They'll free range, they'll do fine in a run, and they don't throw big personality fits.
 
-**Plymouth Rock ([Barred Rock](/barred-rock-chickens/))**
+**Plymouth Rock (Barred Rock)**
 
 Barred Rocks lay around 200 to 280 brown eggs per year, which sounds modest compared to ISA Browns, but these hens lay steadily for four or five years instead of burning out. They're dual-purpose birds with good size, calm personalities, and real cold hardiness. Barred Rock hens often continue laying into their fourth year, while sex-links tend to retire from production much sooner. If longevity matters to you, consider this trade-off seriously.
 
 **Sussex**
 
-[Speckled Sussex](/sussex-chickens/) hens are underrated in the egg department. They'll give you 200 to 250 light brown eggs annually, but more importantly they're curious, friendly, and active foragers. They do well in cold climates and their temperament makes them excellent birds for families with children. Egg production isn't flashy, but consistency is solid and these hens tend to stay productive longer than hybrid breeds.
+Speckled Sussex hens are underrated in the egg department. They'll give you 200 to 250 light brown eggs annually, but more importantly they're curious, friendly, and active foragers. They do well in cold climates and their temperament makes them excellent birds for families with children. Egg production isn't flashy, but consistency is solid and these hens tend to stay productive longer than hybrid breeds.
 
 **Australorp**
 

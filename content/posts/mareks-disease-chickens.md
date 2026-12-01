@@ -86,10 +86,10 @@ Marek's typically hits birds between 6 weeks and 30 weeks of age. It can show up
 The differential diagnosis matters. Marek's gets confused with:
 
 - **Vitamin E/selenium deficiency (encephalomalacia):** Similar paralysis but tends to affect the neck and head more, and responds to vitamin supplementation. Marek's does not.
-- **[Newcastle disease](/newcastle-disease-chickens/):** Causes neurological signs but also involves respiratory symptoms and rapid flock-wide spread.
+- **Newcastle disease:** Causes neurological signs but also involves respiratory symptoms and rapid flock-wide spread.
 - **Lymphoid leukosis:** Also a tumor-causing virus but occurs in older birds, usually over 16 weeks, and doesn't cause peripheral nerve damage.
 
-A [state veterinary diagnostic lab](/vet-care-for-chickens/) can confirm Marek's through necropsy. If you lose a bird and you're not sure why, sending the body to your state lab is often free or low-cost and gives you a definitive answer. That information protects your whole flock going forward.
+A state veterinary diagnostic lab can confirm Marek's through necropsy. If you lose a bird and you're not sure why, sending the body to your state lab is often free or low-cost and gives you a definitive answer. That information protects your whole flock going forward.
 
 ---
 

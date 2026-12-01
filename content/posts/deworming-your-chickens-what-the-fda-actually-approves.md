@@ -3,7 +3,7 @@ title: "Deworming Your Chickens: What the FDA Actually Approves"
 date: 2026-08-11T06:01:27.240801+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Deworming Your Chickens: What the FDA Actually Approves
 
 Learn which deworming treatments are FDA-approved for chickens, safe dosing guidelines, and how to keep"

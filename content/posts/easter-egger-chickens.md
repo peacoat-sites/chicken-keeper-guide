@@ -39,7 +39,7 @@ The genetics work like this: the *Oocyan* gene, when paired with the gene for br
 
 Easter Eggers are known for being friendly and curious. They tend to be bold without being aggressive, inquisitive without being flighty, and integrate into mixed flocks well.
 
-They tend to sit somewhere in the middle of the pecking order. Rarely the bully, rarely the bottom. My current flock includes two Easter Eggers living alongside [Rhode Island Reds, Barred Rocks](/barred-rock-chickens/), and a bossy Silver Laced Wyandotte named Margaret, and the Easter Eggers hold their own without causing drama.
+They tend to sit somewhere in the middle of the pecking order. Rarely the bully, rarely the bottom. My current flock includes two Easter Eggers living alongside Rhode Island Reds, Barred Rocks, and a bossy Silver Laced Wyandotte named Margaret, and the Easter Eggers hold their own without causing drama.
 
 Where they really shine is with people. Juniper would follow me to the compost pile every single morning. Many Easter Eggers become genuinely tame with even modest handling as chicks. If you have kids, or if you're building a flock that doubles as something you actually want to enjoy, Easter Eggers fit the bill naturally.
 

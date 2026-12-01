@@ -59,7 +59,7 @@ This is where most people get lost.
 
 ## Organic, Non-GMO, and Specialty Feed Options
 
-[Organic and non-GMO chicken feed](/organic-chicken-feed/) has exploded in the last decade. Organic feeds use ingredients grown without synthetic pesticides or fertilizers and contain no GMOs. Non-GMO feeds skip genetically modified ingredients but may not meet the full USDA organic standard. Expect to pay 30-60% more than conventional.
+Organic and non-GMO chicken feed has exploded in the last decade. Organic feeds use ingredients grown without synthetic pesticides or fertilizers and contain no GMOs. Non-GMO feeds skip genetically modified ingredients but may not meet the full USDA organic standard. Expect to pay 30-60% more than conventional.
 
 Whether that premium makes sense depends on what you're after. Organic feed doesn't automatically produce more nutritious eggs, though some evidence suggests pasture-raised birds with varied diets produce eggs with better omega-3 profiles and higher vitamin D. If your flock free-ranges on solid pasture, that probably matters more than whether their base feed is certified organic.
 
@@ -71,7 +71,7 @@ Oyster shell and grit confuse people constantly. Oyster shell is calcium. Laying
 
 Scratch grains are worth flagging. It's mostly cracked corn and grains, basically chicken candy. Low protein, low nutrients, high carbs. Treats, scratch included, should stay under 10% of a chicken's daily diet. Overfeeding scratch is one of the fastest ways to tank your flock's nutrition and watch egg production crater.
 
-[Avoid completely: raw bean](/foods-chickens-cannot-eat/)s (contain hemagglutinin, which is toxic), avocado (persin is toxic to birds), very salty foods, moldy feed, and green potato skins (solanine). Citrus and onions show up on a lot of "no" lists, but the evidence is sketchy. I'd skip them to be safe.
+Avoid completely: raw beans (contain hemagglutinin, which is toxic), avocado (persin is toxic to birds), very salty foods, moldy feed, and green potato skins (solanine). Citrus and onions show up on a lot of "no" lists, but the evidence is sketchy. I'd skip them to be safe.
 
 ## Feed Storage and Quality Control
 
@@ -85,7 +85,7 @@ Buy what you can realistically use in 4-6 weeks. Bulk buying saves money only if
 
 A standard laying hen eats roughly a quarter pound of feed per day, about 1.5 cups of pellets. Six hens go through around 10-11 pounds per week. That's a useful baseline, but it swings based on season, breed size, and how much they free-range.
 
-Winter birds eat more to stay warm, sometimes 20-30% more than summer. Heat cuts appetite, so feed consumption drops when temps rise. Larger breeds like [Buff Orpingtons or Plymouth Rocks](/dual-purpose-chicken-breeds/) eat more than bantams or light Mediterranean breeds. Birds that free-range well supplement enough to noticeably reduce feed consumption.
+Winter birds eat more to stay warm, sometimes 20-30% more than summer. Heat cuts appetite, so feed consumption drops when temps rise. Larger breeds like Buff Orpingtons or Plymouth Rocks eat more than bantams or light Mediterranean breeds. Birds that free-range well supplement enough to noticeably reduce feed consumption.
 
 Most backyard keepers use free-choice feeders, keeping them filled. This works for layers. Meat birds and broilers need different management since free-choice feeding of high-protein broiler feed can cause growth problems in some strains. A good [poultry feeder](https://www.amazon.com/s?k=chicken+feeder&tag=contentportfo-20) that cuts waste and keeps feed dry is probably the most practical investment you'll make. Wet feed spoils fast and bleeds money.
 

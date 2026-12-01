@@ -43,7 +43,7 @@ Buff Orpingtons are the golden retrievers of the chicken world. Big, fluffy, cal
 
 **Speckled Sussex**
 
-Speckled Sussex are curious birds. I mean that literally: they will investigate everything. New object in the yard? They're on it. New person visiting? They'll check out their shoes. That curiosity makes them wonderfully interactive without being pushy or aggressive. They're a [dual-purpose heritage breed](/dual-purpose-chicken-breeds/), laying around 250 eggs per year, and they're strikingly beautiful with their mahogany-and-white speckled plumage.
+Speckled Sussex are curious birds. I mean that literally: they will investigate everything. New object in the yard? They're on it. New person visiting? They'll check out their shoes. That curiosity makes them wonderfully interactive without being pushy or aggressive. They're a dual-purpose heritage breed, laying around 250 eggs per year, and they're strikingly beautiful with their mahogany-and-white speckled plumage.
 
 **Salmon Faverolle**
 

@@ -67,6 +67,7 @@
   {
     "label": "Bird Flu Tracker by State",
     "url": "/bird-flu-backyard-flocks-by-state/",
+    "spotlight": true,
     "icon": "📊",
     "match": [
       "bird flu",

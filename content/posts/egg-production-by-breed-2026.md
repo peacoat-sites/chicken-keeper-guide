@@ -44,11 +44,6 @@ If you're in snow country, pick breeds that produce year-round:
 
 These breeds [won't shut down in winter](/adding-light-for-winter-egg-production/) the way Mediterranean breeds do.
 
-## Sources
-
-- USDA breed productivity standards
-- 10 years personal experience with 200+ hens
-- Local backyard poultry networks
 ---
 
 **Bottom line:** Leghorns win on volume. Orpingtons win on temperament. Silkies win on broodiness. Choose based on your actual goal, not what looks pretty in pictures.

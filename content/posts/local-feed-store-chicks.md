@@ -87,11 +87,11 @@ Special orders solve this problem but require lead time. If you know what you wa
 
 ## Sources
 
-- [National Poultry Improvement Plan (NPIP), USDA APHIS]: Federal program governing flock disease certification; most reputable hatcheries participate. Check hatchery NPIP status before purchasing.
-- [Hoover's Hatchery]: Publishes breed availability, vaccination options, and minimum order info on their website, useful for knowing what your feed store can order.
-- [Privett Hatchery]: Similar to Hoover's; regional supplier for many Western and Southwestern feed stores.
-- [The Merck Veterinary Manual, Poultry section]: Authoritative reference for chick diseases, Marek's disease pathology, and respiratory illness identification.
-- [Penn State Extension, Poultry]: Free guides on chick brooding temperatures, feed selection, and flock management basics.
+- [USDA APHIS National Poultry Improvement Plan (NPIP)](https://www.aphis.usda.gov/nvap/reference-guide/poultry/npip): Federal-state voluntary poultry testing and certification program; check hatchery NPIP status before buying
+- [Hoover's Hatchery](https://www.hoovershatchery.com/): Hatchery selling baby chicks and backyard poultry supplies, with breed information
+- [Privett Hatchery, Portales, NM (BBB profile)](https://www.bbb.org/us/nm/portales/profile/poultry-farm/privett-hatchery-inc-0806-48017): Third-party business listing for a poultry hatchery in Portales, New Mexico
+- [Merck Veterinary Manual](https://www.merckvetmanual.com/): Veterinary reference covering poultry diseases, including Marek's disease and respiratory illness
+- [Penn State Extension](https://extension.psu.edu/): Extension guides on poultry and flock management
 
 ---
 

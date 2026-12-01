@@ -86,11 +86,10 @@ One real effect worth knowing: hens at the beginning of a laying cycle often pro
 
 ## Sources
 
-- [University of California, Davis, Department of Animal Science]: Resources on avian genetics and pigmentation biology
-- [The Livestock Conservancy]: Breed profiles and conservation priority lists for heritage breeds including Araucana and Cream Legbar
-- [Institut National de la Recherche Agronomique (INRA)]: Developers of the standard egg color scale used in Marans breed evaluation
-- [Poultry Science Association]: *Poultry Science* journal, which has published peer-reviewed work on eggshell pigmentation genetics
-- [American Poultry Association]: *Standard of Perfection*, the official breed standard reference for recognized breeds in the U.S.
+- [UC Davis Department of Animal Science](https://animalscience.ucdavis.edu/): Department site for animal science research and resources
+- [The Livestock Conservancy](https://livestockconservancy.org/): Conservation organization with breed profiles and priority lists for heritage breeds
+- [Poultry Science Association](https://www.poultryscience.org/home): Society that publishes the journal Poultry Science
+- [American Poultry Association, American Standard of Perfection (45th ed., 2023)](https://www.amerpoultryassn.com/): Official breed standards for recognized poultry breeds in the U.S.
 
 ---
 

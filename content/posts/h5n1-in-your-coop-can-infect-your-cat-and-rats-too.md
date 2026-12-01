@@ -63,7 +63,7 @@ The current H5N1 situation isn't a reason to give up backyard chickens. It is a 
 ## Sources
 
 - [Detection of HPAI A(H5N1) in Cat and Rats during Outbreak in Backyard Poultry, *Emerging Infectious Diseases*](https://wwwnc.cdc.gov/eid/article/32/10/26-0418_article) (October 2026)
-- [Avian influenza spread beyond a backyard coop on an Illinois farm, analysis finds, Phys.org](https://phys.org/news/2026-11-avian-influenza-backyard-coop-illinois.html) (November 5, 2026)
+- [Avian influenza spread beyond a backyard coop on an Illinois farm, analysis finds, Phys.org](https://phys.org/news/2026-11-avian-influenza-backyard-coop-illinois.html): University of Illinois release on spread to a cat and wild rats.
 - [Avian Influenza Spread Beyond a Backyard Coop, University of Illinois Veterinary Medicine](https://vetmed.illinois.edu/2026/10/06/avian-influenza-spread-beyond-a-backyard-coop-on-an-illinois-farm-analysis-finds/) (October 6, 2026)
 - [California Reports Bird Flu in Six Backyard Flocks Since October 5, Know Your Chickens](https://www.knowyourchickens.com/california-six-backyard-flocks-bird-flu-november-2026/) (November 9, 2026)
 - [Wisconsin bird flu outbreak confirmed in backyard flock, Rusk County, Fox News](https://www.foxnews.com/health/highly-contagious-bird-flu-detected-wisconsin-officials-euthanize-infected-flock) (November 13, 2026)

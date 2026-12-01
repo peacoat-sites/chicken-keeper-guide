@@ -73,7 +73,7 @@ Most hatcheries open spring booking in December and January. The rarest breeds (
 
 ## Sources
 
-- [USDA APHIS National Poultry Improvement Plan](https://www.aphis.usda.gov/aphis/ourfocus/animalhealth/nvap/APHIS-VS-GD-Poultry): Official NPIP program information, state contact list, and testing standards.
+- [USDA APHIS National Poultry Improvement Plan](https://www.aphis.usda.gov/nvap/reference-guide/poultry/npip): Official NPIP program information for poultry health testing and certification
 - [BackyardChickens.com Hatchery Reviews Forum](https://www.backyardchickens.com): Large volume of user-submitted hatchery reviews, searchable by hatchery name.
 - [The Chicken Health Handbook by Gail Damerow (Storey Publishing)](https://www.storey.com): Authoritative reference on poultry disease, including Mycoplasma and respiratory illness.
 - [American Poultry Association Standard of Perfection](https://www.amerpoultryassn.com): The reference standard for breed type, used to evaluate whether hatchery birds match true breed descriptions.

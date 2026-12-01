@@ -85,10 +85,10 @@ One practical note: if you sell eggs from your flock (even informally to neighbo
 
 ## Sources
 
-- **USDA Agricultural Marketing Service**: AMS Poultry Grading Manual, which covers candling standards and defect classification for shell eggs
-- **Penn State Extension**: Poultry publications covering egg quality factors including blood and meat spots
-- **University of Kentucky College of Agriculture**: Extension resources on backyard flock management and egg quality
-- **Merck Veterinary Manual**: Section on poultry reproduction and common egg defects
+- [USDA Agricultural Marketing Service, Egg Grading Manual](https://www.ams.usda.gov/sites/default/files/media/Egg%20Grading%20Manual.pdf): Manual covering candling standards and defect classification for shell eggs
+- [Penn State Extension](https://extension.psu.edu/): Extension resources on poultry, including egg quality topics
+- [University of Kentucky College of Agriculture](https://www.uky.edu/Ag/): Agricultural college site with extension resources
+- [Merck Veterinary Manual](https://www.merckvetmanual.com/): Veterinary reference with poultry sections on reproduction and egg defects
 
 ---
 

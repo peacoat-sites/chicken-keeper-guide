@@ -101,11 +101,11 @@ Monthly inspection is non-negotiable. Five minutes of checking each bird's vent 
 
 ## Sources
 
-- **Merck Veterinary Manual**: Poultry section, covering internal and external parasites of chickens with treatment protocols.
-- **Penn State Extension**: "External Parasites on Poultry" publication, available through Penn State's agricultural extension site.
-- **University of Florida IFAS Extension**: Factsheets on poultry mites, lice, and internal parasites in backyard flocks.
-- **FDA Center for Veterinary Medicine**: Information on extra-label drug use in food animals, including laying hens.
-- **Texas A&M Veterinary Parasitology Laboratory**: Fecal testing services and reference information for poultry producers.
+- [Merck Veterinary Manual](https://www.merckvetmanual.com/): Veterinary reference with poultry sections on parasites of chickens
+- [Penn State Extension, Pest Management Recommendations for Poultry](https://extension.psu.edu/pest-management-recommendations-for-poultry): Penn State page covering poultry pests such as mites and lice
+- [University of Florida IFAS Extension, Ask IFAS](https://ask.ifas.ufl.edu/): IFAS Extension publications portal with poultry and pest resources
+- [FDA Center for Veterinary Medicine](https://www.fda.gov/animal-veterinary): FDA animal and veterinary resources, including drug use in food animals
+- [Texas A&M TVMDL, Parasite & Ova Identification (Fecal Flotation)](https://tvmdl.tamu.edu/tests/parasite-ova-identification-fecal-flotation/): Texas A&M diagnostic lab page for fecal flotation parasite testing
 
 ---
 

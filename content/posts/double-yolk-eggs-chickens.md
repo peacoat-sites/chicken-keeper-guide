@@ -71,10 +71,9 @@ Commercial egg producers actually candle for double yolkers and sort them specif
 
 ## Sources
 
-- [USDA Agricultural Research Service]: Nutritional data for eggs via the USDA FoodData Central database (fdc.nal.usda.gov)
-- [University of Illinois Extension]: Poultry resources on hen reproductive physiology and common laying irregularities
-- [Penn State Extension]: "Egg Quality" factsheet covering internal and external egg defects including double yolks
-- [The Merck Veterinary Manual]: Poultry section covering reproductive disorders and laying cycle disruptions
+- [USDA FoodData Central](https://fdc.nal.usda.gov/): USDA database of nutritional data for foods, including eggs
+- [University of Illinois Extension](https://extension.illinois.edu/): Extension resources including poultry and hen topics
+- [Merck Veterinary Manual](https://www.merckvetmanual.com/): Veterinary reference with poultry sections on reproductive disorders and laying problems
 
 ---
 

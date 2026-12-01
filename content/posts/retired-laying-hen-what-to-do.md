@@ -74,10 +74,10 @@ Breed matters here. A large, friendly dual-purpose hen like an Orpington or a Wy
 
 ## Sources
 
-- [University of Kentucky Cooperative Extension, "Poultry Production Basics"]: guidance on backyard laying flock management and production cycles
-- [Humane Slaughter Association, "Practical Slaughter of Poultry"]: step-by-step guidance on small-flock slaughter methods
-- [USDA Agricultural Marketing Service]: information on inspected poultry processors and small-farm poultry regulations
-- [Penn State Extension, Poultry section]: articles on flock management, culling decisions, and backyard hen nutrition
+- [University of Kentucky Cooperative Extension, Poultry Extension](https://afs.ca.uky.edu/extension/poultry): Extension poultry page listing publications on backyard laying flocks
+- [Humane Slaughter Association, Practical Slaughter of Poultry](https://www.hsa.org.uk/downloads/publications/practicalslaughterofpoultrydownload-cm-updated.pdf): Guide for the small producer on slaughter methods
+- [USDA Agricultural Marketing Service](https://www.ams.usda.gov/): USDA agency site with information on poultry programs and regulations
+- [Penn State Extension](https://extension.psu.edu/): Extension articles on poultry flock management and nutrition
 
 ---
 

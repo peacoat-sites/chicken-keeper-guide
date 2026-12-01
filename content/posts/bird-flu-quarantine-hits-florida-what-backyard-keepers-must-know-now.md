@@ -73,7 +73,7 @@ The Florida quarantine is a real legal constraint right now, not a maybe. If you
 - [Cal-Maine Foods Reports Positive Test Result for Avian Influenza at Florida Facility](https://www.globenewswire.com/news-release/2026/11/18/3405662/0/en/cal-maine-foods-reports-positive-test-result-for-avian-influenza-at-florida-facility.html) (November 18, 2026)
 - [Cal-Maine confirms large bird flu incident at Florida facility](https://www.poultrytimes.com/cal-maine-confirms-large-bird-flu-incident-at-florida-facility/) (November 19, 2026)
 - [California Reports Bird Flu in Six Backyard Flocks Since October 5](https://www.knowyourchickens.com/california-six-backyard-flocks-bird-flu-november-2026/) (November 9, 2026)
-- [Bird Flu Tracker 2026, Backyard Flocks, Birds Affected and Egg Prices](https://coopeduplife.com/bird-flu-tracker/) (October–November 2026)
+- [Bird Flu Tracker 2026: Backyard Flocks, Birds Affected And Egg Prices, Coop'd Up Life](https://coopeduplife.com/bird-flu-tracker/): Tracker of bird flu in backyard flocks and egg prices.
 - [Prepare backyard poultry for the autumn avian influenza risk](https://www.thepoultrysite.com/) (November 16, 2026)
 
 *Photo: [Hassan Bouamoud](https://www.pexels.com/@hassan-bouamoud-1857973307) via Pexels*

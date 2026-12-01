@@ -16,7 +16,7 @@ faqs:
  - q: "Do I need a building permit to build a chicken coop?"
    a: "It depends entirely on your municipality. Many suburban and urban areas have rules about coop size, setbacks from property lines, and whether roosters are allowed at all. Call your local planning or zoning office before you build, not after. Getting a complaint-driven inspection after the fact is a frustrating situation that could require you to tear down or modify what you've built."
  - q: "What's the best bedding for a chicken coop floor?"
-   a: "Pine shavings are the most popular choice and for good reason: they're absorbent, widely available, and easy to compost. Avoid cedar shavings, which have aromatic oils that can irritate birds' respiratory systems. The deep litter method, where you let bedding build up 6-12 inches and turn it periodically, is a legitimate low-labor approach that actually generates some heat in the floor during winter. I've used it for years in my main coop. Just make sure your ventilation is solid before trying it."
+   a: "Pine shavings are the most popular choice and for good reason: they're absorbent, widely available, and easy to compost. Avoid cedar shavings, which have aromatic oils that can irritate birds' respiratory systems. The deep litter method, where you let bedding build up 6-12 inches and turn it periodically, is a legitimate low-labor approach that actually generates some heat in the floor during winter. It only works if the bedding stays dry and crumbly, so if it smells of ammonia or feels damp, add fresh shavings and turn it more often. Just make sure your ventilation is solid before trying it."
  - q: "How do I keep a chicken coop warm in winter without electricity?"
    a: "Insulation and ventilation are your best tools, and they work together better than most people realize. A well-insulated coop with proper venting retains body heat from the birds without getting damp and cold. Most standard breeds handle temperatures well below freezing without supplemental heat. Seal drafts, add extra bedding depth, and make sure roost bars are wide enough (at least 2 inches) so birds can sit flat on their feet and warm them with their bodies. If you're in an extreme climate, a flat-panel radiant heater like the Cozy Products Chicken Coop Heater is safer than a heat lamp and"
 author: "Janet Wilson"
@@ -25,7 +25,7 @@ author_title: "Egg Production"
 author_bio: "Janet Wilson is the byline used at Chicken Keeper Guide for articles on egg production, laying cycles and breed selection. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
-Most first-time builders underestimate the square footage they'll need by half. You start planning for four hens, think a 4x4 coop sounds reasonable, and a year later you've got eight birds crammed into a space that smells like a locker room and looks like poultry chaos. I've watched it happen more times than I can count, and I've lived it myself with my very first build back in 2012. Getting the size right before you swing a single hammer is the single most important thing you can do, and it's just the beginning.
+Most first-time builders underestimate the square footage they'll need by half. You start planning for four hens, think a 4x4 coop sounds reasonable, and a year later you've got eight birds crammed into a space that smells like a locker room and looks like poultry chaos. Flocks tend to grow, because chicks are hard to resist and a few extra hens always seem to find their way in. Getting the size right before you swing a single hammer is the single most important thing you can do, and it's just the beginning.
 
 Building a chicken coop from scratch is one of the most satisfying projects a backyard keeper can take on. It's also one of the easiest to get wrong if you're working from a vague plan or skipping the details that don't seem important until your birds are sick, wet, or stressed. This guide covers what actually matters, in the order it actually matters.
 
@@ -33,7 +33,7 @@ Building a chicken coop from scratch is one of the most satisfying projects a ba
 
 Let's talk numbers before we talk lumber.
 
-The standard rule is 4 square feet of interior coop space per standard-sized hen, and 10 square feet per bird in the attached run. Those numbers come from experience, not just theory. Crowded hens peck each other, stress more easily, and get sick faster. If you're raising bantams, you can get away with 2 square feet inside, but I'd still give them more if you can manage it. Bigger is almost always better with coops.
+The standard rule is 4 square feet of interior coop space per standard-sized hen, and 10 square feet per bird in the attached run. Those numbers reflect how flocks behave in practice, not just theory. Crowded hens peck each other, stress more easily, and get sick faster. If you're raising bantams, you can get away with 2 square feet inside, but giving them more is still better if you can manage it. Bigger is almost always better with coops.
 
 Where you place the coop matters just as much as how big it is. Pick a spot with good drainage, ideally on a slight slope. Water pooling underneath causes rot and brings rats running. Don't tuck it into a low corner of your yard just because it's out of the way. You want morning sun on the east-facing side, afternoon shade if you're somewhere hot, and decent air circulation. Your birds will thank you in July.
 
@@ -57,7 +57,7 @@ You've got a few real choices here: rough lumber, dimensional pine, treated lumb
 
 **Exterior-grade plywood** at 1/2 inch minimum, ideally 5/8 inch, is your workhorse for walls and floors. It holds up better than OSB in wet climates. OSB swells and delaminates faster than you'd expect when it gets damp, and chicken coops always get some moisture.
 
-**Hardware cloth** (19-gauge, 1/2 inch mesh) is non-negotiable for ventilation openings, windows, and any run fencing. Standard chicken wire keeps chickens in but doesn't keep predators out. Raccoons will rip through chicken wire with their hands. I learned that one the hard way in year two.
+**Hardware cloth** (19-gauge, 1/2 inch mesh) is non-negotiable for ventilation openings, windows, and any run fencing. Standard chicken wire keeps chickens in but doesn't keep predators out. Raccoons have nimble hands and will rip through chicken wire, so any opening covered only with it is an open door.
 
 For roofing, metal panels are worth the extra cost. They shed water cleanly, last decades, and don't give mites anywhere to hide the way asphalt shingles can. A 6-foot by 10-foot section of metal roofing runs roughly $40-70 at most hardware stores.
 
@@ -91,7 +91,7 @@ Cut 2x4 rafters and attach them to the top plates. Sheath with 1/2-inch plywood,
 
 **Step 7: Install interior features**
 
-Roosting bars should be 2-4 inches wide and rounded, set 12-15 inches apart horizontally and 18-24 inches off the floor. Chickens roost higher than their nesting boxes or they'll sleep in the boxes and soil them. A board below the roosts to catch droppings (a "poop board") makes cleanup dramatically easier and I'd never build without one now.
+Roosting bars should be 2-4 inches wide and rounded, set 12-15 inches apart horizontally and 18-24 inches off the floor. Chickens roost higher than their nesting boxes or they'll sleep in the boxes and soil them. A board below the roosts to catch droppings (a "poop board") makes cleanup dramatically easier, so build one in from the start.
 
 Nesting boxes: one per 3-4 hens. A 12x12-inch box works for most standard breeds. Mount them 12-18 inches off the floor. Line them with [nesting box pads](https://www.amazon.com/s?k=chicken+nesting+box+pads&tag=contentportfo-20) to keep eggs clean and reduce breakage.
 
@@ -107,7 +107,7 @@ Use hardware cloth, not chicken wire, on every opening. Bury or bend apron fenci
 
 Every door and latch needs a two-step mechanism. Raccoons can open simple barrel bolt latches. Use a carabiner, a padlock, or a latching mechanism that requires two separate movements to open.
 
-Check every joint and corner on the exterior. A half-inch gap near a vent might seem harmless, but a weasel can squeeze through a hole the size of a quarter. Weasels will kill every bird in your flock in a single night. No exaggeration. I've heard too many stories.
+Check every joint and corner on the exterior. A half-inch gap near a vent might seem harmless, but a weasel can squeeze through a hole the size of a quarter. Weasels can kill many birds in a single night, sometimes the whole flock. Run your hand along every seam and vent edge, and patch anything bigger than a half inch with hardware cloth before birds move in.
 
 ## Common Mistakes and How to Avoid Them
 

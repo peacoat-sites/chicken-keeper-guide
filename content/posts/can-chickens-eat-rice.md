@@ -60,7 +60,7 @@ Rice fits in the treat category, and the widely used guideline is that treats sh
 
 That last row is where people get tripped up. Leftover rice pilaf with garlic and onion seasoning? Skip it. Plain rice, fine. Seasoned or sauced rice, no.
 
-## Practical Feeding: How I Actually Do This
+## Practical Feeding: How to Actually Do This
 
 A practical approach is to keep a small container in the freezer for cooked rice leftovers. When it's full, it goes to the flock. In warmer months I toss it out in the morning when the birds are active. In winter, warming it slightly and mixing it with a splash of water to make a mash can be especially useful when older hens are reluctant to eat dry feed in the cold.
 

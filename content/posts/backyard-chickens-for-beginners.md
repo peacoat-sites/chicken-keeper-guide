@@ -85,11 +85,11 @@ If you're buying a pre-built coop, be skeptical of anything marketed to "hold 12
 
 Chickens eat roughly a quarter pound of feed per bird per day, depending on size and season. A flock of 6 hens will go through about 10 pounds of feed per week. Once your birds hit 18 weeks or start laying, switch to layer feed in pellet or crumble form with 16 percent protein.
 
-Keep a good hanging [chicken feeder](https://www.amazon.com/s?k=hanging+chicken+feeder&tag=contentportfo-20) stocked at all times. I hang mine at shoulder height for the birds, which reduces wasted feed they scratch out. A [galvanized poultry waterer](https://www.amazon.com/s?k=galvanized+chicken+waterer&tag=contentportfo-20) holds up better than plastic and won't crack in cold weather. In summer, check water twice daily. Hens stop laying quickly when they're dehydrated, and they'll decline fast in heat.
+Keep a good hanging [chicken feeder](https://www.amazon.com/s?k=hanging+chicken+feeder&tag=contentportfo-20) stocked at all times. Hang it so the lip sits about level with the birds' backs, which reduces the feed they scratch out and waste. Check the height again as chicks grow, and raise it as needed. A [galvanized poultry waterer](https://www.amazon.com/s?k=galvanized+chicken+waterer&tag=contentportfo-20) holds up better than plastic and won't crack in cold weather. In summer, check water twice daily. Hens stop laying quickly when they're dehydrated, and they'll decline fast in heat.
 
 Add calcium to the equation. Once hens are laying, offer crushed oyster shell in a separate dish, not mixed into feed. They'll take what they need. Egg shells are made almost entirely of calcium carbonate, and hens without enough will either lay thin-shelled eggs or pull calcium from their own bones.
 
-Treats are fine in moderation. I give my birds scratch grains, mealworms, and vegetable scraps regularly. The golden rule: treats shouldn't exceed 10 percent of their daily diet. Too many treats dilutes the protein and nutrient profile of their feed and tanks your egg production.
+Treats are fine in moderation. Scratch grains, mealworms, and vegetable scraps are all common choices. The golden rule: treats shouldn't exceed 10 percent of their daily diet. Too many treats dilutes the protein and nutrient profile of their feed and tanks your egg production. If your hens leave feed in the feeder while they hunt for snacks, cut back on the treats.
 
 One more thing: grit. Chickens don't have teeth. They need small stones in their gizzard to grind up food. If your birds free range on natural soil they'll pick up enough on their own. If they're confined to a run, provide a small dish of [chick-sized or hen-sized grit](https://www.amazon.com/s?k=poultry+grit&tag=contentportfo-20) depending on their age.
 
@@ -99,7 +99,7 @@ One more thing: grit. Chickens don't have teeth. They need small stones in their
 
 Most chicken health problems are preventable with good management. Dirty coops, overcrowding, and poor ventilation cause more deaths and illness than disease outbreaks do.
 
-Clean the coop regularly. I use the deep litter method in winter: start with 4 to 6 inches of bedding, add a fresh layer every week or two, and do a full cleanout in spring. The composting process generates a small amount of heat, which helps in cold climates. In warm months I clean more frequently to keep ammonia levels down.
+Clean the coop regularly. The deep litter method works well in winter: start with 4 to 6 inches of bedding, add a fresh layer every week or two, and do a full cleanout in spring. The composting process generates a small amount of heat, which helps in cold climates. In warm months, clean more frequently to keep ammonia levels down. If you can smell ammonia when you open the coop, the bedding needs attention right away.
 
 Check your birds daily. It doesn't take long. Watch how they walk, how they eat, how alert they are. A hunched bird sitting apart from the flock is always worth a closer look. Learn to spot the difference between a broody hen (who wants to sit on eggs) and a sick bird. A broody hen is flat, puffed, and growly when disturbed. A sick bird is droopy, pale in the comb, and disinterested in food.
 

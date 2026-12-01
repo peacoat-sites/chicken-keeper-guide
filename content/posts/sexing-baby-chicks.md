@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Every spring, someone in one of my local chicken groups posts a photo of their "all-hen" order from a hatchery, and there's a rooster standing right in the middle of the picture. You can almost feel the disappointment through the screen. They did everything right. They ordered pullets. They paid the extra sexing fee. And still.
+Every spring, someone posts a photo of their "all-hen" hatchery order with a rooster standing right in the middle of the picture. The disappointment is easy to imagine. They did everything right. They ordered pullets. They paid the extra sexing fee. And still.
 
 That rooster didn't appear because the hatchery was negligent. It appeared because sexing baby chicks is genuinely hard, even for professionals, and most beginners have no idea how inexact the process is until they're staring down a bird that's started crowing at 5am.
 
@@ -55,7 +55,7 @@ What most people don't realize is that "pullet" on a hatchery order form typical
 
 **DNA sexing** is the gold standard. A small feather sample or a drop of blood, sent to a lab, and you get a definitive answer. Avian Biotech charges around $19-25 per bird currently, with turnaround time of a few days. For most backyard flock owners adding 6 chicks, the cost adds up fast. But if you're hatching your own rare breed chicks from an expensive breeding flock, or you've got a bird you're emotionally attached to before you know its sex (it happens), this is worth every penny.
 
-## The Old Wives' Tales Section (Which I Know You're Here For)
+## The Old Wives' Tales Section (Which You're Probably Here For)
 
 Hanging a needle over the chick. Egg shape predicting sex before hatch. Holding the egg up to a light. The way a chick holds its head. None of these work. They perform at chance level. People who swear by the needle method may get it right sometimes, but that's what happens with any guess repeated enough times.
 
@@ -71,7 +71,7 @@ If you're hatching your own eggs or [buying straight-run chicks](/buying-chicks-
 
 Silkies and a few other breeds are genuinely difficult even at 12 weeks. Even experienced keepers can get Silkie sexes wrong at 3 months. If you want Silkie hens and can't tolerate any roosters, buy DNA-sexed birds or sex-link hybrids. The Silkie situation is its own special chaos.
 
-One useful trick: photograph your chicks weekly and compare the comb and wattle development side by side. What looks subtle in the moment becomes obvious when you line up week 3 next to week 6. I started doing this after I convinced myself I had five pullets and ended up with three cockerels. The photos made it clear in retrospect that I'd been ignoring obvious signs.
+One useful trick: photograph your chicks weekly and compare the comb and wattle development side by side. What looks subtle in the moment becomes obvious when you line up week 3 next to week 6. This also guards against wishful thinking. Say you are sure you have five pullets, but the week 6 photos show three birds with larger, pinker combs than the rest. The photos make those signs hard to ignore, so you can plan for cockerels before they start crowing.
 
 ---
 

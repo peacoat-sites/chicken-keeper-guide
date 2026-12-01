@@ -67,7 +67,7 @@ Coops with wooden floors can't always handle a full wet wash, which I'll cover b
 
 ## How to Clean a Chicken Coop: Step by Step
 
-This is the full deep-clean process. I do this twice a year in my own coop, spring and fall, and do a lighter monthly cleanout in between.
+This is the full deep-clean process. Plan on doing it twice a year, in spring and fall, with a lighter monthly cleanout in between.
 
 **Step 1: Move the birds out.**
 Get your flock into a secure run or temporary pen. You don't want chickens underfoot, and you definitely don't want them inhaling disinfectant spray.
@@ -76,7 +76,7 @@ Get your flock into a secure run or temporary pen. You don't want chickens under
 Take out feeders, waterers, nesting box inserts, roost bars if they lift out, and any other accessories. Set them outside to clean separately. Roost bars accumulate unbelievable amounts of manure because chickens do most of their droppings overnight while they sleep.
 
 **Step 3: Scrape and shovel out all litter.**
-Get down to the floor. Don't leave an inch of old bedding behind. Use a flat shovel along the walls and corners. If you use the [deep litter method](/deep-litter-method-chickens/) (which I do use between deep cleans), fully remove it twice a year regardless. Compost the waste, or bag it for trash pickup if you're dealing with sick birds and don't want to compost potentially contaminated material.
+Get down to the floor. Don't leave an inch of old bedding behind. Use a flat shovel along the walls and corners. If you use the [deep litter method](/deep-litter-method-chickens/) between deep cleans, fully remove it twice a year regardless. Compost the waste, or bag it for trash pickup if you're dealing with sick birds and don't want to compost potentially contaminated material.
 
 **Step 4: Dry sweep everything.**
 Sweep down walls, scrape ceiling corners, knock down cobwebs, and brush off the roost bars you left in place. This gets the loose debris before water hits it and turns everything into a muddy paste.
@@ -88,10 +88,10 @@ Mix dish soap and hot water and scrub the walls, floor, nesting boxes, and roost
 Any soap residue left behind is bad for birds. Rinse until the water runs clear.
 
 **Step 7: Let it dry completely.**
-This is non-negotiable. Putting birds back into a wet coop is trading one problem for another. On a sunny day, two to four hours with doors and windows open usually does it. On a humid or cloudy day, you might need longer. I've run a box fan in the coop to speed drying.
+This is non-negotiable. Putting birds back into a wet coop is trading one problem for another. On a sunny day, two to four hours with doors and windows open usually does it. On a humid or cloudy day, you might need longer. A box fan set up in the coop, plugged into a safe outdoor-rated outlet and kept clear of dust and water, can speed drying. Check that corners and the floor seams feel dry to the touch before birds go back in.
 
 **Step 8: Apply disinfectant.**
-Once dry, spray a poultry-safe disinfectant according to label directions. Oxine AH is my go-to because it breaks down into salt and water, leaving no harmful residue when used correctly. Let it air out before birds return.
+Once dry, spray a poultry-safe disinfectant according to label directions. Oxine AH is a good option because it breaks down into salt and water, leaving no harmful residue when used correctly. Let it air out before birds return.
 
 **Step 9: Dust with diatomaceous earth (optional).**
 A light dusting of food-grade DE along the floor edges, in nesting boxes, and on roost bars discourages mites. Don't overdo it. A fine dusting is plenty.
@@ -117,7 +117,7 @@ Not every cleaning session needs to be the full production above. Here's what di
 | Full deep clean | 2 to 4 times per year | 2 to 4 hours | Everything listed in the step-by-step above |
 | Disease-response clean | As needed after illness | 3 to 5 hours | Full deep clean plus extended disinfectant soak and possible lime treatment |
 
-Daily spot cleaning is the habit that keeps the full deep clean manageable. I spend maybe eight minutes each morning scraping the board under my main roost bar and dumping it. That one task dramatically slows the buildup of ammonia-producing manure in the breathing zone.
+Daily spot cleaning is the habit that keeps the full deep clean manageable. Plan on about eight minutes each morning to scrape the board under the main roost bar and dump it. That one task dramatically slows the buildup of ammonia-producing manure in the breathing zone.
 
 A simple [droppings board](https://www.amazon.com/s?k=chicken+droppings+board) or even a piece of plywood slid under the roost collects the bulk of overnight manure and makes this daily task much faster.
 
@@ -127,9 +127,9 @@ These three things get overlooked in a lot of coop-cleaning guides, and they abs
 
 **Nesting boxes** harbor mites like nothing else. The dark, warm, undisturbed corners are ideal mite habitat. When you do your full clean, scrub every surface of each box, let them dry, dust lightly with DE, and add fresh material. Washable nesting box pads are a real time-saver here because you can just pull them out, rinse them off, and put them back instead of scooping out straw every time.
 
-**Waterers** should be rinsed and scrubbed every three to four days minimum, and more often in summer. Algae, biofilm, and bacteria build up fast in warm water. A tablespoon of apple cider vinegar per gallon is a common additive that helps slow biofilm growth and has some anecdotal immune benefits, though the science is mixed on the latter. I use a [nipple-style waterer system](https://www.amazon.com/s?k=chicken+nipple+waterer) that stays cleaner than open pans because the birds aren't stepping in it.
+**Waterers** should be rinsed and scrubbed every three to four days minimum, and more often in summer. Algae, biofilm, and bacteria build up fast in warm water. A tablespoon of apple cider vinegar per gallon is a common additive that helps slow biofilm growth and has some anecdotal immune benefits, though the science is mixed on the latter. A [nipple-style waterer system](https://www.amazon.com/s?k=chicken+nipple+waterer) stays cleaner than open pans because the birds aren't stepping in it.
 
-**Feeders** get moldy. Especially in humid climates or if any moisture gets in. Empty and scrub feeders monthly. Let them dry completely before refilling. I use a hanging tube feeder that limits moisture exposure and reduces waste.
+**Feeders** get moldy. Especially in humid climates or if any moisture gets in. Empty and scrub feeders monthly. Let them dry completely before refilling. A hanging tube feeder limits moisture exposure and reduces waste.
 
 ## Common Mistakes That Make Coop Cleaning Harder
 

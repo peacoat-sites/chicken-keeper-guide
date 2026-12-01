@@ -16,7 +16,7 @@ faqs:
  - q: "What age should I buy chicks versus pullets if I want friendly birds?"
    a: "Day-old chicks give you the best opportunity to shape temperament through handling. Pullets purchased at 16-20 weeks are past the most critical socialization window, though they can still warm up to you over time if you're patient and consistent with treats and gentle handling. Avoid buying adult hens from flocks that weren't well-handled: it's an uphill battle."
  - q: "Do friendly breeds get along with other backyard animals like dogs and cats?"
-   a: "Many calm, curious breeds like Speckled Sussex and Australorps will get comfortable around dogs and cats that have been properly introduced and aren't actively chasing them. The chicken's temperament matters, but the other animals' behavior matters more. Proper introduction protocols and supervision are essential. I've had Buff Orpingtons that were completely unfazed by my two dogs, but that took months of careful managed exposure, not just throwing everyone in the yard together."
+   a: "Many calm, curious breeds like Speckled Sussex and Australorps will get comfortable around dogs and cats that have been properly introduced and aren't actively chasing them. The chicken's temperament matters, but the other animals' behavior matters more. Proper introduction protocols and supervision are essential. Even a calm Buff Orpington can learn to ignore a dog, but expect it to take months of managed exposure, such as short leashed or fenced sessions with the dog, not just throwing everyone in the yard together. Never leave a dog or cat alone with chickens until it reliably ignores them."
  - q: "Are friendly chicken breeds good for children?"
    a: "Absolutely, which is a big part of why they're so popular. Breeds like Silkies, Buff Orpingtons, and Easter Eggers are commonly used in children's programs, 4-H projects, and therapy settings. That said, supervise young children closely, not because the chickens will hurt the kids, but because small children can accidentally hurt the chickens by squeezing too hard or dropping them. Teach kids to sit on the ground and let the chickens come to them rather than chasing and grabbing."
 author: "Sarah Mills"
@@ -33,7 +33,7 @@ Most new chicken keepers figure any chicken can become friendly with enough hand
 
 Breed also changes how chickens interact with children, with each other, and with other pets. Some are flighty and high-strung, which creates stress for you and the birds. Others are calm, curious, and surprisingly interactive. If you want a flock that's an actual pleasure to be around rather than just a source of eggs, start with breeds that are naturally gentle.
 
-There's also a selfish reason to care: friendly breeds are easier to catch, easier to health-check, and easier to treat when something goes wrong. After twelve years of wrangling chickens, I can tell you that getting a docile hen into a carrier for a vet visit takes five minutes. Chasing a panicked flighty breed around the run? That's cardio and a headache.
+There's also a selfish reason to care: friendly breeds are easier to catch, easier to health-check, and easier to treat when something goes wrong. A docile hen will often let you pick her up and set her in a carrier for a vet visit in a few minutes. A panicked, flighty breed can mean chasing her around the run, which stresses her, risks injury, and makes every health check harder. Calm birds get checked more often because it is easy to do.
 
 ## The Top Friendly Chicken Breeds (And What Makes Each One Special)
 
@@ -55,7 +55,7 @@ Silkies are almost unfairly charming. Their fur-like plumage, black skin, and ca
 
 **Australorp**
 
-Australorps are probably the breed I recommend most often to new keepers who want both friendliness and serious egg production. They hold the world record for egg laying (364 eggs in 365 days, set back in the 1920s), and while your backyard hen won't hit that mark, 250-300 eggs per year is realistic. They're calm, they're big and hardy, and they have this gorgeous iridescent black plumage that shifts green in sunlight.
+Australorps are a strong pick for new keepers who want both friendliness and serious egg production. They hold the world record for egg laying (364 eggs in 365 days, set back in the 1920s), and while your backyard hen won't hit that mark, 250-300 eggs per year is realistic. They're calm, they're big and hardy, and they have this gorgeous iridescent black plumage that shifts green in sunlight.
 
 **Easter Egger**
 
@@ -91,7 +91,7 @@ Breed sets the foundation, but how you raise your birds from hatch through adult
 
 **Step 1: Start handling at 2-3 days old.** As soon as chicks are steady on their feet and eating well, start picking them up for short sessions. Two minutes per chick per day makes a measurable difference. Talk to them while you handle them. Your voice becomes part of the experience.
 
-**Step 2: Use food as a trust-building tool.** Hand-feed treats from day one. Mealworms are gold. Chicks that learn your hand means food rather than threat are far more likely to approach you voluntarily as adults. I keep a small bag of dried mealworms in my pocket pretty much constantly during the brooding phase.
+**Step 2: Use food as a trust-building tool.** Hand-feed treats from day one. Mealworms are gold. Chicks that learn your hand means food rather than threat are far more likely to approach you voluntarily as adults. Keep a small bag of dried mealworms in your pocket during the brooding phase so a treat is always on hand when a chick comes near.
 
 **Step 3: Don't chase.** Chasing chickens teaches them you're a predator. If a chick or pullet moves away from you, let them. Crouch down, hold still, offer a treat, and let them come to you. It takes longer initially but builds lasting trust.
 

@@ -85,7 +85,7 @@ Predator pressure at night is a sneaky one. If something is regularly disturbing
 
 ---
 
-## Feed Quality, Calcium, and the Mistakes I Made Early On
+## Feed Quality, Calcium, and the Mistakes Common Early On
 
 The first two years I kept chickens, I was cheap about feed. I bought whatever layer pellets were on sale without reading the protein percentages, and I couldn't figure out why my production was inconsistent. What I eventually learned: layer feed needs to be at least 16% protein to maintain reasonable production, and many budget brands cut corners. A 20% protein feed will outperform a 14% feed on egg production numbers, full stop.
 

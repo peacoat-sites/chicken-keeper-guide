@@ -20,13 +20,13 @@ faqs:
  - q: "What do I do if the broody hen abandons the nest partway through incubation?"
    a: "Act fast. You've got roughly 20 to 30 minutes before eggs cool to a point that causes damage. Move the eggs to an incubator if you have one. If you don't, a Styrofoam incubator like the HovaBator Genesis 1588 (around $90 to $110) can save the hatch. Whether you can get her back on the nest depends entirely on why she quit. Predator scare, heat stress, and harassment from other hens are recoverable causes."
  - q: "Will the mama hen protect the chicks from the rest of the flock?"
-   a: "A determined broody hen is genuinely scary when she's defending chicks. Most hens will back off. That said, I always keep the broody and chicks separated from the main flock for at least the first two weeks, because even a well-intentioned hen can accidentally step on a chick, and roosters can be rough. Reintegration is easier than a chick funeral."
+   a: "A determined broody hen is genuinely scary when she's defending chicks. Most hens will back off. That said, keep the broody and chicks separated from the main flock for at least the first two weeks, because even a well-intentioned hen can accidentally step on a chick, and roosters can be rough. Reintegration is easier than a chick funeral."
  - q: "Should I candle the eggs under a broody?"
    a: "You don't have to, but I recommend at least one candling at day 7 to pull clear eggs. Infertile or very early-quit eggs that stay in the nest can eventually rot and crack, contaminating the rest of the clutch. It takes five minutes and can save the entire hatch."
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-You've probably got a hen sitting tight in a nesting box right now, puffed up like a volleyball, glaring at you every time you reach under her. Maybe she's been there three days, maybe a week, and you're trying to figure out whether to let this play out or break her. Here's what I tell people in that exact moment: if she's genuinely broody and you want more chicks, let her work. A good broody hen is one of the most reliable, low-intervention ways to hatch eggs that exists. She'll do things no Brinsea incubator can replicate.
+You've probably got a hen sitting tight in a nesting box right now, puffed up like a volleyball, glaring at you every time you reach under her. Maybe she's been there three days, maybe a week, and you're trying to figure out whether to let this play out or break her. Here's the rule of thumb for that exact moment: if she's genuinely broody and you want more chicks, let her work. A good broody hen is one of the most reliable, low-intervention ways to hatch eggs that exists. She'll do things no Brinsea incubator can replicate.
 
 But there's real technique involved, and a few things that will quietly wreck your hatch if you don't know about them ahead of time.
 
@@ -53,7 +53,7 @@ The most common mistake people make is just leaving the broody where she already
 
 Move her before you set eggs under her, or at the very latest, on day one.
 
-Here's what I do: I set up a separate brooding space in a section of the coop I can close off, or in a small wire dog crate (a 36-inch crate works well) placed inside the coop so she stays part of the flock socially. Line the bottom with a few inches of pine shavings, give her a low-sided nesting box or just a wooden crate with some straw, food, and water within reach but not so close that she kicks it into the nest.
+A good setup is a separate brooding space in a section of the coop you can close off, or a small wire dog crate (a 36-inch crate works well) placed inside the coop so she stays part of the flock socially. Line the bottom with a few inches of pine shavings, give her a low-sided nesting box or just a wooden crate with some straw, food, and water within reach but not so close that she kicks it into the nest.
 
 Move her at night. Seriously. Hens are docile in the dark, and a nighttime move dramatically increases the chance she'll accept the new location. Put a few fake eggs or golf balls under her for 24 hours, and once she's settled and sitting tight again, swap them out for the real eggs.
 
@@ -61,7 +61,7 @@ How many eggs? That depends on her size. A standard hen can reliably cover 10 to
 
 ## The Eggs Themselves
 
-You can use eggs you've collected from your own flock (assuming you have a rooster), or you can order hatching eggs. Both work, but ordered eggs have lower hatch rates, typically 50 to 70% even under ideal conditions, because shipping rattles and temperature-stresses them. I've had shipped egg hatches as low as 30% and as high as 80%, and the difference usually came down to the quality of the seller and the season (summer shipping is rough).
+You can use eggs you've collected from your own flock (assuming you have a rooster), or you can order hatching eggs. Both work, but ordered eggs have lower hatch rates, typically 50 to 70% even under ideal conditions, because shipping rattles and temperature-stresses them. Results vary widely from one shipment to the next, and the difference usually comes down to the quality of the seller and the season (summer shipping is rough). Ask a seller how they pack eggs and avoid ordering during hot spells.
 
 Let shipped eggs rest pointy-end-down in an egg carton for 12 to 24 hours before setting them. This lets air cells stabilize.
 
@@ -73,7 +73,7 @@ Leave her alone. That's most of it.
 
 Check on her once a day. Make sure she's eating and drinking. A good broody will take one break per day, usually in the morning, for 15 to 30 minutes. She'll eat, drink, poop (broody hen poop is genuinely spectacular in size and odor), and get back on the nest. If she's not getting up at all in three or four days, lift her off yourself once a day and set her in front of food and water until she eats.
 
-Candling is optional under a broody, but I do it once at day 7 to pull clear (infertile) eggs and once at day 14 to remove any that have quit. Use a small LED flashlight in a dark space. Fertile, developing eggs will show a distinct spiderweb of blood vessels by day 7. Infertile eggs look clear. Quitters will show a dark ring or a scrambled mess. Rotting eggs can explode if they're left too long, and the contamination can kill viable embryos nearby.
+Candling is optional under a broody, but it's worth doing once at day 7 to pull clear (infertile) eggs and once at day 14 to remove any that have quit. Use a small LED flashlight in a dark space. Fertile, developing eggs will show a distinct spiderweb of blood vessels by day 7. Infertile eggs look clear. Quitters will show a dark ring or a scrambled mess. Rotting eggs can explode if they're left too long, and the contamination can kill viable embryos nearby.
 
 Around day 18, she'll go into "lockdown" mode on her own. She'll barely leave the nest, and you'll sometimes hear her making soft, low clucks into the eggs. The embryos can hear her at this point and are responding.
 

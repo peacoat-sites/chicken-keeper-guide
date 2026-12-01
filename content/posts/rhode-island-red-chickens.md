@@ -14,7 +14,7 @@ faqs:
  - q: "Are Rhode Island Reds good for beginners?"
    a: "Yes, they're one of the best breeds for beginners precisely because they're hardy, don't require special feed or housing, and lay dependably. The one caveat: if you have very young children who want a lap chicken, a Buff Orpington or Australorp might suit your household better. RIRs are friendly, but they're not particularly cuddly by nature."
  - q: "Can Rhode Island Reds free range?"
-   a: "They do very well free ranging. They're good foragers, alert to predators, and active enough to cover ground effectively. In my experience, a flock of RIRs that has regular access to pasture will eat noticeably less feed and produce eggs with darker, richer yolks from the varied diet."
+   a: "They do very well free ranging. They're good foragers, alert to predators, and active enough to cover ground effectively. A flock of RIRs with regular access to pasture will usually eat somewhat less feed and lay eggs with darker, richer yolks from the varied diet. To check this in your own flock, weigh the feed you provide for a few weeks before and after adding pasture time, and keep an eye on the amount left over."
  - q: "At what age do Rhode Island Reds start laying?"
    a: "Most pullets begin laying between 18 and 22 weeks. Production strains tend toward the earlier end of that range. Heritage birds sometimes take until 24 weeks. The first eggs are often small and occasionally double-yolked or oddly shaped as the pullet's system gets calibrated. Give it two to three weeks and things usually normalize."
  - q: "Do Rhode Island Red roosters need special management?"
@@ -25,7 +25,7 @@ author_title: "Egg Production"
 author_bio: "Janet Wilson is the byline used at Chicken Keeper Guide for articles on egg production, laying cycles and breed selection. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Walk into almost any farm store during chick days and ask which breed beginners should start with. You'll walk out with a Rhode Island Red in your brooder box. That reputation is well earned. But I've also watched plenty of new keepers get blindsided by things nobody mentioned. Let's talk about the whole picture.
+Walk into almost any farm store during chick days and ask which breed beginners should start with. You'll walk out with a Rhode Island Red in your brooder box. That reputation is well earned. But new keepers often get blindsided by things nobody mentioned, like the split between production and heritage strains, molting pauses, and bossy roosters. Let's talk about the whole picture.
 
 ## Where Rhode Island Reds Come From (and Why It Matters)
 

@@ -14,7 +14,7 @@ faqs:
  - q: "Do cold hardy chickens need supplemental heat in the coop?"
    a: "For most cold hardy breeds, no. Healthy adult birds of the breeds listed above can handle temperatures well below zero Fahrenheit if the coop is dry and draft-free with proper ventilation. Where most keepers go wrong is building too airtight a coop, trapping moisture that then causes frostbite. Breed selection, ventilation, and nutrition matter more than a heat source."
  - q: "What's the biggest mistake people make with cold hardy breeds in winter?"
-   a: "Sealing the coop too tight. I see it every year. Someone tries to insulate and weatherproof every gap, traps moisture from bird respiration and droppings, and ends up with frostbitten combs and respiratory issues by January despite having frost-resistant breeds. Your coop needs airflow up high, away from roosting birds, year-round."
+   a: "Sealing the coop too tight is one of the most common winter mistakes. Someone tries to insulate and weatherproof every gap, traps moisture from bird respiration and droppings, and ends up with frostbitten combs and respiratory issues by January despite having frost-resistant breeds. Your coop needs airflow up high, away from roosting birds, year-round. If the windows fog up or the litter feels damp, the coop needs more ventilation."
  - q: "Can I mix cold hardy and non-cold hardy breeds in the same flock?"
    a: "You can, but you'll end up managing to the needs of your most sensitive birds. A Leghorn in a flock of Wyandottes still needs comb care in hard freezes. If you're in a genuinely cold climate and want low-maintenance winters, sticking to cold hardy breeds simplifies your life considerably."
  - q: "How young can chicks of cold hardy breeds handle cold temperatures?"
@@ -35,7 +35,7 @@ Not all cold hardiness is the same, and the internet doesn't always make that cl
 
 **Body mass and feather density** matter enormously. A big, round, heavily feathered bird generates and retains heat more efficiently than a slight, sleek Mediterranean breed. That's not an opinion, that's basic thermodynamics. A Plymouth Rock or a Brahma carries enough body fat and feather coverage to handle deep cold that would have a Fayoumi or Andalusian in serious trouble.
 
-**Feathered feet** are trickier than they seem. Breeds like Cochins and Brahmas have feathered shanks that add insulation, but those feathers can ice up in sloppy wet snow, leading to foot problems. I've found that feathered-foot breeds do best in cold dry climates rather than the freeze-thaw cycling you get in the upper Midwest.
+**Feathered feet** are trickier than they seem. Breeds like Cochins and Brahmas have feathered shanks that add insulation, but those feathers can ice up in sloppy wet snow, leading to foot problems. Feathered-foot breeds do best in cold dry climates rather than the freeze-thaw cycling you get in the upper Midwest. If you keep them in a wet-snow region, check their feet for ice balls and damp feathers after storms, and give them a dry, snow-free run area.
 
 Here's what people often miss: cold hardy doesn't automatically mean cold weather laying. Some breeds tough out the cold beautifully but still drop production in short winter days. You want breeds that combine hardiness with decent winter lay rates. That combination is what you're really chasing.
 
@@ -45,7 +45,7 @@ The breeds below are well-suited to cold climates based on their body structure 
 
 **Plymouth Rock (Barred Rock):** Probably the most reliable all-around cold weather bird for backyard keepers. They've got a single comb (a small mark against them), but their body mass and dense feathering compensate well. Hens lay 200 to 280 brown eggs per year and keep decent production through winter. Docile, easy to handle. They don't drama-spiral when temperatures drop.
 
-**[Rhode Island Red](/rhode-island-red-chickens/):** A classic for good reason. These are tough, heat-tolerant and cold-tolerant, productive birds with genuine work ethic. Expect 250 to 300 eggs per year from a quality hen. The single comb can be an issue in extreme cold, but I've run RIRs through Minnesota-style winters with nothing worse than minor comb tip reddening on a few birds.
+**[Rhode Island Red](/rhode-island-red-chickens/):** A classic for good reason. These are tough, heat-tolerant and cold-tolerant, productive birds with genuine work ethic. Expect 250 to 300 eggs per year from a quality hen. The single comb can be an issue in extreme cold, but in a dry, well-ventilated coop the usual result is minor comb tip reddening rather than serious damage. Check combs on the coldest mornings, since darkened or pale, waxy tips are the first sign of frostbite.
 
 **Wyandotte:** This is where I'd direct anyone experiencing genuinely brutal winters. Wyandottes have a rose comb (low frostbite risk), compact round bodies, and tight feathering. Silver Laced and Gold Laced varieties are particularly popular. You'll get 180 to 220 eggs per year, which isn't the highest number on this list, but their winter resilience and self-sufficient personality make up for it. They're not cuddly birds, but they're solid.
 
@@ -74,13 +74,13 @@ Note: egg numbers reflect backyard flock averages, not hatchery-pushed productio
 
 ## Coop Setup Matters As Much As Breed
 
-You can pick the most cold hardy breed on earth and still have problems if your coop is working against you. I've learned this the hard way more than once.
+You can pick the most cold hardy breed on earth and still have problems if your coop is working against you. Damp air, drafts on the roost, and frozen water cause more winter trouble than the breed does.
 
 **Ventilation over insulation.** This surprises most new keepers. You do not want a sealed, airtight coop. Moisture is the real enemy in cold weather, not the cold itself. Chickens exhale tremendous amounts of moisture through respiration and droppings. Wet air in a cold coop causes frostbite far faster than dry cold air does. Ventilation openings near the roofline, positioned so drafts don't hit roosting birds directly, are non-negotiable.
 
 **Roost bar sizing and placement.** Use 2x4 lumber laid flat (wide side up) for roost bars in cold climates. A flat roost allows birds to sit down over their own feet, keeping toes warm under their belly feathers. Round dowels force birds to grip, leaving toes exposed. Position roosts so birds don't perch directly under ventilation gaps.
 
-**Deep litter method.** Many cold-climate keepers swear by deep litter, and I'm one of them. Allow litter to build up to 6 to 12 inches over the winter rather than cleaning it out frequently. The composting action in deep litter generates modest heat from below and builds beneficial microbial communities that support respiratory health. Use a mix of pine shavings and straw, turn it periodically, and manage moisture levels.
+**Deep litter method.** Many cold-climate keepers swear by deep litter. Allow litter to build up to 6 to 12 inches over the winter rather than cleaning it out frequently. The composting action in deep litter generates modest heat from below and builds beneficial microbial communities that support respiratory health. Use a mix of pine shavings and straw, turn it periodically, and manage moisture levels. Remove any wet or caked patches right away, especially under waterers, and add fresh bedding on top when the surface starts to look packed.
 
 **Supplemental lighting, not heat.** For most cold-hardy breeds, supplemental heating is unnecessary and can actually backfire (birds can't acclimate, and a heat lamp failure on a zero-degree night is more dangerous than no lamp at all). A 40-watt light bulb on a timer to extend "daylight" to 14 to 16 hours per day does far more for winter production than a heat lamp. If you feel you absolutely need heat, use a flat panel radiant heater rated for coops rather than a fire-risk heat lamp.
 

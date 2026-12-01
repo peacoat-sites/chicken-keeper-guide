@@ -14,9 +14,9 @@ author_title: "Homestead Chickens"
 author_bio: "Sarah Mills is the byline used at Chicken Keeper Guide for articles on chickens in a homestead or garden system: foraging, compost and pest control. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-The first spring I let my chickens into the vegetable garden unsupervised, I lost an entire bed of seedlings in about twenty minutes. Six Rhode Island Reds, completely content, scratching up every last row of newly planted lettuce and spinach I'd spent a weekend preparing. I stood there watching them and felt genuinely stupid. The idea had seemed so elegant: chickens eat bugs, chickens fertilize soil, everyone wins. What I hadn't thought through was that chickens don't distinguish between a pest and a plant.
+Letting chickens into a vegetable garden unsupervised can wipe out a bed of seedlings in minutes. A small flock will scratch up every row of newly planted lettuce and spinach, and they will do it contentedly. The idea sounds elegant: chickens eat bugs, chickens fertilize soil, everyone wins. The catch is that chickens don't distinguish between a pest and a plant.
 
-That experience cost me a season of salad greens. It also started a decade-long experiment in figuring out how to actually make chickens and a vegetable garden coexist in a way that benefits both.
+One unsupervised visit can cost you a season of salad greens. The better approach is to work out how to make chickens and a vegetable garden coexist in a way that benefits both.
 
 It's absolutely possible. The benefits are real. But the timing and the management have to be deliberate, or you'll just be feeding your flock on your food.
 
@@ -32,9 +32,9 @@ The weed control benefit gets oversold too. Chickens will scratch up and eat som
 
 Here's the framework that actually works, and it's simpler than most people make it sound. You want chickens in the garden at two specific windows: before the season starts, and after it ends.
 
-Early spring, before you've planted anything, is prime time. Let the birds into empty beds for two to four weeks. They'll scratch up overwintering pest eggs, eat weed seeds, and deposit manure that'll break down before your transplants go in. I usually do this in late March into early April in zone 6b, pulling them out about three weeks before I plant. Fresh chicken manure is too hot with nitrogen for direct contact with roots, so that buffer matters.
+Early spring, before you've planted anything, is prime time. Let the birds into empty beds for two to four weeks. They'll scratch up overwintering pest eggs, eat weed seeds, and deposit manure that'll break down before your transplants go in. A good schedule is to pull them out about three weeks before planting, so in a cold-winter region that might mean late March into early April. Fresh chicken manure is too hot with nitrogen for direct contact with roots, so that buffer matters.
 
-The fall window is even better in some ways. After your last harvest, chickens can work through spent plants, clean up fallen fruit (which would otherwise harbor disease and pests over winter), and start breaking down any crop debris you don't want to compost separately. I leave mine in the garden from first frost through December, and they do more useful work in those two months than any amount of hand-raking would.
+The fall window is even better in some ways. After your last harvest, chickens can work through spent plants, clean up fallen fruit (which would otherwise harbor disease and pests over winter), and start breaking down any crop debris you don't want to compost separately. Leaving them in the garden from first frost through December gives them two months of useful work, and they will cover more ground than any amount of hand-raking would.
 
 During the active growing season, from transplant through harvest, chickens and an unprotected vegetable garden are enemies.
 
@@ -57,7 +57,7 @@ The "chicken tunnel" or "chunnel" concept has gotten trendy online, and honestly
 
 ## What They'll Destroy vs. What They Leave Alone
 
-I want to be honest about this because I've seen it glossed over in almost every article on the subject.
+Most articles on this subject gloss over the damage, so here is the plain version.
 
 Chickens will destroy: seedlings of any kind, strawberries, ripening tomatoes low to the ground, leafy greens, beans, melons, any fruit they can reach, herbs (especially basil), and freshly mulched beds.
 

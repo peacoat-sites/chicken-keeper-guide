@@ -58,7 +58,7 @@ A basic [poultry waterer](https://www.amazon.com/s?k=poultry+waterer&tag=content
 | 45-60 days | Birds from swap meets, auctions, or unfamiliar breeders | Accounts for stress-delayed symptom onset |
 | 60 days | Birds with unknown history or rehomed birds | Maximum safety for unknown background |
 
-The standard recommendation you'll see is 30 days. That's the floor, not the target. Thirty days catches most common illnesses. Forty-five to sixty days catches the rest and is what I personally use when I'm bringing in birds from any source I haven't worked with before.
+The standard recommendation you'll see is 30 days. That's the floor, not the target. Thirty days catches most common illnesses. Forty-five to sixty days catches the rest, and it's the better choice for birds from any source you haven't bought from before, such as a swap meet, an auction, or an unfamiliar breeder.
 
 Here's why: many respiratory pathogens have incubation periods of 4 to 14 days, but birds under stress can suppress symptoms until they stabilize in a new environment. A bird that looks perfect on day 10 may start showing signs by day 25 once stress hormones settle and latent infections surface.
 

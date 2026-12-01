@@ -14,7 +14,7 @@ faqs:
  - q: "Will a broody hen lose too much weight to be healthy?"
    a: "She'll lose weight, but a healthy hen who entered broodiness in good condition and has access to food and water daily will typically recover within 2 to 3 weeks of resuming normal activity. Watch for a very pale or shrunken comb, weakness, or inability to walk normally. Those are signs she needs to be pulled off the nest regardless of your plans."
  - q: "Can I give a broody hen eggs from another breed to hatch?"
-   a: "Yes. She doesn't know or care what breed the eggs are. I've had Buff Orpingtons successfully hatch Marans eggs, Cream Legbar eggs, and once a batch of duck eggs (the duck imprinting situation afterward was chaotic, fair warning). The only limit is clutch size relative to her body size. A standard hen can reliably cover 10 to 12 large eggs or up to 15 small bantam eggs."
+   a: "Yes. She doesn't know or care what breed the eggs are, so a broody hen of one breed can hatch eggs from another breed, such as a Buff Orpington sitting on Marans or Cream Legbar eggs. Duck eggs can work too, but they take longer to hatch than chicken eggs, and ducklings raised by a hen may imprint on her and behave differently from chicks, so plan extra space and water access. The only limit is clutch size relative to her body size. A standard hen can reliably cover 10 to 12 large eggs or up to 15 small bantam eggs."
  - q: "My broody won't leave the nest to eat. What should I do?"
    a: "Physically remove her once a day and place her in front of food and water. Some hens are so committed they won't break the loop voluntarily. Hold her near the water and dip her beak lightly if needed. If she's been sitting for over 48 hours without eating or drinking, this daily intervention is necessary, not optional. A hen who becomes too weak to stand is a serious problem."
  - q: "Can two hens share a broody nest?"
@@ -66,7 +66,7 @@ Here's what the "aww, she wants babies" framing glosses over.
 
 A broody hen can lose 20 to 35 percent of her body weight over three weeks. She's barely eating, barely drinking, burning energy keeping eggs at incubation temperature around the clock. A hen who went into broodiness looking healthy comes out visibly depleted: pale comb, dull feathers, muscle condition that takes weeks to rebuild.
 
-She's also immunocompromised during this period and vulnerable to lice and mites, which thrive in the warm, still environment under a sitting hen. I've pulled broodies off nests to find serious infestations the hen was too focused to notice. Check under her wings and around the vent regularly if you're letting her sit.
+She's also immunocompromised during this period and vulnerable to lice and mites, which thrive in the warm, still environment under a sitting hen. A hen this focused on the nest won't react to an infestation, so don't wait for signs. Check under her wings and around the vent regularly if you're letting her sit. Look for crawling specks, clusters of eggs at the base of feathers, and scabby or reddened skin, and treat her before she goes back to the flock.
 
 Then there's the nest box problem. A broody hen doesn't share. She'll claim the single most popular box, and your other hens will either pile eggs next to her (where they get broken or buried), lay on the floor, or somewhere creative and inconvenient outside. Your whole flock's egg production dips while one hen stages a sit-in.
 

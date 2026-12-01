@@ -26,9 +26,9 @@ faqs:
 lastmod: 2026-07-08
 ---
 
-If you're reading this, there's a good chance your local chicken-keeping group just blew up with scary news, or your neighbor lost their flock, or you saw a headline and typed "avian flu backyard chickens" into Google at 11pm. I know that feeling. The first time a case was confirmed in my county, I walked out to my coop before I even finished reading the article. You want to know if your birds are at risk, what you can actually do, and whether you should be worried.
+If you're reading this, there's a good chance your local chicken-keeping group just blew up with scary news, or your neighbor lost their flock, or you saw a headline and typed "avian flu backyard chickens" into Google at 11pm. That reaction is common, and the urge to go check the coop right away makes sense. You want to know if your birds are at risk, what you can actually do, and whether you should be worried.
 
-Here's what I tell people: avian influenza is genuinely serious, and a lot of the advice floating around online is either too vague to act on or written for commercial operations with biosecurity budgets bigger than most people's mortgages. This is for the person with six hens and a garden coop, or maybe twenty birds in a mixed flock. Real information for real setups.
+Here's the short version: avian influenza is genuinely serious, and a lot of the advice floating around online is either too vague to act on or written for commercial operations with biosecurity budgets bigger than most people's mortgages. This is for the person with six hens and a garden coop, or maybe twenty birds in a mixed flock. Real information for real setups.
 
 ## What You're Actually Dealing With
 
@@ -38,7 +38,7 @@ The virus spreads primarily through wild waterfowl, which are often asymptomatic
 
 What makes the current situation particularly difficult is that migrating waterfowl carry the virus across huge geographic areas. HPAI doesn't stay put in one state or one flyway. Flocks in Iowa, Texas, Colorado, and the mid-Atlantic states have all dealt with confirmed cases in recent years, and backyard flocks are not exempt. The USDA confirmed cases in backyard and exhibition flocks, not just commercial houses.
 
-One thing people underestimate: you can track it in yourself. The virus survives on boots, clothing, tires, and equipment. If you visit a feed store, a poultry swap, or a friend's farm, you're a potential vector. I made this mistake years ago, going to a poultry swap and walking back into my coop the same afternoon. I didn't lose birds that time, but I was lucky, not careful.
+One thing people underestimate: you can track it in yourself. The virus survives on boots, clothing, tires, and equipment. If you visit a feed store, a poultry swap, or a friend's farm, you're a potential vector. The riskiest move is going straight from a place with other poultry back into your coop. Change shoes and outer layers first, wash your hands, and if you can, wait before handling your birds. Skipping that step and getting away with it is luck, not good biosecurity.
 
 ## Practical Biosecurity That Actually Works
 

@@ -40,7 +40,7 @@ I see people conflate "organic" with "better feed" all the time, and those are g
 
 But there are real reasons to care about that distinction. If you're selling eggs at a farmers market and your customers care about pesticide residues, organic feed matters to your brand. If you're feeding chickens that are also providing meat for your family and you have concerns about what accumulates in fat tissue, organic feed is a reasonable choice. If you're just trying to keep laying hens in the backyard and you eat the eggs yourself with no particular feelings about conventional agriculture, you might decide the price gap isn't worth it to you. All of those are defensible positions.
 
-## What I Actually Look for in a Feed Label (Organic or Not)
+## What to Actually Look for in a Feed Label (Organic or Not)
 
 Before I care about the organic certification, I want to see the protein percentage and the ingredient list. [Laying hens need 16-18% protein](/how-much-to-feed-chickens-per-day/). Some feeds go higher, but anything above 18% for a standard laying hen is honestly overkill and probably a waste of money. Below 16% and you'll see it in your shells, which get thin and fragile, and in overall egg production.
 
@@ -80,7 +80,6 @@ Where I do think organic feed makes a difference is in what it doesn't contain. 
 - [food-grade 5-gallon bucket](https://amzn.to/3example)
 - [A 31-gallon Behrens can](https://amzn.to/3example)
 - [Павел Гавриков](https://www.pexels.com/@79376109)
-- here is genuinely mixed
 
 One thing people underestimate is how quickly organic feed can go rancid or grow mold, especially in summer. Because organic feeds don't use synthetic preservatives, the fats in the grain oxidize faster. A 50-pound bag of organic layer feed left in a hot garage for six weeks is a 50-pound bag of garbage.
 

@@ -28,7 +28,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 If you've spent any time on chicken forums or at a farm supply store in spring, you've almost certainly run into someone who swears by ISA Browns. And if you're here, you're probably trying to figure out whether the hype is real or whether you're about to fall for the chicken equivalent of a used car sales pitch.
 
-Here's what I tell people who ask me about ISA Browns: the hype is mostly real, but it comes with a trade-off that the hatchery websites skim right past. Understanding that trade-off is the whole ballgame.
+Here's the short version: the hype is mostly real, but it comes with a trade-off that the hatchery websites skim right past. Understanding that trade-off is the whole ballgame.
 
 ## What an ISA Brown Actually Is
 
@@ -48,7 +48,7 @@ This matters to backyard keepers because it explains both why ISA Browns perform
 
 ISA Browns are known for exceptionally heavy egg production, which can surprise keepers used to heritage breeds like Barred Rocks, Black Australorps, Easter Eggers, and Buff Orpingtons.
 
-These hens routinely lay 300 to 320 eggs per year in their first laying cycle. That's not a marketing claim. That's a medium-brown egg, nearly every single day, from around 18 to 20 weeks of age through their first molt. A flock of six ISA Browns at peak production will bury you in eggs. I've given away more dozens than I can count.
+These hens routinely lay 300 to 320 eggs per year in their first laying cycle. That's not a marketing claim. That's a medium-brown egg, nearly every single day, from around 18 to 20 weeks of age through their first molt. A flock of six ISA Browns at peak production will bury you in eggs. Say you keep six hens and each lays 5 eggs in a week. That's 30 eggs, or 2.5 dozen, every week. Line up neighbors, friends, or a local food pantry before the flock hits peak, because the surplus arrives fast.
 
 The eggs themselves are medium to large, with a warm brown shell. Nothing unusual there. But the consistency is what people don't expect. With most heritage breeds, you'll see noticeable drops in winter even with supplemental lighting. ISA Browns are more resilient to that, especially in their first year. Not immune to it, but more resilient.
 
@@ -60,7 +60,7 @@ This is the part that gets people.
 
 Commercial hybrids like ISA Browns are bred to produce at such an accelerated rate that it puts enormous strain on their reproductive systems. A heritage hen might lay 200 eggs a year for five or six years. An ISA Brown lays 300+ in year one, noticeably less in year two, and by year three, many keepers are dealing with serious health problems: internal laying, egg yolk peritonitis, reproductive tumors, prolapsed vents. These aren't rare edge cases. They're common enough that I'd call them expected outcomes for a significant percentage of ISA Brown hens.
 
-I lost two ISA Browns to reproductive issues before they hit three years old. One to egg yolk peritonitis, one to what the vet suspected was an ovarian tumor. Neither had shown any signs of illness until things were already bad. That's typical with these birds.
+Reproductive disease in ISA Browns often shows up late. A hen with egg yolk peritonitis or an ovarian tumor can look normal until the problem is advanced, so deaths before three years old are a realistic outcome. Watch for the quieter warning signs: a hen who stands upright like a penguin, a swollen or hanging abdomen, weight loss despite a full crop, pale comb, lethargy, or a sudden drop in laying. Handle each hen now and then and feel the abdomen and keel, because changes there can show up before behavior does. If a hen shows any of these signs, separate her and call a vet who treats poultry.
 
 What this means practically: if you're the kind of keeper who gets deeply attached to individual birds and intends to keep a pet chicken for seven or eight years, ISA Browns may not be the right fit for you. If you're running a production-focused flock and you're comfortable cycling birds out after two or three years, they're outstanding.
 
@@ -68,7 +68,7 @@ There's no judgment in either approach. You just need to go in knowing.
 
 ## Temperament and Flock Dynamics
 
-Genuinely one of the nicest production birds you'll keep. ISA Browns tend to be curious, calm, and quick to bond with their keepers. They're not as lap-chicken tame as a Silkie, but compared to Leghorns, which can be flighty and high-strung, ISA Browns are remarkably easy to handle. I've recommended them to people with kids specifically for this reason.
+Genuinely one of the nicest production birds you'll keep. ISA Browns tend to be curious, calm, and quick to bond with their keepers. They're not as lap-chicken tame as a Silkie, but compared to Leghorns, which can be flighty and high-strung, ISA Browns are remarkably easy to handle. That makes them a sensible choice for families with kids. As with any chicken, teach children to move slowly, and have them wash their hands after handling birds or eggs.
 
 In a mixed flock, they hold their own without being aggressive. They're not dominant birds, so if you're mixing them with assertive breeds like Rhode Island Reds or Welsummers, keep an eye on pecking order dynamics during integration. Standard integration protocols apply: divide the coop with hardware cloth for a week or two before combining the groups.
 
@@ -76,7 +76,7 @@ One thing worth knowing: ISA Browns are almost always sex-linked at hatch, meani
 
 ## Feeding and Care
 
-No exotic requirements here. A quality 16-18% protein layer pellet works well for the majority of their laying life. I currently feed my laying flock Purina Layena Plus Omega-3 (around $25-28 for a 40-pound bag depending on your area), and ISA Browns do well on it. During heavy production periods, I supplement with extra calcium through crushed oyster shell offered free-choice in a separate container rather than mixed into the feed. Hens will regulate their own calcium intake better than you can dose it for them.
+No exotic requirements here. A quality 16-18% protein layer pellet works well for the majority of their laying life, and a complete layer feed such as Purina Layena Plus Omega-3 is one example of the type. During heavy production periods, offer extra calcium through crushed oyster shell free-choice in a separate container rather than mixed into the feed. Hens will regulate their own calcium intake better than you can dose it for them.
 
 Because they lay so heavily, don't skimp on calcium. Soft-shelled eggs are one early sign they're coming up short. The [Manna Pro Oyster Shell](https://www.amazon.com/Manna-Pro-Crushed-Oyster-Shell/dp/B0002DJPLU?tag=contentportfo-20) (affiliate link) is a reliable, affordable option.
 

@@ -70,7 +70,7 @@ I used to think a covered run was mainly a hawk problem. Then I had a gray fox, 
 
 Hardware cloth on the top is ideal but expensive for large runs. A lot of keepers use welded wire or even deer netting for the top and reserve the heavy hardware cloth for the walls. That's a reasonable compromise for large free-range areas. For a small dedicated run under 200 square feet, just cover the whole thing in half-inch hardware cloth and sleep better.
 
-## Timing, Locks, and the One Mistake I Keep Seeing
+## Timing, Locks, and the One Mistake Seen Too Often
 
 Foxes are typically most active between 4:30 and 7:30 a.m. and from about an hour before sunset until full dark, according to the Cornell Lab of Ornithology and similar wildlife tracking resources.
 

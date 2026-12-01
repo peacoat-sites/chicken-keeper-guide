@@ -51,7 +51,7 @@ Hawks and owls take birds during the day and night respectively. Aerial predator
 
 Dogs, strays and neighbor-owned alike, kill more backyard chickens than most people realize. They often kill for the chase rather than food, leaving carnage but not consuming the birds. It's an awkward conversation to have with a neighbor, but it's a real threat.
 
-Knowing what's actually in your area changes everything. Set up a trail cam near your coop before doing anything else if you're not sure. I use a basic Bushnell model and check it every morning. You'll know within a week what you're up against.
+Knowing what's actually in your area changes everything. If you're not sure, set up a trail cam near your coop before doing anything else. A basic model is enough. Check the footage every morning, and note the time stamps, since the hour of a visit helps narrow down the species. You'll know within a week what you're up against.
 
 ## Hardware Cloth Is Non-Negotiable
 
@@ -81,11 +81,11 @@ The horizontal apron works well for retrofitting an existing coop and is faster 
 
 Most predator attacks happen at night. This sounds obvious, but the implications matter. A coop that's properly locked at night is dramatically safer than one with a simple latch or, worse, a door propped closed with a rock.
 
-For latches, you need something with multiple steps to open, because raccoons can figure out single-action latches given enough time and motivation. Carabiner-style clips added to a barrel bolt work well. A true two-step latch like a locking slide bolt with a pin through the hasp is even better. I use a padlock on my main coop door during spring and summer when predator activity is highest around here. It feels excessive until the night it isn't.
+For latches, you need something with multiple steps to open, because raccoons can figure out single-action latches given enough time and motivation. Carabiner-style clips added to a barrel bolt work well. A true two-step latch like a locking slide bolt with a pin through the hasp is even better. A padlock on the main coop door is worth considering too, especially in spring and summer when predator activity tends to peak. It feels excessive until the night it isn't.
 
 A good automatic door closes at dusk and opens at dawn without you having to be there, which means your birds are locked up safely even on nights when you forget or arrive home late. The [ChickenGuard](https://www.amazon.com/s?k=chickenguard+automatic+coop+door&tag=contentportfo-20) and the [Omlet Automatic Door](https://www.amazon.com/s?k=omlet+automatic+chicken+coop+door&tag=contentportfo-20) are both solid options with good track records. Expect to spend $150 to $250 for a reliable unit.
 
-Check your coop for gaps regularly. Seasonal temperature changes cause wood to expand and contract, creating openings that weren't there six months ago. I do a full inspection every spring and fall, checking every seam, corner, and ventilation gap with fresh eyes.
+Check your coop for gaps regularly. Seasonal temperature changes cause wood to expand and contract, creating openings that weren't there six months ago. Do a full inspection every spring and fall, checking every seam, corner, and ventilation gap with fresh eyes. Use a quarter as a gauge, and fix anything larger than 1/2 inch right away.
 
 ## Step-by-Step: Predator-Proofing Your Existing Coop
 

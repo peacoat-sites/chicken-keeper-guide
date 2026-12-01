@@ -79,8 +79,6 @@ A few options that actually work.
 - [Municode.com](https://library.municode.com)
 - [@ Prestige by Nature](https://www.pexels.com/@prestige-by-nature-1116200106)
 - Livestock. Talk
-- before the chicks arrived
-- and roosters are legal where you are
 
 #### Can I keep a rooster if I have a backyard chicken permit?
 

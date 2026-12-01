@@ -42,7 +42,7 @@ Body conformation matters too. Mediterranean-type birds tend to be lighter, tigh
 
 Dark-feathered breeds absorb more solar radiation. On a sunny day in a run without adequate shade, a Black Australorp gets hotter than a White Leghorn standing right next to it. I ran an informal test with a non-contact thermometer one summer and the surface temperature difference between black and white feathers was measurable. Not scientific, but enough to make me rethink some choices.
 
-## The Breeds I'd Actually Recommend
+## The Breeds Actually Worth Recommending
 
 | Breed | Origin | Comb Type | Body Size | Key Heat Advantage | Temperament | Availability |
 | --- | --- | --- | --- | --- | --- | --- |

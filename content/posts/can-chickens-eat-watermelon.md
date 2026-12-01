@@ -64,7 +64,7 @@ The rind is also fine, and in some ways it's the most interesting part nutrition
 
 When a whole half-melon is placed cut side down in the run, dominant hens will guard it and the lowest-ranking birds often get none. This is a common issue in backyard flocks. Cut it into multiple smaller chunks and distribute them in different spots.
 
-## How I Actually Feed It
+## How to Actually Feed It
 
 A practical approach is to cut the melon into 4-6 inch wedge sections and place them cut-side up or cut-side down in two or three locations around the run. In peak summer heat, offering watermelon two or three times a week when temperatures push above 90°F is a reasonable frequency. Freezing it first is optional, though many keepers do. The research on frozen treats for poultry is mostly anecdotal, but the practical argument makes sense: a cold melon on a 95-degree day takes longer to eat, which means more time in the shade and slower consumption.
 

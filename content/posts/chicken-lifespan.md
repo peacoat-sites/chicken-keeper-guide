@@ -75,7 +75,7 @@ According to the University of California Davis poultry extension, reproductive 
 
 Marek's disease deserves a mention because it's misunderstood. Birds vaccinated at the hatchery (most commercially sourced chicks are) are protected from the severe paralytic form, but the vaccine doesn't prevent infection or transmission. Marek's can still flare up under stress in older birds as a more subtle immune-suppressive disease. The subtle immune-suppressive form can be hard to identify without veterinary guidance.
 
-## Worked Examples From My Flock
+## Worked Examples
 
 **Example: Small flock of four ISA Browns, started from chicks, fully confined run:**
 For example, if four ISA Browns are fed well and kept in a clean, predator-secure coop, all four might lay heavily in years one and two. By year three, internal laying issues could affect two birds. One might die at 3.5 years from egg yolk peritonitis confirmed by a vet exam, another be euthanized humanely at four after a prolonged decline, and the remaining two live to roughly five and five and a half before declining rapidly within the same six-month window, giving an average lifespan of around 4.7 years.

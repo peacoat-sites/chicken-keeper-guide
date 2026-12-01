@@ -94,15 +94,15 @@ Feed quality matters, but the difference between a $22 bag of Purina Layena and 
 
 Where you genuinely can save:
 
-**Breed selection.** A production red or ISA Brown costs $4-$6 as a chick and lays 280-300 eggs per year. An ornamental or rare breed might cost $20-$60 as a pullet and lay 150-200 eggs. If eggs are the primary goal, stick with sex-linked production breeds. I love my Easter Eggers for the egg color, but they're not production machines.
+**Breed selection.** A production red or ISA Brown costs $4-$6 as a chick and lays 280-300 eggs per year. An ornamental or rare breed might cost $20-$60 as a pullet and lay 150-200 eggs. If eggs are the primary goal, stick with sex-linked production breeds. Breeds kept for egg color, such as Easter Eggers, are a fine choice for a colorful basket, but they are not production machines, so budget for fewer eggs per hen.
 
-**Free ranging.** Even two to three hours of daily ranging reduces feed consumption noticeably and gives you better yolk color without any supplement. This requires a secure perimeter or a watchful eye, but the savings are real. I've estimated 15-20% feed reduction during heavy-ranging months.
+**Free ranging.** Even two to three hours of daily ranging reduces feed consumption noticeably and gives you better yolk color without any supplement. This requires a secure perimeter or a watchful eye, but the savings are real. To measure them for your own flock, weigh or count the scoops of feed used per week in a low-ranging month, then compare with a heavy-ranging month. For example, if a flock uses a 50-pound bag every four weeks and ranging stretches that to five weeks, that is a 20% drop in feed bought per week.
 
 **DIY feeders and waterers.** A 5-gallon bucket nipple waterer costs maybe $12 in parts and lasts indefinitely. A decent hanging feeder from Premier 1 or Little Giant runs $20-$35 and lasts for years. These are worth buying quality once. (Note: this site may earn a commission on Amazon purchases.)
 
-What surprised me most after ten years is how the costs become almost invisible once you're past the startup phase. The $25 bag of feed is just part of the month. The occasional vet expense is annoying but manageable. The startup costs are real and front-loaded, which is why the first year always feels expensive.
+The costs become almost invisible once you're past the startup phase. The $25 bag of feed is just part of the month. The occasional vet expense is annoying but manageable. The startup costs are real and front-loaded, which is why the first year always feels expensive. Spreading the startup total over several years, as in the egg math above, gives a truer picture of the ongoing cost.
 
-After ten years, I'm still in this. The math has never fully worked out on paper. But I went out to the coop this morning at 7am in January, cracked four eggs for breakfast, and the yolks were a color you don't see in grocery store eggs. That's the real answer to whether it's worth it.
+The math may never fully work out on paper. The case for keeping chickens rests on what a spreadsheet misses: fresh eggs with yolks a color you don't often see in grocery store eggs, a morning routine in the coop, and knowing exactly how your food was raised. If those matter to you, that's the real answer to whether it's worth it.
 
 *Photo: [Bruna Fossile](https://www.pexels.com/@bruna-fossile-183845208) via Pexels*
 

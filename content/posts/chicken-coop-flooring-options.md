@@ -27,7 +27,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Nobody warns you about the floor. You research breeds for weeks, obsess over nesting box dimensions, argue with yourself about automatic waterers, and then you throw down some pine shavings on bare dirt and call it done. I did exactly this with my first coop in 2015. By the following spring I had a muddy, ammonia-soaked mess that took a full weekend to rehabilitate, and two hens with scaly leg mite problems I'm convinced were made worse by the damp conditions underfoot.
+Nobody warns you about the floor. You research breeds for weeks, obsess over nesting box dimensions, argue with yourself about automatic waterers, and then you throw down some pine shavings on bare dirt and call it done. That shortcut tends to backfire by the following spring, when the dirt has turned into a muddy, ammonia-soaked mess that takes a full weekend to clean up. Damp conditions underfoot also make it harder to keep legs healthy, so check feet and legs regularly for raised, crusty scales, which can signal scaly leg mites.
 
 The floor is the foundation of your whole biosecurity system. Get it wrong and you're fighting moisture, pathogens, and predators on three fronts simultaneously.
 
@@ -60,11 +60,11 @@ Solid floors are what I'd recommend for any permanent coop. Poured concrete, pre
 
 ## Plywood, Vinyl, and the Upgrade Most People Skip
 
-Three-quarter-inch pressure-treated plywood is what I currently use in two of my three permanent coops. It handles weight, it's easy to cut and work with, and if you seal the joints with a waterproof construction adhesive and roll a coat or two of porch paint on the surface, it'll last 8-10 years without rotting through.
+Three-quarter-inch pressure-treated plywood is a solid choice for a permanent coop. It handles weight, it's easy to cut and work with, and if you seal the joints with a waterproof construction adhesive and roll a coat or two of porch paint on the surface, it'll last 8-10 years without rotting through.
 
 The upgrade almost no one talks about: vinyl flooring on top of the plywood. I'm not joking. A $40 remnant piece of sheet vinyl from a flooring store, cut to fit and stapled down at the edges, transforms cleanup completely. Manure doesn't soak into the wood. You can spray it down with a hose and a diluted white vinegar solution or a dedicated cleaner like Poultry Shield (which actually works, unlike a lot of products in this category). The surface stays cleaner between deep cleans, and when the vinyl eventually wears out, you rip it up and staple down a new piece. Your plywood underneath looks almost new.
 
-I stumbled onto this when a neighbor doing kitchen renovations offered me their leftover flooring. I put it in as an experiment. I've now done it in every coop since.
+Vinyl is easy to source cheaply. Flooring stores often sell leftover remnants at a discount, and a neighbor doing a kitchen renovation may have offcuts they'd happily give away. Measure your coop floor first, since a single unbroken piece with no seams works best.
 
 ## The Deep Litter Method: What It Actually Requires
 
@@ -74,20 +74,15 @@ The method works like this: you start with 4-6 inches of carbon-rich bedding (pi
 
 Done incorrectly, you get a wet, anaerobic, ammonia-producing mat that's worse than just cleaning regularly.
 
-The things that kill a deep litter system: insufficient ventilation (you need much more than you think, even in winter), a waterer that drips or tips over, a floor space so small that the birds compact everything too quickly, and starting on bare dirt where moisture wicks up from below. On a sealed plywood or concrete floor, with a nipple waterer like the Harris Farms Hanging Drinker to eliminate spillage, and with [good ridge or soffit ventilation](/chicken-coop-ventilation/), deep litter genuinely works well. I run it through the whole winter in zone 6b and ammonia is never an issue.
+The things that kill a deep litter system: insufficient ventilation (you need much more than you think, even in winter), a waterer that drips or tips over, a floor space so small that the birds compact everything too quickly, and starting on bare dirt where moisture wicks up from below. On a sealed plywood or concrete floor, with a nipple waterer like the Harris Farms Hanging Drinker to eliminate spillage, and with [good ridge or soffit ventilation](/chicken-coop-ventilation/), deep litter genuinely works well, even through winter. Test it by stirring the litter: if you smell ammonia or the bedding feels damp, add dry shavings and fix the ventilation or water leak before it gets worse.
 
 One advantage that's often overlooked is how warm the coop stays. Active decomposition generates real heat. Not enough to replace a heat lamp in extreme cold, but enough to take the edge off.
 
 ## Rubber Stall Mats: Underrated, Underused
 
-## Sources
-
-- [Thanh Lâm](https://www.pexels.com/@thanh-lam-822158566)
-- breeds for weeks
-
 I want to make a case for rubber stall mats as a base layer in coops with existing concrete or compacted gravel floors. The 4x6-foot, 3/4-inch mats sold for horse stalls at Tractor Supply run about $55 each currently. They're heavy (around 100 pounds per mat), which is actually a feature since they don't shift, they insulate the floor from cold, and they're easy on feet.
 
-On top of the mat you still run bedding. But the mat prevents the "cold slab" problem that makes concrete coops so uncomfortable in winter, and it gives you a cleanable base that you can pull out and scrub with a stiff brush twice a year. I've got two of these in my third coop, which has a poured concrete floor from the structure's previous life as a small equipment shed. The birds visibly prefer that space in February.
+On top of the mat you still run bedding. But the mat prevents the "cold slab" problem that makes concrete coops so uncomfortable in winter, and it gives you a cleanable base that you can pull out and scrub with a stiff brush twice a year. This works especially well in a coop with a poured concrete floor, such as a converted equipment shed. Birds tend to favor the warmer, softer footing in the coldest months.
 
 ---
 

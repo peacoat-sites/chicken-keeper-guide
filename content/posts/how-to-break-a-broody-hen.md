@@ -100,7 +100,7 @@ Here's what actually works. The most effective method is the broody breaker cage
 - Repeatedly removing her from the nest box and letting her go back. She'll just return.
 - Blocking off the nest boxes. This stresses the whole flock.
 - Ice packs under the hen. Cold water or ice in the nest can theoretically help cool her belly, but it's inconsistent and messy in practice.
-- "Dunking" her underside in cold water. Some people swear by this old folk remedy. I've never found it reliably effective, and it adds unnecessary handling stress.
+- "Dunking" her underside in cold water. Some people swear by this old folk remedy. It isn't reliably effective, since the hormone driving the behavior stays high after she dries off, and it adds unnecessary handling stress.
 
 ## Protecting Her Health While She's Broody (or Breaking)
 

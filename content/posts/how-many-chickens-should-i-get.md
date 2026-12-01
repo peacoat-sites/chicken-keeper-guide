@@ -85,7 +85,7 @@ Rather than guessing, walk through this process before you order chicks or head 
 
 **Step 6: Verify local rules.** Before you finalize anything, call or email your local planning or zoning office. Ask specifically about the maximum number of hens allowed and whether roosters are permitted on your lot size.
 
-[Storey's Guide to Raising Chickens](https://www.amazon.com/dp/1612129552?tag=contentportfo-20) is one of the most practical references I've ever used if you're still figuring out breed selection. It covers breeds, flock sizing, feeding, and health in a way that's actually readable and grounded in real-world keeping.
+[Storey's Guide to Raising Chickens](https://www.amazon.com/dp/1612129552?tag=contentportfo-20) is a practical reference if you're still figuring out breed selection. It covers breeds, flock sizing, feeding, and health in a way that's readable and grounded in real-world keeping.
 
 ## What Happens When You Get It Wrong
 
@@ -101,7 +101,7 @@ A good [poultry health reference like The Chicken Health Handbook](https://www.a
 
 ## Sources
 
-Once you know your number, set up before the birds come home. This sounds obvious, but I can't count how many people I've talked to who ordered chicks before the coop was finished and ended up with a cardboard box situation in the garage for three weeks longer than planned.
+Once you know your number, set up before the birds come home. This sounds obvious, but it's easy to order chicks before the coop is finished, and then a cardboard box in the garage becomes a temporary brooder for weeks longer than planned. Chicks grow fast and outgrow a box quickly, so finish the coop, run, feeder, waterer, and bedding first, or at least confirm a firm completion date before you place the order.
 
 Have everything dialed in before day one. It makes a real difference.
 

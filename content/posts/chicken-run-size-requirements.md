@@ -10,7 +10,7 @@ slug: "chicken-run-size-requirements"
 affiliate_disclosure: false
 faqs:
  - q: "Can chickens live in a run without ever free-ranging?"
-   a: "Yes, and many do very successfully. The key is giving them enough space (think 20 square feet per bird or more), good enrichment, and active ground management. I've kept confined flocks that were healthy, productive, and behaviorally normal for years. The mistake is assuming confinement automatically means suffering. It doesn't if you set it up thoughtfully."
+   a: "Yes, and many do very successfully. The key is giving them enough space (think 20 square feet per bird or more), good enrichment, and active ground management. Confined flocks can stay healthy, productive, and behaviorally normal for years when those three things are in place. The mistake is assuming confinement automatically means suffering. It doesn't if you set it up thoughtfully."
  - q: "Is there a minimum run size that works for any breed?"
    a: "Not really a universal number, but 10 square feet per bird is a starting floor for standard-size breeds in a managed situation where birds also have coop space. Go lower than that and you're gambling with bird health and behavior. Some breed-specific considerations apply: active foragers need more, docile dual-purpose breeds can manage on slightly less."
  - q: "How do I know if my current run is too small?"
@@ -18,7 +18,7 @@ faqs:
  - q: "Does coop size count toward run space requirements?"
    a: "In some guidelines, yes, and the birds do use the coop floor during the day to a small degree. But in practical terms, I count them separately. Coop space is for sleeping and laying. Run space is for living, foraging, and movement. Don't try to stretch your run numbers by including the coop floor."
  - q: "What's the biggest run I've seen backyard keepers wish they'd built?"
-   a: "Every single person I've talked to who has chickens longer than two years wishes they'd built bigger. Bigger run, bigger coop. I've never once heard someone say 'I really wish I had less space.' Build as big as your yard and budget allow on day one. Future you will be grateful."
+   a: "Most keepers who stay with chickens for a few years end up wanting more room, and running out of space is one of the most common reasons people rebuild. Extra space is rarely regretted, while too little forces costly expansions. Build as big as your yard and budget allow on day one, and size the run and coop for the flock you expect to have in two years. Future you will be grateful."
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"
@@ -59,7 +59,7 @@ Cramped runs compact the soil fast, turning it into a feces-heavy breeding groun
 
 Look at feather condition. A hen with bare patches on her back or a ratty tail usually means one of two things: either a rooster or bully is the culprit, or the birds don't have room to get away from each other. Space solves the second problem entirely.
 
-Foot health suffers too. Muddy, bare, compacted runs cause bumblefoot, a staph infection that enters through small cuts on the foot pad. Once it's established, treating it is a real headache. [Vetericyn wound spray](https://www.amazon.com/s?k=vetericyn+poultry+spray) gets used heavily at my place for exactly that reason, but prevention through better space and ground management is infinitely smarter.
+Foot health suffers too. Muddy, bare, compacted runs cause bumblefoot, a staph infection that enters through small cuts on the foot pad. Once it's established, treating it is a real headache. A wound spray like [Vetericyn wound spray](https://www.amazon.com/s?k=vetericyn+poultry+spray) is useful for cleaning minor foot cuts, and checking foot pads for swelling or dark scabs during regular handling helps you catch problems early. Still, prevention through better space and ground management is infinitely smarter.
 
 ## Breed Size and Temperament Change Everything
 
@@ -85,7 +85,7 @@ Will your birds free-range daily? Fully confined? Do you have a tractor you'll r
 Calculate your target square footage, then pad it. Runs always feel smaller once they're built and occupied. The extra space costs very little in materials relative to the total build.
 
 **Step 4: Consider the height.**
-A 4-foot run sounds usable until you're collecting a sick bird, raking wet bedding, or managing an injury. I won't build under 6 feet tall anymore. Walk-in runs are worth every penny. Your back will thank you by year three.
+A 4-foot run sounds usable until you're collecting a sick bird, raking wet bedding, or managing an injury. Build at least 6 feet tall so you can stand upright inside. Walk-in runs are worth every penny. Your back will thank you by year three.
 
 **Step 5: Plan for ground management.**
 Bare dirt is just one option. Deep litter with wood chips, a sand base, or rotating grass panels all change how your space performs. A 100 square foot run with rotating grass or deep wood chip litter works better in practice than 120 square feet of compacted bare dirt. [Quality hardware cloth](https://www.amazon.com/s?k=hardware+cloth+half+inch+chicken+run) for the floor and sides gives you security, and mulch or free wood chips from a local arborist can transform the interior.

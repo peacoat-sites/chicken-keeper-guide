@@ -42,7 +42,7 @@ Look for these core traits:
 
 [Heavy dual-purpose breeds](/dual-purpose-chicken-breeds/) check most of these boxes. That's not a coincidence. They were bred for generations to be manageable by ordinary farm families, not poultry specialists.
 
-## The Five Breeds I Recommend Without Hesitation
+## The Five Breeds Recommended Without Hesitation
 
 | Breed | Temperament | Eggs/Year | Cold Hardy | Beginner Rating |
 | --- | --- | --- | --- | --- |

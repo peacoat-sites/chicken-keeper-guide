@@ -39,7 +39,7 @@ Panting with the beak open. Wings held out from the body. Lethargy and reluctanc
 
 ## The Coop Situation Is Probably Making It Worse
 
-Here's what I tell people who are surprised their chickens are struggling: the coop is often the problem. A well-insulated coop that's great in February becomes an oven in August. Dark-colored metal or asphalt roofing absorbs heat all day and radiates it back all night. Poor ventilation traps ammonia and hot air together, which makes heat stress dramatically worse.
+When chickens are struggling in the heat, the coop is often the problem. A well-insulated coop that's great in February becomes an oven in August. Dark-colored metal or asphalt roofing absorbs heat all day and radiates it back all night. Poor ventilation traps ammonia and hot air together, which makes heat stress dramatically worse. To check yours, step inside mid-afternoon and again an hour after dusk. If the air feels stuffy or smells of ammonia, or it's noticeably hotter than the shade outside, the coop is working against your birds.
 
 Ventilation is the single most impactful thing you can control in a heat wave. Open every vent you have. If your coop has hardware cloth windows with shutters, get them open fully. If you have a solid roof vent, make sure it's unobstructed. Hot air rises, so high ventilation points are more effective than low ones. A ridge vent is worth its weight in gold during summer.
 
@@ -57,7 +57,7 @@ Warm water sits untouched. Birds often won't drink from lukewarm water on a hot 
 
 Place water stations in the shadiest parts of the run. Shade under a tree or a tarp is cooler than shade under a solid roof panel that's been baking in the sun. Also put a waterer inside the coop itself, because birds that don't feel like going outside during peak heat will still need to drink.
 
-I really like the [Harris Farms Galvanized Poultry Waterer](https://www.amazon.com/s?k=harris+farms+galvanized+poultry+waterer) for hot weather because the metal stays cooler longer than plastic. For a larger flock running through the worst of a heat wave, a 5-gallon gravity waterer with a few frozen bottles dropped in can keep water drinkable for hours *(affiliate link, we may earn a commission on purchases)*.
+The [Harris Farms Galvanized Poultry Waterer](https://www.amazon.com/s?k=harris+farms+galvanized+poultry+waterer) is a good fit for hot weather because the metal stays cooler longer than plastic. For a larger flock running through the worst of a heat wave, a 5-gallon gravity waterer with a few frozen bottles dropped in can keep water drinkable for hours *(affiliate link, we may earn a commission on purchases)*.
 
 ## Creating Shade and Cooling Spots That Actually Work
 

@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most people end up on this page because something is wrong with their flock and they're not sure what, or they found [mites on a bird](/mites-on-chickens/) and panicked, or someone in their chicken group told them "just use ivermectin" without explaining how. You might be wondering whether it's even safe, whether it affects your eggs, how much to actually give, and why the bottle in front of you doesn't say anything about chickens. All of that is completely reasonable.
 
-Here's what I tell people who are new to this: ivermectin works, it's widely used by backyard keepers, and the dosing is more forgiving than you'd think once you understand the basics. But there are a few things worth getting straight before you pull the plunger.
+Here's the short version for anyone new to this: ivermectin works, it's widely used by backyard keepers, and the dosing is more forgiving than you'd think once you understand the basics. But there are a few things worth getting straight before you pull the plunger.
 
 ## What You're Actually Treating (And Why It Matters Before You Dose)
 
@@ -55,13 +55,13 @@ Each of these has a different concentration, which is where dosing mistakes happ
 
 Here's where I want to be specific, because vague advice is useless.
 
-**Ivermectin 1% injectable solution, used topically:** The standard dose is 0.2 mg per kilogram of body weight. For a 2 kg hen (about 4.5 lbs), that's 0.4 mg, which works out to 0.04 mL of the 1% solution. Applied directly to the skin, usually on the back of the neck where they can't preen it off. This is the method I use and the one I recommend to new keepers because the dosing math is cleaner.
+**Ivermectin 1% injectable solution, used topically:** The standard dose is 0.2 mg per kilogram of body weight. For a 2 kg hen (about 4.5 lbs), that's 0.4 mg, which works out to 0.04 mL of the 1% solution. Applied directly to the skin, usually on the back of the neck where they can't preen it off. This is the method most often suggested to new keepers because the dosing math is cleaner.
 
 A practical note: most people eyeball a small drop on the skin for standard-sized hens and a tiny drop for bantams. "A drop" is not a precise measurement, but honestly, for a 5 lb hen using a 1% solution, the therapeutic window is generous enough that you're not going to overdose a healthy bird with a normal drop. That said, use a 1 mL syringe with 0.01 mL markings if you want precision. They're cheap.
 
 **Ivermectin pour-on (0.5% solution):** Dose is the same 0.2 mg/kg, but because the concentration is half that of the injectable, you're using twice the volume. For that same 2 kg hen, you'd apply 0.08 mL. Apply to bare skin, same location.
 
-**Ivermectin paste (1.87%):** This one requires more math and more care. At 1.87%, you need roughly 0.1 mg/kg orally, which for a 2 kg bird is 0.2 mg total. That's about 0.01 mL of the paste. Very small amount. I don't use this method routinely because of how easy it is to get wrong and how variable absorption is orally in birds.
+**Ivermectin paste (1.87%):** This one requires more math and more care. At 1.87%, you need roughly 0.1 mg/kg orally, which for a 2 kg bird is 0.2 mg total. That's about 0.01 mL of the paste. Very small amount. Most keepers skip this method for routine use because it is easy to get wrong and absorption in birds given it orally is variable. If you do use it, measure with a 1 mL syringe rather than guessing.
 
 **Repeat dosing:** For mites, treat once, then repeat in 10 to 14 days to catch any eggs that hatched after the first treatment. That second dose isn't optional if you want to actually clear the infestation. For internal parasites, a single treatment followed by a second dose 14 days later is standard.
 

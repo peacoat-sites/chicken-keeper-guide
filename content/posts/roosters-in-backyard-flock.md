@@ -106,7 +106,7 @@ A few breeds are so hardwired for aggression that no amount of correct handling 
 
 - [Sóc Năng Động](https://www.pexels.com/@soc-nang-d-ng-2150345854)
 
-Roosters crow. A lot. Peak crowing is pre-dawn through mid-morning, but they don't stop there. Many crow in response to any loud noise, any change in light (passing headlights), any disturbance in the flock. I clocked my current rooster crowing 40+ times between 5:15 and 8 a.m. one morning in spring.
+Roosters crow. A lot. Peak crowing is pre-dawn through mid-morning, but they don't stop there. Many crow in response to any loud noise, any change in light (passing headlights), any disturbance in the flock. A single rooster can easily crow dozens of times in a few hours of early morning. To know what your neighbors would hear, stand at your property line at 5 a.m. for a few mornings and count, or ask a neighbor which hours bother them most.
 
 Blackout coops help too. If the rooster can't see light change, crowing is delayed. Some people keep their roosters in a completely lightproof space until a civilized hour. This works reasonably well if the coop is solid, but you're adding a daily task of managing light exposure, and it doesn't help once the bird is out in the yard.
 

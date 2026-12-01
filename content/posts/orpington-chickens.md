@@ -18,14 +18,14 @@ faqs:
  - q: "Why does my Orpington hen go broody so often?"
    a: "It's a breed characteristic that was preserved because Orpingtons were developed partly as a utility bird that could hatch and raise its own chicks. Some lines are broodier than others. Production hatchery lines have had some of that broodiness selected out; heritage lines tend to go broody more often. If you don't want broody hens, collect eggs daily and remove any hen showing broody behavior from the nesting box repeatedly and quickly. Breaking a broody hen early is much easier than waiting until she's been sitting for a week."
  - q: "What health problems should I watch for?"
-   a: "The biggest concerns with Orpingtons are obesity, bumblefoot, and mites or lice hiding in their dense feathering. Check under the wings and around the vent feathers regularly for parasites. Keep the run dry and the coop clean. For bumblefoot, catching it early when it's just a small dark scab and addressing it with antiseptic spray and a bandage is far better than waiting until it becomes a deep infection. Vetericyn Wound Spray is something I keep in my coop kit year-round for exactly these moments. (This site may earn a commission on qualifying purchases.)"
+   a: "The biggest concerns with Orpingtons are obesity, bumblefoot, and mites or lice hiding in their dense feathering. Check under the wings and around the vent feathers regularly for parasites. Keep the run dry and the coop clean. For bumblefoot, catching it early when it's just a small dark scab and addressing it with antiseptic spray and a bandage is far better than waiting until it becomes a deep infection. A wound spray such as Vetericyn is a sensible item to keep in a coop kit year-round for exactly these moments. (This site may earn a commission on qualifying purchases.)"
 author: "Mike Carter"
 author_slug: "mike-carter"
 author_title: "Coops"
 author_bio: "Mike Carter is the byline used at Chicken Keeper Guide for articles on coop design and building: space, ventilation and predator proofing. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-The first time I held a Buff Orpington pullet, I thought someone had handed me a loaf of warm bread. She was round, dense, impossibly soft, and completely unfazed by being picked up by a stranger. That calm temperament isn't an accident. It's been bred into this bird for over a century, and it's exactly why Orpingtons remain one of the most popular backyard breeds in the world despite never winning any egg-laying contests.
+Picture a Buff Orpington pullet in your hands: round, dense, impossibly soft, and completely unfazed by being picked up by a stranger. That calm temperament isn't an accident. It's been bred into this bird for over a century, and it's exactly why Orpingtons remain one of the most popular backyard breeds in the world despite never winning any egg-laying contests.
 
 ## What Makes an Orpington an Orpington
 
@@ -37,11 +37,11 @@ The physical profile is distinctive. Orpingtons carry a massive amount of feathe
 
 ## Temperament and Flock Dynamics
 
-Here's the hard truth: Orpingtons are terrible at defending themselves. They're gentle to a fault, and in a mixed flock, that becomes a real liability. I kept a trio of Buff Orpington hens with some Rhode Island Reds years ago, and the Reds bullied them relentlessly at the feeder. The Orpingtons lost weight before I caught on. Now I either keep them with other docile breeds like Cochins, Brahmas, or Sussex, or I make sure there are enough feeders spread around the coop and run that lower-ranking birds can eat without being harassed.
+Here's the hard truth: Orpingtons are terrible at defending themselves. They're gentle to a fault, and in a mixed flock, that becomes a real liability. Say you keep a trio of Buff Orpington hens with some Rhode Island Reds. The Reds will likely bully them at the feeder, and the Orpingtons can lose weight before you notice. Watch for thin breastbones or hens hanging back while others eat. Either keep them with other docile breeds like Cochins, Brahmas, or Sussex, or make sure there are enough feeders spread around the coop and run that lower-ranking birds can eat without being harassed.
 
 That gentleness makes them spectacular with children and beginner keepers. They tolerate handling with a patience that most breeds simply don't have. Buff Orpington hens are known for accepting handling from young children without protest. They go broody regularly, and when they do, they're some of the most dedicated and gentle mothers you'll find. If you want a hen to hatch and raise chicks, an Orpington is a top-tier choice.
 
-Most Orpington roosters follow the breed's temperament. They're calmer than, say, a production Rhode Island Red rooster. That said, a rooster is still a rooster. I've met friendly Orpington cockerels that turned aggressive at sexual maturity, so don't let the breed's reputation make you drop your guard entirely.
+Most Orpington roosters follow the breed's temperament. They're calmer than, say, a production Rhode Island Red rooster. That said, a rooster is still a rooster. Even a friendly Orpington cockerel can turn aggressive at sexual maturity, so don't let the breed's reputation make you drop your guard entirely.
 
 They're not particularly flighty. They rarely try to escape a fenced run, and they're content to free-range without wandering too far from home. That predictability makes daily management much less stressful.
 
@@ -69,13 +69,13 @@ Pullets typically start laying around 19 to 24 weeks of age. That's later than h
 
 Orpingtons don't need a fancy setup, but they do need enough space. Because of their size and their calm, non-active temperament, they can become overweight easily. I'd recommend a minimum of 4 square feet per bird inside the coop and 10 square feet per bird in the run, and honestly, more is always better. A sedentary, overweight hen is a health problem waiting to happen.
 
-Nesting boxes should be sized appropriately. Standard 12x12 inch boxes are fine for most chickens, but Orpingtons are big birds. A 14x14 inch box gives them room to turn around comfortably and encourages clean laying habits. I use washable nesting box pads to keep things tidy and reduce the chance of dirty eggs. [These nesting box pads on Amazon](https://www.amazon.com/s?k=chicken+nesting+box+pads) make cleanup fast, and your nest stays dry between full cleanings. (This site may earn a commission on qualifying purchases.)
+Nesting boxes should be sized appropriately. Standard 12x12 inch boxes are fine for most chickens, but Orpingtons are big birds. A 14x14 inch box gives them room to turn around comfortably and encourages clean laying habits. Washable nesting box pads help keep things tidy and reduce the chance of dirty eggs. [These nesting box pads on Amazon](https://www.amazon.com/s?k=chicken+nesting+box+pads) make cleanup fast, and your nest stays dry between full cleanings. (This site may earn a commission on qualifying purchases.)
 
 Roost bars should be lower than you might use for lighter breeds. Orpingtons are heavy and can injure their feet and legs jumping down from a high roost. Keep roost bars no higher than 18 to 24 inches off the ground for big breeds. Bumblefoot, a common infection in the foot pad, is more frequent in heavy birds that repeatedly land hard. Low roosts and good bedding go a long way toward prevention.
 
 Feeding is straightforward. A quality layer pellet with 16% protein covers the basics for laying hens. Supplement with oyster shell on the side and offer scratch grains as a cold-weather treat, not as a dietary staple. Too much scratch and too little protein leads to fat hens with thin-shelled eggs. If you're mixing flocks of different ages, an all-flock feed with separate calcium supplementation is more practical. [Manna Pro Layena Plus](https://www.amazon.com/s?k=manna+pro+layena+layer+pellets) is a reliable option. (This site may earn a commission on qualifying purchases.)
 
-Water access is non-negotiable. Orpingtons' heavy feathering means you need to check that their face feathering isn't getting saturated and chilled around waterers in cold weather. A nipple waterer keeps things cleaner and drier than an open pan. [Horizontal nipple waterers](https://www.amazon.com/s?k=chicken+nipple+waterer) are my go-to for keeping bedding dry and water clean. (This site may earn a commission on qualifying purchases.)
+Water access is non-negotiable. Orpingtons' heavy feathering means you need to check that their face feathering isn't getting saturated and chilled around waterers in cold weather. A nipple waterer keeps things cleaner and drier than an open pan. [Horizontal nipple waterers](https://www.amazon.com/s?k=chicken+nipple+waterer) are a good choice for keeping bedding dry and water clean. (This site may earn a commission on qualifying purchases.)
 
 ## Step-by-Step: Setting Up for a New Orpington Flock
 

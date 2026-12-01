@@ -33,7 +33,7 @@ People throw around numbers like "300 eggs a year" without much context, and tha
 
 The real question isn't just which hen lays the most eggs. It's which hen lays the most eggs given your climate, your setup, your tolerance for temperament quirks, and how long you want each bird to stay in your flock.
 
-I keep chickens in the Pacific Northwest where we get cold, wet winters with short daylight hours. A breed that blazes through summer production and then quits cold turkey in October doesn't work for me. I need steady layers, not sprint-and-crash layers. Your situation might be completely different. Someone in Texas dealing with scorching summers needs a heat-tolerant bird that won't stop laying when the thermometer hits 100. A family with small kids needs a calm, people-friendly breed. These factors matter just as much as raw egg counts.
+Your climate should drive your pick. In a region with cold, wet winters and short daylight hours, a breed that blazes through summer production and then quits cold turkey in October is a poor fit. You want steady layers, not sprint-and-crash layers. Someone in Texas dealing with scorching summers needs a heat-tolerant bird that won't stop laying when the thermometer hits 100. A family with small kids needs a calm, people-friendly breed. These factors matter just as much as raw egg counts.
 
 ## The Top Egg Laying Breeds Worth Your Time
 
@@ -61,7 +61,7 @@ Speckled Sussex hens are underrated in the egg department. They'll give you 200 
 
 **Australorp**
 
-The Australorp holds the world record for egg laying: one hen laid 364 eggs in 365 days in an Australian trial in the 1920s. Modern Australorps won't hit that, but 250 to 300 eggs annually is realistic. They're big, calm, cold-hardy birds with glossy black feathers that shine green in sunlight. I've never met an Australorp I didn't like. They're gentle, adaptable, and reliable. Highly recommend for both beginners and experienced keepers.
+The Australorp holds the world record for egg laying: one hen laid 364 eggs in 365 days in an Australian trial in the 1920s. Modern Australorps won't hit that, but 250 to 300 eggs annually is realistic. They're big, calm, cold-hardy birds with glossy black feathers that shine green in sunlight. They're gentle, adaptable, and reliable, which makes them a good fit for both beginners and experienced keepers.
 
 ## Side-by-Side Breed Comparison
 
@@ -89,13 +89,13 @@ No breed is perfect across every column. That's why most experienced keepers run
 
 ## What Actually Affects How Many Eggs You Get
 
-Breed potential means nothing if the fundamentals aren't right. I've seen flocks of Leghorns barely scraping 200 eggs per year because of management gaps that were entirely fixable.
+Breed potential means nothing if the fundamentals aren't right. A flock of Leghorns can barely scrape 200 eggs per year when management gaps like poor lighting, low protein, or stress go uncorrected, and all of those are fixable.
 
-**Light.** Hens need 14 to 16 hours of light per day to lay consistently. In winter, that means supplemental lighting. A simple timer-controlled coop light can make a dramatic difference. I use a basic LED bulb on a timer set to run from 4 a.m. until natural sunrise, topping up the light hours without disrupting the hens' nighttime rest. A [programmable outlet timer](https://www.amazon.com/s?k=programmable+outlet+timer+chicken+coop&tag=contentportfo-20) costs almost nothing and pays for itself in eggs within a week.
+**Light.** Hens need 14 to 16 hours of light per day to lay consistently. In winter, that means supplemental lighting. A simple timer-controlled coop light can make a dramatic difference. A basic LED bulb on a timer set to run from 4 a.m. until natural sunrise tops up the light hours without disrupting the hens' nighttime rest. A [programmable outlet timer](https://www.amazon.com/s?k=programmable+outlet+timer+chicken+coop&tag=contentportfo-20) costs almost nothing and pays for itself in eggs within a week.
 
-**Nutrition.** Layer feed with 16 to 18 percent protein keeps production strong. Drop below that and you'll notice it. Scratch grains are a treat, not a diet. I see keepers overfeeding scratch constantly and then wondering why production tanks in winter. Keep treats under 10 percent of the daily diet.
+**Nutrition.** Layer feed with 16 to 18 percent protein keeps production strong. Drop below that and you'll notice it. Scratch grains are a treat, not a diet. Overfeeding scratch is a common reason production tanks in winter, because hens fill up on low-protein grain and eat less of their balanced layer feed. Keep treats under 10 percent of the daily diet.
 
-**Stress.** Predator pressure, flock overcrowding, aggressive roosters, or constant disturbance will tank production fast. Hens need to feel safe. A good quality coop that's secure and properly sized, roughly 4 square feet per bird inside and 10 square feet in the run, goes a long way. Nesting boxes matter too. Hens get picky about where they lay. I line mine with [nesting box pads](https://www.amazon.com/s?k=chicken+nesting+box+pads&tag=contentportfo-20) to keep eggs clean and give the hens something to settle into.
+**Stress.** Predator pressure, flock overcrowding, aggressive roosters, or constant disturbance will tank production fast. Hens need to feel safe. A good quality coop that's secure and properly sized, roughly 4 square feet per bird inside and 10 square feet in the run, goes a long way. Nesting boxes matter too. Hens get picky about where they lay. Lining them with [nesting box pads](https://www.amazon.com/s?k=chicken+nesting+box+pads&tag=contentportfo-20) keeps eggs clean and gives the hens something to settle into.
 
 **Water.** A hen's egg is about 74 percent water. If fresh water isn't available all day, egg production suffers immediately. In summer, check waterers twice daily. In winter, use a heated waterer to prevent freezing. A [heated poultry waterer](https://www.amazon.com/s?k=heated+chicken+waterer&tag=contentportfo-20) is one of those purchases that seems unnecessary until you've dealt with a frozen waterer at 6 a.m. in January.
 

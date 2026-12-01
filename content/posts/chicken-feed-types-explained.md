@@ -53,7 +53,7 @@ This is where most people get lost.
 
 **Layer Feed (18 weeks and up, or when laying begins):** This is what most backyard keepers know best. Protein sits around 16%, calcium jumps to 3.5-4%, and it's built for ongoing egg production. Don't start layer feed too early. Pullets fed layer feed before they lay are getting calcium their kidneys can't process yet.
 
-**Flock Raiser or All-Flock Feed:** 20% protein with moderate calcium, usually around 1%. It's designed to feed mixed flocks: roosters, hens of various ages, meat birds, ducks, turkeys all in one go. Use flock raiser with laying hens, and you'll need to offer oyster shell separately in a free-choice container so they self-regulate calcium. I find this system more flexible and less stressful than juggling multiple feed types.
+**Flock Raiser or All-Flock Feed:** 20% protein with moderate calcium, usually around 1%. It's designed to feed mixed flocks: roosters, hens of various ages, meat birds, ducks, turkeys all in one go. Use flock raiser with laying hens, and you'll need to offer oyster shell separately in a free-choice container so they self-regulate calcium. This system is more flexible and less stressful than juggling multiple feed types, because one feed and one side dish of oyster shell covers chicks, roosters, and laying hens alike.
 
 **Meat Bird Feed / Broiler Finisher:** High protein, high calories, for Cornish Cross or similar fast-growing breeds. Protein often hits 22-24% in starter and stays high throughout. The goal is maximum weight gain in 8-10 weeks, so the nutritional profile looks nothing like laying bird feed. Don't use this on backyard layers unless you want some genuinely round chickens.
 

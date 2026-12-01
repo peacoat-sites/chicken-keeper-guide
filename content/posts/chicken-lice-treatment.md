@@ -43,7 +43,7 @@ The most common species in backyard flocks are the chicken body louse (*Menacant
 
 ## Why Your Chickens Got Lice (And Why It's Not Your Fault)
 
-New birds are the single biggest vector. I've brought pullets from what looked like a clean, well-managed flock and had lice in my pen within two weeks. You can do everything right and still deal with this.
+New birds are the single biggest vector. Pullets from what looks like a clean, well-managed flock can still carry a few lice, and a small population can show up in your pen within two weeks of arrival. Lice on a healthy-looking bird are easy to miss, so part the feathers around the vent and under the wings on every newcomer before it meets your flock. You can do everything right and still deal with this.
 
 That said, some situations make flocks more vulnerable. Overcrowded coops accelerate spread because birds live in constant physical contact. Hens that can't dustbathe regularly lose one of their primary natural defenses. Wild birds, especially sparrows and starlings roosting near or inside your coop, can introduce lice. Even moving used equipment from one area to another can carry egg clusters.
 

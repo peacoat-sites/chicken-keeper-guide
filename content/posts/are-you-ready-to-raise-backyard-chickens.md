@@ -17,4 +17,4 @@ This 7-question quiz cuts through the sales pitch. It asks about your actual dai
 
 {{< quiz >}}
 
-Whatever your score says, this isn't final. Some of the best chicken keepers I know started confused and figured it out by doing. If you're [curious about coops](/best-chicken-coop-kits-to-buy/), which breeds don't turn your yard into chaos, or what daily care actually looks like, there are guides for all of that. Once you've got the basics down, first eggs come faster than you'd expect.
+Whatever your score says, this isn't final. Plenty of good chicken keepers started out confused and figured it out by doing. A low score just points to the gaps to close first, whether that's time, space, or local rules, so pick the lowest-scoring area and fix that before you buy birds. If you're [curious about coops](/best-chicken-coop-kits-to-buy/), which breeds don't turn your yard into chaos, or what daily care actually looks like, there are guides for all of that. Once you've got the basics down, first eggs come faster than you'd expect.

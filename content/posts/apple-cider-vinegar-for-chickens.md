@@ -69,7 +69,7 @@ People ask me constantly whether ACV is worth it compared to probiotics or elect
 
 ACV and probiotics are not a great pairing in the same waterer, by the way. The acidity can kill off the live cultures in the probiotic. If I'm running a probiotic week, I skip the ACV. Space them out.
 
-## Worked Examples From My Flock
+## Worked Examples
 
 When I introduced six new Buff Orpingtons into an established flock of Barred Rocks in spring 2024, the stress of integration predictably tanked everyone's egg production. Action taken: two-week ACV run at 1 tablespoon per gallon in plastic waterers, plus a probiotic powder (alternating days). Result: production recovered to baseline within 11 days, which is faster than my previous integration without any water additives (that took about 18 days). Small sample, I know. But the pattern has held across three subsequent integrations.
 

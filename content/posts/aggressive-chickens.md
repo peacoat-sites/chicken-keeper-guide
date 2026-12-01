@@ -25,7 +25,7 @@ author_title: "Backyard Flocks"
 author_bio: "Carol Thompson is the byline used at Chicken Keeper Guide for articles on keeping a small backyard flock: breeds, daily care and the first year. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Someone in a Facebook group I follow posted a photo last week of her arm with three long scratches on it, and the caption just said "Day 47 of owning a rooster." Forty-seven comments, all some version of "same."
+Picture a photo of an arm with three long scratches and a caption reading "Day 47 of owning a rooster." Forty-seven comments, all some version of "same." Rooster scratches and spur wounds are common enough that most keepers recognize the scene right away.
 
 Aggressive chickens are one of those things nobody mentions when they're selling you on backyard flocks. The hatchery websites show fluffy birds pecking gently at flowers. What they don't show you is a rooster who has decided your ankles are the enemy, or a hen who has been drawing blood on the bird below her in the pecking order for six days running. If you're here because something in your flock has gone sideways, that makes complete sense. Let's figure out what's actually going on.
 
@@ -42,7 +42,7 @@ Aggressive chickens are one of those things nobody mentions when they're selling
 
 Aggression in chickens almost always has a cause. Aggression isn't a personality defect or spite, and it's usually not permanent. The bird is responding to something. Your job is to figure out what.
 
-The most common causes I see break down roughly like this:
+The most common causes break down roughly like this:
 
 **Overcrowding.** Overcrowding is responsible for more flock drama than most other factors. The standard recommendation is 4 square feet per bird inside the coop and 10 square feet in the run. That's not a target. That's a minimum. Even a coop and run that seem adequate can feel tight in winter when birds spend more time indoors. When birds can't get away from each other, they're constantly re-establishing the pecking order. It gets ugly fast.
 
@@ -52,7 +52,7 @@ The most common causes I see break down roughly like this:
 
 **Introducing new birds.** Even one new hen can temporarily destabilize a previously calm flock. The hierarchy has to reset, and that involves some chasing and feather-pulling that's genuinely alarming to watch but usually not dangerous if you've set things up right.
 
-**Pain or illness.** A normally docile bird that suddenly becomes snappy is sometimes a bird that's hurting somewhere. I learned this the hard way when one of my Australorps turned aggressive for two weeks before I figured out she was egg-bound.
+**Pain or illness.** A normally docile bird that suddenly becomes snappy is sometimes a bird that's hurting somewhere. Egg binding is one example: a hen with an egg stuck inside her may act irritable, stand upright like a penguin, strain, or sit fluffed up and reluctant to move. If a calm bird turns aggressive with no change in her surroundings, pick her up and check her over before you treat it as a behavior problem. Feel the vent area for swelling, look for a hunched posture, and watch whether she is eating, drinking, and passing droppings normally.
 
 ## Rooster Aggression Specifically: What Works and What Doesn't
 
@@ -66,7 +66,7 @@ Stop running or flinching. I know it's instinctive. But when you step back fast 
 
 Don't let him do it once and get away with it. The first time a rooster spurs or rushes you and you just walk away, you've taught him it works. You need to respond immediately, calmly, and consistently. Pick him up and carry him (not as punishment, but to interrupt the behavior and assert yourself without matching his aggression). Some people press him gently but firmly to the ground for thirty seconds. Both work. The key is consistency every single time, not occasional corrections.
 
-Feed him from your hand. This sounds counterintuitive when you're dealing with a bird who's been coming at you. But a rooster who associates your presence with food stops seeing you as a competitor. I had a Buff Orpington rooster named Frank who was genuinely dangerous at seven months. By nine months, after daily hand-feeding and calm handling, he was following me around the yard like a puppy. He still had his strut, but he stopped trying to remove my ankles.
+Feed him from your hand. This sounds counterintuitive when you're dealing with a bird who's been coming at you. But a rooster who associates your presence with food stops seeing you as a competitor. Say you have a young rooster who is genuinely dangerous at seven months. With daily hand-feeding and calm handling, many of these birds settle into tolerating you well before they reach a year old. He may keep his strut, but the goal is that he stops going for your ankles. Track progress by the week: if he rushes you less often each week, keep going. If nothing changes after a couple of months, consider rehoming.
 
 Some roosters have deeply ingrained aggressive behavior that doesn't respond to management. A bird allowed to attack from a young age may have hardwired that response. In these cases, rehoming to a situation without human interaction is often the best outcome for the bird.
 
@@ -82,7 +82,7 @@ Watch for feather loss along the back of the neck and the base of the tail. Thos
 
 **If you have a bird who's being targeted:**
 
-Move her out temporarily. I use a wire dog crate inside the run so she's still visible to the flock but can't be reached. Feed her separately so she's not starving while the others keep her from the feeder. Give her two weeks before reintroduction, and do it under supervision in the late afternoon when everyone's a bit tired and less reactive.
+Move her out temporarily. A wire dog crate set inside the run works well, because she's still visible to the flock but can't be reached. Feed her separately so she's not starving while the others keep her from the feeder. Give her two weeks before reintroduction, and do it under supervision in the late afternoon when everyone's a bit tired and less reactive.
 
 **If you have a hen who is the aggressor:**
 
@@ -90,18 +90,13 @@ Isolate her instead. Removing the high-status bird from the flock, even for just
 
 **Anti-pick products:** Rooster Booster Pick-No-More is worth keeping in your kit (around $8-12 at most feed stores). It's a dark-colored, bitter paste you apply to wounds and targeted areas. The color disguises the red of irritated skin, and the taste discourages pecking. It's not a permanent solution, but it buys you time while you address the root cause.
 
-For birds who've lost significant feathering from being pecked, a hen saddle (also called a hen apron) protects the back and base of tail during reintegration. I like the canvas ones from Hen Holster, which run about $8-12 each and last for years.
+For birds who've lost significant feathering from being pecked, a hen saddle (also called a hen apron) protects the back and base of tail during reintegration. Canvas ones, such as those sold by Hen Holster, run about $8-12 each and last for years.
 
 ## The Things That Actually Reduce Aggression Long-Term
 
-## Sources
-
-- [Justiniano Adriano](https://www.pexels.com/@justinianoadriano)
-- same. Aggressive
-
 More space is the single highest-impact change you can make. If you can expand the run, do it before anything else.
 
-Beyond space, boredom-busting matters more than most people realize. A flock with a varied environment is a calmer flock. I hang a head of cabbage from the run wire every few days. I scatter scratch grains in a deep layer of leaves or wood chips so they spend an hour doing what they were born to do. Flock blocks, like the ones from Purina (the 25 lb. version is usually around $15), keep birds occupied and also reduce feather-pecking. These aren't fancy. They just work.
+Beyond space, boredom-busting matters more than most people realize. A flock with a varied environment is a calmer flock. Hang a head of cabbage from the run wire every few days. Scatter scratch grains in a deep layer of leaves or wood chips so they spend an hour doing what they were born to do. Flock blocks, like the ones from Purina (the 25 lb. version is usually around $15), keep birds occupied and also reduce feather-pecking. These aren't fancy. They just work.
 
 Protein levels matter too. Feather-pecking especially can intensify when birds are deficient. Standard layer feed is usually fine, but if you're in a heavy molt or your birds have been through stress, bumping up protein temporarily with a flock raiser feed (18-20% protein) or supplementing with scrambled eggs or dried mealworms can noticeably calm things down within a week or two.
 

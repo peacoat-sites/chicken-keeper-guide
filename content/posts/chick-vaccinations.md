@@ -26,15 +26,15 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most backyard chicken keepers I've talked to fall into one of two camps: they either vaccinate everything religiously, or they've never vaccinated a single chick and figure they'll deal with problems if they come. I spent a long time in that second camp. Then I lost 11 birds to Marek's disease in a single spring, and my perspective changed pretty fast.
+Backyard chicken keepers tend to fall into one of two camps: they either vaccinate everything religiously, or they never vaccinate a single chick and figure they'll deal with problems if they come. The second approach is risky with Marek's disease in particular. A single outbreak can kill a large share of a flock in one season, and by the time the first signs show up, the virus is already in the coop and the soil.
 
-I'll be honest: chick vaccinations are one of those topics where the information you find online ranges from genuinely useful to wildly misleading, often within the same thread. So I went deep on this one. Talked to my state ag extension office, read through USDA flock health guidelines, pestered my avian vet with questions, and compared notes with a few other small-flock keepers who'd been through disease outbreaks. Here's what I actually found.
+Chick vaccinations are one of those topics where the information online ranges from genuinely useful to wildly misleading, often within the same thread. For reliable answers, go to your state ag extension office, USDA flock health guidelines, and an avian vet. Ask each of them which diseases are active in your area and which vaccines make sense for a small flock. Here is a summary of what those sources point to.
 
 ## Marek's Disease: The One You Can't Afford to Skip
 
 If you only vaccinate for one thing, it's Marek's. Full stop.
 
-Marek's disease is caused by a highly contagious herpesvirus that spreads through feather dander. It can linger in contaminated soil or a coop for years. Infected birds develop tumors, paralysis, and immune suppression, and the mortality rate in unvaccinated flocks can hit 50 to 80 percent in a bad outbreak. What surprised me was how quietly it operates: you might lose a bird here and there over several months and chalk it up to "failure to thrive" before you realize what you're dealing with. That's exactly what happened to me.
+Marek's disease is caused by a highly contagious herpesvirus that spreads through feather dander. It can linger in contaminated soil or a coop for years. Infected birds develop tumors, paralysis, and immune suppression, and the mortality rate in unvaccinated flocks can hit 50 to 80 percent in a bad outbreak. It often operates quietly: you might lose a bird here and there over several months and chalk it up to "failure to thrive" before you realize what you're dealing with. If you lose more than one bird to unexplained wasting, lameness, or paralysis, especially young birds, ask a vet about necropsy testing rather than assuming bad luck.
 
 The vaccine doesn't prevent infection. It prevents the disease. That distinction matters because vaccinated birds can still carry and shed the virus, which is why introducing unvaccinated birds to a flock on previously contaminated ground is genuinely dangerous. You're not creating a sterile environment with this vaccine; you're preventing clinical illness and death.
 
@@ -65,11 +65,11 @@ This one operates differently. Cocci vaccines (the most common brand is Coccivac
 
 I'll be honest, for most backyard flocks on non-commercial ground that aren't under intense density pressure, good management (dry bedding, not overcrowding, gradual outdoor exposure) controls cocci about as well as vaccination does. But if you're brooding chicks on soil that's had chickens on it before, or you're dealing with recurring wet-bedding issues, the vaccine is worth considering.
 
-## What I Actually Do, and Why
+## What to Actually Do, and Why
 
-My current setup: I hatch some of my own and order the rest from Meyer Hatchery with Marek's already done. I don't vaccinate for Newcastle or IB unless I'm bringing birds to a show, which I do occasionally with my Barnevelders. In that case I'll do LaSota via eye drop about three weeks before the show.
+A sensible setup for a small flock looks like this: if you hatch some of your own, plan for the Marek's vaccine problem up front, and order the rest from a hatchery like Meyer Hatchery with Marek's already done. Skip Newcastle and IB vaccines unless the birds are going to a show or mixing with outside poultry. In that case, LaSota via eye drop about three weeks before the show is a reasonable plan to discuss with your vet.
 
-I don't routinely vaccinate for coccidiosis because I manage brooder moisture carefully and transition chicks to outdoor ground slowly. My losses to cocci in the past four years have been zero, though I acknowledge that's partly luck of the draw depending on what's in your soil.
+Routine coccidiosis vaccination is often unnecessary if you manage brooder moisture carefully and transition chicks to outdoor ground slowly. Check the brooder daily for damp bedding, and introduce outdoor time in short, gradual stages. Results still depend partly on what is already in your soil, so if chicks show bloody droppings or lethargy, or the ground has held chickens before, the vaccine becomes worth considering.
 
 What I'd tell someone starting out: get the Marek's done at the hatchery level, it's not worth skipping, and then make the rest of your decisions based on your specific situation, not a generic checklist.
 

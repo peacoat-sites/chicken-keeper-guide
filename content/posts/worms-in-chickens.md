@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 You've got a layer standing apart from the flock, tail drooping, looking thin even though she's eating fine. No respiratory issues. No visible mites. You worm her on a hunch, and two weeks later she's back to laying and acting normal. Internal parasites are often the most underdiagnosed health problem in backyard chickens, and most keepers don't catch an infestation until the bird is already struggling.
 
-I'll be direct about my own mistakes. I spent my first few years with chickens the way a lot of people do: cleaned the coop, watched for mites, fed a decent layer pellet, and figured I had things covered. Worms felt like a farm problem, not a backyard thing. Then I had a fecal float done on three hens out of curiosity, and two of them came back positive for roundworms. They looked completely fine. That one test sent me down a long road of reading, interrogating vets, and paying much closer attention to what was actually happening inside my birds.
+Many keepers handle worms the way most people start out: clean the coop, watch for mites, feed a decent layer pellet, and assume that covers it. Worms feel like a farm problem, not a backyard one. That assumption is the mistake. Say you run a fecal float on three apparently healthy hens out of curiosity. It would not be surprising if some came back positive for roundworms, because birds that look completely fine can still carry a worm burden. A single test on a few birds is the cheapest way to find out what is actually happening inside your flock.
 
 ---
 
@@ -53,7 +53,7 @@ Not all chicken worms are the same, and the distinction matters because differen
 
 **Tapeworms** do exist in chickens but are less commonly a major problem than the above. They require intermediate hosts like beetles, ants, or earthworms to complete their life cycle. In heavy infestations you'll sometimes see segments in the droppings, though they're easy to miss.
 
-What surprised me when I really got into this was how asymptomatic a significant worm burden can be. A bird can be carrying a meaningful load of roundworms and still eat, still lay, still socialize, and still look reasonably healthy to a casual eye. The drop in condition can be so gradual that you don't notice it until you compare photos from six months ago.
+A significant worm burden can be surprisingly quiet. A bird can carry a meaningful load of roundworms and still eat, still lay, still socialize, and still look reasonably healthy to a casual eye. The drop in condition is often so gradual that it goes unnoticed. To catch it, take a photo of each bird every month or so and compare them over time. Handling birds to check keel bone prominence and body weight also shows changes that a glance across the run will miss.
 
 ---
 
@@ -110,7 +110,7 @@ A visit to a poultry-knowledgeable vet before you treat is worth the cost. Not e
 
 ## Step-by-Step: Dealing With a Worm Problem in Your Flock
 
-If you suspect or confirm a worm issue, here's the approach I'd take, based on what I've learned the hard way.
+If you suspect or confirm a worm issue, here's the approach to follow.
 
 **Step 1: Confirm the problem.** Collect fresh droppings from at least 3 to 4 birds, ideally from multiple locations in the run. Take or mail the sample for a fecal float. This tells you what you're dealing with and how heavy the burden is.
 
@@ -133,8 +133,6 @@ If you suspect or confirm a worm issue, here's the approach I'd take, based on w
 ## Sources
 
 - [Merck Veterinary Manual](https://www.merckvetmanual.com)
-- here is a little frustrating for backyard keepers in the United States
-- here is mixed at best
 
 You can't fully prevent worms if your birds have access to soil. What you can do is reduce the burden and catch problems early.
 

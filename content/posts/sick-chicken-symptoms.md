@@ -73,7 +73,7 @@ Not all symptoms point to the same problem. Misreading them can cost you a bird.
 
 ## Step-by-Step: What to Do When You Find a Sick Hen
 
-Acting fast matters. Here's what I do every time I spot a bird who doesn't look right.
+Acting fast matters. Here's the sequence to follow every time a bird doesn't look right.
 
 **Step 1: Separate her immediately.** Move her to a clean dog crate or separate enclosure, sometimes called a "hospital coop." This protects her from pecking, reduces stress, and prevents potential disease spread. A cardboard box with ventilation holes works short-term.
 
@@ -83,7 +83,7 @@ Acting fast matters. Here's what I do every time I spot a bird who doesn't look 
 
 **Step 4: Watch droppings for 24 hours.** Fresh droppings tell you a lot. Keep a photo record.
 
-**Step 5: Provide supportive care while you figure out the cause.** Warm environment (a heat lamp set to one side so she can self-regulate), fresh water with electrolytes, and a probiotic supplement. [Rooster Booster Poultry Cell](https://www.amazon.com/s?k=rooster+booster+poultry+cell&tag=contentportfo-20) is a liquid vitamin and mineral supplement I keep on hand specifically for sick birds. *Note: This site may earn a commission on qualifying Amazon purchases.*
+**Step 5: Provide supportive care while you figure out the cause.** Warm environment (a heat lamp set to one side so she can self-regulate), fresh water with electrolytes, and a probiotic supplement. [Rooster Booster Poultry Cell](https://www.amazon.com/s?k=rooster+booster+poultry+cell&tag=contentportfo-20) is a liquid vitamin and mineral supplement worth keeping on hand specifically for sick birds, so you aren't hunting for supplies while a hen declines. *Note: This site may earn a commission on qualifying Amazon purchases.*
 
 **Step 6: Call a vet if you see respiratory symptoms, neurological signs, bloody droppings, or if she's not eating after 24 hours.** I know some people resist vet visits for chickens, but a fecal float test and basic bloodwork can tell you in 20 minutes what you'd spend a week guessing. A poultry-savvy vet is worth finding before you need one.
 

@@ -14,7 +14,7 @@ faqs:
  - q: "Should I use a fan in my chicken coop?"
    a: "A fan can be a great supplement to passive ventilation during heat waves, but it shouldn't replace proper fixed ventilation. A box fan or barn fan mounted at the upper end of the coop and set to exhaust air outward can dramatically reduce heat and humidity in summer. Just make sure the fan housing is protected from moisture and check the cord regularly for damage. Never use extension cords long-term as a fire precaution."
  - q: "Do ventilation needs change based on flock size?"
-   a: "Absolutely. Ventilation calculations should be based on square footage of the coop, but you should also factor in bird density. If you're stocking your coop at the recommended 4 square feet per bird and your ventilation is sized for that density, adding more birds means you need more ventilation. I've seen people add four birds to a coop and then wonder why their respiratory disease rate spiked. Bird density and ventilation go hand in hand."
+   a: "Absolutely. Ventilation calculations should be based on square footage of the coop, but you should also factor in bird density. If you're stocking your coop at the recommended 4 square feet per bird and your ventilation is sized for that density, adding more birds means you need more ventilation. More birds put more moisture and ammonia into the same volume of air, so a coop that was fine at its original headcount can start showing damp litter, a sharp ammonia smell, and sneezing or rattling breathing after a few extra birds move in. Bird density and ventilation go hand in hand."
  - q: "Is hardware cloth really necessary for vents, or can I use chicken wire?"
    a: "Use hardware cloth. Chicken wire keeps chickens in, but it doesn't keep much out. Raccoons can reach through the 2-inch hexagonal openings and grab birds roosting near a vent. Weasels and rats can squeeze through. Hardware cloth with 1/2-inch openings is the right material for any exterior vent or window that birds could access or that a predator could reach through."
  - q: "My coop smells fine to me. Do I still need to worry about ventilation?"
@@ -111,7 +111,7 @@ You don't need a custom-built coop to get this right. Well-ventilated coops can 
 
 **Gable vents:** These triangular vents at the peak of each gable are inexpensive, easy to install, and available at any home improvement store. A pair of 8x16-inch gable vents on a 6x8 coop gives you 256 square inches (about 1.8 square feet) from those two vents alone.
 
-[Harvey Ussery's book](https://www.amazon.com/Small-Scale-Poultry-Flock-Harvey/dp/160358536X?tag=contentportfo-20) is the most practical reference I've found for anyone building or renovating. He covers ventilation, deep litter, and whole-system coop design better than anything else out there.
+[Harvey Ussery's book](https://www.amazon.com/Small-Scale-Poultry-Flock-Harvey/dp/160358536X?tag=contentportfo-20) is a practical reference for anyone building or renovating. It covers ventilation, deep litter, and whole-system coop design in one place.
 
 ## How to Tell If Your Ventilation Is Working
 

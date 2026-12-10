@@ -28,7 +28,7 @@ Here's what I tell people right off the bat: most soft shell eggs are a calcium 
 
 Everyone knows hens need calcium. What fewer people realize is that the shell of a single egg contains roughly 2 grams of calcium carbonate, and a laying hen needs somewhere between 4 and 5 grams of calcium per day just to shell eggs properly. Layer feed is formulated to provide around 3.5 to 4 grams, which is close but not always enough for high-production birds.
 
-Layer feed alone is usually sufficient, but high-producing breeds or hens in peak season may need extra calcium. During summer, some birds lay so fast their bodies can't deposit enough calcium before the egg reaches the shell gland. Offering a separate dish of [oyster shell](/oyster-shell-for-chickens/) (such as Manna Pro Crushed Oyster Shell, around $14 for an 8-pound bag) often resolves soft shells within days.
+Layer feed alone is usually sufficient, but high-producing breeds or hens in peak season may need extra calcium. During summer, some birds lay so fast their bodies can't deposit enough calcium before the egg reaches the shell gland. Offering a separate dish of oyster shell (such as Manna Pro Crushed Oyster Shell, around $14 for an 8-pound bag) often resolves soft shells within days.
 
 The key detail that matters here: oyster shell should be offered in a separate dish, not mixed into feed. Hens self-regulate calcium intake based on their own needs, and mixing it in removes that ability. A high-production hen on a hot day might consume twice the calcium of a lower-production hen in the same flock. Let them choose.
 

@@ -47,7 +47,7 @@ Price setting starts with your cost per dozen, and feed is usually the biggest l
 
 **Example:** Assume you keep 6 hens. A laying hen eats roughly 1/4 pound of layer feed per day, so each hen eats about 7.5 pounds per 30-day month. Your six hens eat about 45 pounds a month. Assume feed costs $0.40 per pound ($20 for a 50-pound bag, which is a placeholder, so use your local price). That's $18 per month in feed. Assume each hen averages 4 eggs per week, or about 24 eggs per week across the flock, which is roughly 104 eggs a month, or about 8.7 dozen. Dividing $18 by 8.7 dozen gives about $2.07 per dozen in feed.
 
-Now add the rest. Bedding, cartons, [oyster shell](/oyster-shell-for-chickens/), grit, a little treat feed, and the occasional vet visit all add up. Carton costs add to your per-dozen total if you buy new cartons, and many sellers avoid reusing cartons for food-safety reasons. Once you add bedding, cartons, supplements, and other expenses to the roughly $2 per dozen in feed, your full cost will be noticeably higher than feed alone.
+Now add the rest. Bedding, cartons, oyster shell, grit, a little treat feed, and the occasional vet visit all add up. Carton costs add to your per-dozen total if you buy new cartons, and many sellers avoid reusing cartons for food-safety reasons. Once you add bedding, cartons, supplements, and other expenses to the roughly $2 per dozen in feed, your full cost will be noticeably higher than feed alone.
 
 Here's how the cost picture changes with flock size and laying rate. These numbers are illustrative, using the same feed price assumption above:
 
@@ -119,7 +119,7 @@ Finally, don't skip the basics because the operation is small. Clean nest boxes,
 - [USDA Agricultural Marketing Service]: Egg grading standards and the Egg Grading Manual, including the weight classes used for size labeling.
 - [U.S. Food and Drug Administration]: The Egg Safety Rule (21 CFR Part 118 and related egg handling requirements) and its scope for producers with 3,000 or more laying hens.
 - [USDA Animal and Plant Health Inspection Service]: The National Poultry Improvement Plan, which covers voluntary flock testing programs that some buyers ask about.
-- [Your state department of agriculture]: Egg sales licensing, registration thresholds, labeling rules, and temperature requirements, which set most of your obligations as a small seller.
+- Your state department of agriculture: Egg sales licensing, registration thresholds, labeling rules, and temperature requirements, which set most of your obligations as a small seller.
 - [USDA Food Safety and Inspection Service]: Consumer guidance on egg safety, storage, and handling, useful for writing your carton and sign instructions.
 
 ### Do I need a license to sell eggs from my backyard flock?

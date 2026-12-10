@@ -86,7 +86,7 @@ Static feeding amounts are a starting point, not a permanent prescription. Chick
 
 ## What Scraps and Foraging Do to the Equation
 
-Treats, [kitchen scraps](/kitchen-scraps-for-chickens/), and free-ranging all displace commercial feed to some degree. This is fine, but it needs to be managed thoughtfully.
+Treats, kitchen scraps, and free-ranging all displace commercial feed to some degree. This is fine, but it needs to be managed thoughtfully.
 
 The 90/10 rule is the standard guidance: treats and scraps should make up no more than 10 percent of a chicken's total daily diet. For a standard hen eating 4 ounces a day, that's about 0.4 ounces of treats max. That's not much. A handful of scratch grains scattered across the run quickly adds up across a flock.
 

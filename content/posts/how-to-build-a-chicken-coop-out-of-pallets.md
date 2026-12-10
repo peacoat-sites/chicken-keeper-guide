@@ -110,7 +110,7 @@ Pallet coops suit small flocks in mild or moderate climates where the keeper can
 
 - [USDA APHIS]: Biosecurity and flock health guidance for backyard poultry, including current bird flu recommendations.
 - [International Plant Protection Convention (IPPC), FAO]: ISPM 15 standard for wood packaging, which explains the HT and MB treatment marks found on pallets.
-- [Your state Cooperative Extension office]: Local poultry housing recommendations, space guidelines, and climate-specific advice.
+- Your state Cooperative Extension office: Local poultry housing recommendations, space guidelines, and climate-specific advice.
 - [National Poultry Improvement Plan (NPIP), USDA]: Flock health program information for keepers who want to buy or sell birds.
 
 ### Can I use any pallet to build a chicken coop?

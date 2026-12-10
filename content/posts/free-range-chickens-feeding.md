@@ -63,7 +63,7 @@ Hens will self-regulate feed intake well if feed is available freely. Restricted
 
 Standard [layer feed](/layer-feed-vs-starter-feed/) is formulated at 16% crude protein. For free range hens, I'd argue 18% is your real baseline, and 20% during molt is not overkill. The reason is simple: foraging is energetically expensive. A hen covering an acre a day is burning significantly more calories than one in a run, and she's not necessarily replacing them with protein-rich bugs. In July she might be. In November, almost certainly not.
 
-Many keepers switch to a higher-protein feed like Purina Flock Raiser (20% protein) during molt and add free-choice [oyster shell](/oyster-shell-for-chickens/) separately, since Flock Raiser isn't formulated for laying calcium levels. Higher protein can support faster feather regrowth during molt.
+Many keepers switch to a higher-protein feed like Purina Flock Raiser (20% protein) during molt and add free-choice oyster shell separately, since Flock Raiser isn't formulated for laying calcium levels. Higher protein can support faster feather regrowth during molt.
 
 One specific thing only an experienced keeper would know: when your hens start pulling feathers or pecking each other in a free range setting, the knee-jerk response is "they're bored." Sometimes. But protein deficiency looks exactly like boredom-driven pecking and is far more common in free range flocks than people think. Check protein intake before you start adding distractions.
 

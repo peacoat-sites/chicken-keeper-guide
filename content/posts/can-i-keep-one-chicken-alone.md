@@ -57,9 +57,9 @@ Feed figures assume a typical adult laying hen eating around 4 ounces daily, whi
 
 ## Feed, water, and the boring parts that matter
 
-Feed a complete layer ration, usually around 16 percent protein, as the base diet. Don't feed [scratch grains](/chicken-scratch-grains/) as a main meal. They're fine as an occasional treat, but they fill her up without giving her the calcium and protein she needs.
+Feed a complete layer ration, usually around 16 percent protein, as the base diet. Don't feed scratch grains as a main meal. They're fine as an occasional treat, but they fill her up without giving her the calcium and protein she needs.
 
-Offer [oyster shell](/oyster-shell-for-chickens/) free-choice in a separate dish. Hens need calcium for strong eggshells, and a lone hen will eat what she needs if you keep it available. Grit matters only if she eats forage or whole grains that she can't fully digest, so if she's on a commercial feed and kept in a run without access to soil or plants, she may not need it. If she free-ranges on grass and weeds, put out grit.
+Offer oyster shell free-choice in a separate dish. Hens need calcium for strong eggshells, and a lone hen will eat what she needs if you keep it available. Grit matters only if she eats forage or whole grains that she can't fully digest, so if she's on a commercial feed and kept in a run without access to soil or plants, she may not need it. If she free-ranges on grass and weeds, put out grit.
 
 Water is the most important thing you'll supply. A hen can go much longer without food than without water, and she drinks more in hot weather. Check the waterer at least twice a day, and more in summer. In freezing weather, a heated base or a warm-water routine keeps it from icing over.
 

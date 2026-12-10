@@ -50,7 +50,7 @@ Chicks need water immediately after hatch. Their bodies are even more vulnerable
 Several factors swing daily intake up or down:
 
 - **Ambient temperature:** The biggest variable by far. At 100°F, hens may drink twice what they normally do.
-- **Diet:** Birds eating dry pellets drink more than those getting [fermented feed or kitchen scraps](/kitchen-scraps-for-chickens/).
+- **Diet:** Birds eating dry pellets drink more than those getting fermented feed or kitchen scraps.
 - **Production level:** Heavy laying breeds outdrink roosters and non-laying birds.
 - **Body size:** A 9-pound Jersey Giant drinks more than a 4-pound Leghorn.
 - **Health:** Sick birds often stop drinking, which accelerates decline fast.

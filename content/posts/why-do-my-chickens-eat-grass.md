@@ -41,9 +41,9 @@ The practical point: if your hens are eating grass in moderation and their feed 
 
 ## When grazing points to a feed problem
 
-Hens eat to meet their protein and calcium needs, and they'll often overeat greens if the feed isn't covering those needs. A laying hen needs roughly 16% protein in her diet and a lot of calcium, around 3.5 to 4.5%, to build eggshells. If your feed runs lower on protein, or if you're giving scratch and [kitchen scraps](/kitchen-scraps-for-chickens/) instead of a complete feed, hens may hunt for more protein from bugs and greens.
+Hens eat to meet their protein and calcium needs, and they'll often overeat greens if the feed isn't covering those needs. A laying hen needs roughly 16% protein in her diet and a lot of calcium, around 3.5 to 4.5%, to build eggshells. If your feed runs lower on protein, or if you're giving scratch and kitchen scraps instead of a complete feed, hens may hunt for more protein from bugs and greens.
 
-Two things mislead people here. First, "all-flock" or "grower" feeds are lower in calcium than layer feed, and a laying hen on them will seek calcium from other sources. Second, [scratch grains](/chicken-scratch-grains/) fill a hen up without adding much nutrition. A hen can eat a lot of scratch and still be short on protein.
+Two things mislead people here. First, "all-flock" or "grower" feeds are lower in calcium than layer feed, and a laying hen on them will seek calcium from other sources. Second, scratch grains fill a hen up without adding much nutrition. A hen can eat a lot of scratch and still be short on protein.
 
 Check the feed tag. Layer feed should list protein and calcium percentages. If it doesn't match what you expect, call the manufacturer's customer line and ask what the calcium level is.
 
@@ -109,7 +109,7 @@ Don't use grass as a substitute for any of those. A flock that eats well and has
 - [Cooperative Extension System (land-grant universities)]: State extension poultry publications on feeding, toxic plants, and coop management; search your state university's extension site for "poultry."
 - [Merck Veterinary Manual]: Poultry sections on nutrition, crop impaction, and toxicology.
 - [American Poultry Association]: Breed and standard information plus general keeper guidance.
-- [Your state's veterinary diagnostic laboratory]: Testing for sick birds and advice on suspected poisoning.
+- Your state's veterinary diagnostic laboratory: Testing for sick birds and advice on suspected poisoning.
 
 
 *Photo: [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283) via Pexels*

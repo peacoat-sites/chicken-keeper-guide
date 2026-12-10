@@ -26,3 +26,8 @@
 /egg-production-per-year-by-breed/ /best-egg-laying-chickens/ 301
 /chicken-keeping-budget/ /cost-of-raising-chickens/ 301
 /categories/chicken-health/ /categories/health/ 301
+# 2026-12-10: removed URLs that search engines still send visitors to
+/brooder-setup-for-chicks /raising-baby-chicks/ 301
+/brooder-setup-for-chicks/ /raising-baby-chicks/ 301
+/introducing-chicks-to-flock/ /quarantine-new-chickens/ 301
+/introducing-chicks-to-flock /quarantine-new-chickens/ 301

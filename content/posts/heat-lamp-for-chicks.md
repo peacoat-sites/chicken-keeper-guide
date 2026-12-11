@@ -92,8 +92,6 @@ Also put a smoke detector in any building where you run a brooder. It costs abou
 
 ## Week-by-Week Practical Guide
 
-## Sources
-
 **Week 2:** Raise the lamp 2-3 inches or switch to a lower-wattage bulb. Target temp drops to 90°F. Chicks will start feathering on the wing tips and you'll notice them ranging further from the heat source.
 
 **Week 3:** Down to 85°F. Chicks are noticeably more active and less dependent on the heat zone. If your ambient space is above 70°F and chicks aren't clustering under the lamp, you might not need the lamp on continuously at this point.

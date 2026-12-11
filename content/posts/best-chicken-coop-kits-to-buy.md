@@ -72,8 +72,6 @@ Most people skip this part because they're excited to get their chicks settled. 
 
 ## What Size Do You Actually Need?
 
-## Sources
-
 People underestimate this every time. Go one size up from what you think you need, because you will add birds. It's called chicken math and it's real. You start with four Buff Orpingtons and then a friend is selling Easter Eggers and suddenly you're short on space.
 
 If you want 3-4 birds long-term: grab the Pets Imperial Clarence or something similar in the $350-$450 range.

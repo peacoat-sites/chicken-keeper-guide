@@ -97,8 +97,6 @@ During molt, which typically happens in fall and can last 8 to 16 weeks, bump yo
 
 ## Feeding Schedule and Quantities: A Practical Breakdown
 
-## Sources
-
 A lot of new keepers ask how much to feed. Here's what actually works:
 
 | Bird Type | Daily Feed Intake | Notes |

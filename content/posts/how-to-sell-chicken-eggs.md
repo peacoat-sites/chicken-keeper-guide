@@ -116,11 +116,10 @@ Finally, don't skip the basics because the operation is small. Clean nest boxes,
 
 ## Sources
 
-- [USDA Agricultural Marketing Service]: Egg grading standards and the Egg Grading Manual, including the weight classes used for size labeling.
-- [U.S. Food and Drug Administration]: The Egg Safety Rule (21 CFR Part 118 and related egg handling requirements) and its scope for producers with 3,000 or more laying hens.
-- [USDA Animal and Plant Health Inspection Service]: The National Poultry Improvement Plan, which covers voluntary flock testing programs that some buyers ask about.
-- Your state department of agriculture: Egg sales licensing, registration thresholds, labeling rules, and temperature requirements, which set most of your obligations as a small seller.
-- [USDA Food Safety and Inspection Service]: Consumer guidance on egg safety, storage, and handling, useful for writing your carton and sign instructions.
+- [USDA AMS US Standards, Grades, and Weight Classes for Shell Eggs](https://www.ams.usda.gov/sites/default/files/media/Shell_Egg_Standard[1].pdf): Egg grading standards and the Egg Grading Manual, including the weight classes used for size labeling.
+- [FDA Prevention of Salmonella Enteritidis in Shell Eggs (Egg Safety Rule)](https://www.fda.gov/media/86276/download): The Egg Safety Rule (21 CFR Part 118 and related egg handling requirements) and its scope for producers with 3,000 or more laying hens.
+- [APHIS National Poultry Improvement Plan](https://www.aphis.usda.gov/news/program-update/usda-finalizes-updates-national-poultry-improvement-plan-regulations): The National Poultry Improvement Plan, which covers voluntary flock testing programs that some buyers ask about.
+- [FSIS Shell Eggs from Farm to Table](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table): Consumer guidance on egg safety, storage, and handling, useful for writing your carton and sign instructions.
 
 ### Do I need a license to sell eggs from my backyard flock?
 

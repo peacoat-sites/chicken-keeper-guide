@@ -92,9 +92,9 @@ Some people also assume that one guardian covers everything. It doesn't. A dog d
 
 ## Sources
 
-- [Penn State Extension]: Poultry predator management and coop construction guidance from Penn State's agricultural extension program.
-- [University of Minnesota Extension]: Backyard poultry resources covering housing, predator protection, and flock management.
-- [USDA APHIS Wildlife Services]: Federal guidance on identifying and managing wildlife damage, including predators of livestock and poultry.
+- [Penn State Extension](https://extension.psu.edu/): Poultry predator management and coop construction guidance from Penn State's agricultural extension program.
+- [University of Minnesota Extension](https://extension.umn.edu/): Backyard poultry resources covering housing, predator protection, and flock management.
+- [APHIS Wildlife Services: Wildlife Damage Help](https://www.aphis.usda.gov/wildlife-state-offices): Federal guidance on identifying and managing wildlife damage, including predators of livestock and poultry.
 
 
 *Photo: [Julien GAROT](https://www.pexels.com/@julien-garot-344443351) via Pexels*

@@ -113,8 +113,6 @@ Here's the practical cleanup sequence:
 
 ## Prevention: What Actually Works Long-Term
 
-## Sources
-
 Here's the honest truth: you probably can't prevent exposure, and you probably shouldn't try.
 
 What you want is a flock that builds immunity through controlled low-level exposure. Not one that encounters *Eimeria* for the first time as stressed adults.

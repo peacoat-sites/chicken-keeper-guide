@@ -105,11 +105,10 @@ Don't use grass as a substitute for any of those. A flock that eats well and has
 
 ## Sources
 
-- [USDA APHIS Veterinary Services]: Poultry health and disease resources, including guidance on backyard flock biosecurity and reporting.
-- [Cooperative Extension System (land-grant universities)]: State extension poultry publications on feeding, toxic plants, and coop management; search your state university's extension site for "poultry."
-- [Merck Veterinary Manual]: Poultry sections on nutrition, crop impaction, and toxicology.
-- [American Poultry Association]: Breed and standard information plus general keeper guidance.
-- Your state's veterinary diagnostic laboratory: Testing for sick birds and advice on suspected poisoning.
+- [USDA APHIS Defend the Flock](https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock): Poultry health and disease resources, including guidance on backyard flock biosecurity and reporting.
+- [UF/IFAS Extension: Raising Backyard Chickens for Eggs](https://ask.ifas.ufl.edu/publication/AN239?downloadOpen=true): State extension poultry publications on feeding, toxic plants, and coop management; search your state university's extension site for "poultry."
+- [Merck Veterinary Manual](https://www.merckvetmanual.com): Poultry sections on nutrition, crop impaction, and toxicology.
+- [American Poultry Association](https://amerpoultryassn.com): Breed and standard information plus general keeper guidance.
 
 
 *Photo: [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283) via Pexels*

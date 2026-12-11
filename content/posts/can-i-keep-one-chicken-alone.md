@@ -106,10 +106,10 @@ Local rules matter too. Some towns restrict the number of chickens you can keep,
 
 ## Sources
 
-- [USDA APHIS]: Guidance on avian influenza and backyard flock biosecurity, including how to keep birds separated from wild birds.
-- [National Poultry Improvement Plan (USDA)]: Information on flock health monitoring and testing programs for poultry.
-- [Penn State Extension]: Poultry publications on housing space, feeding, and management for backyard chickens.
-- [Cornell Cooperative Extension]: Backyard poultry guidance on coop design, predator protection, and common health problems.
-- [Merck Veterinary Manual]: Reference chapters on poultry diseases, parasites, and recognizing illness in birds.
+- [USDA APHIS – How to Protect Your Flock from Avian Influenza](https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/resources/how-protect-your-flock-avian-influenza): Guidance on avian influenza and backyard flock biosecurity, including how to keep birds separated from wild birds.
+- [USDA APHIS – National Poultry Improvement Plan](https://www.aphis.usda.gov/news/program-update/usda-finalizes-updates-national-poultry-improvement-plan-regulations): Information on flock health monitoring and testing programs for poultry.
+- [Penn State Extension](https://extension.psu.edu): Poultry publications on housing space, feeding, and management for backyard chickens.
+- [Cornell Cooperative Extension – Backyard Chickens](https://warren.cce.cornell.edu/agriculture/backyard-chickens): Backyard poultry guidance on coop design, predator protection, and common health problems.
+- [Merck Veterinary Manual](https://www.merckvetmanual.com): Reference chapters on poultry diseases, parasites, and recognizing illness in birds.
 
 *Photo: [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283) via Pexels*

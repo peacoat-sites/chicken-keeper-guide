@@ -99,8 +99,6 @@ A good [poultry health reference like The Chicken Health Handbook](https://www.a
 
 ## Setting Up for Success Before the Birds Arrive
 
-## Sources
-
 Once you know your number, set up before the birds come home. This sounds obvious, but it's easy to order chicks before the coop is finished, and then a cardboard box in the garage becomes a temporary brooder for weeks longer than planned. Chicks grow fast and outgrow a box quickly, so finish the coop, run, feeder, waterer, and bedding first, or at least confirm a firm completion date before you place the order.
 
 Have everything dialed in before day one. It makes a real difference.

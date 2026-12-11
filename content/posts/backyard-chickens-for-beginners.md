@@ -95,8 +95,6 @@ One more thing: grit. Chickens don't have teeth. They need small stones in their
 
 ## Keeping Your Flock Healthy
 
-## Sources
-
 Most chicken health problems are preventable with good management. Dirty coops, overcrowding, and poor ventilation cause more deaths and illness than disease outbreaks do.
 
 Clean the coop regularly. The deep litter method works well in winter: start with 4 to 6 inches of bedding, add a fresh layer every week or two, and do a full cleanout in spring. The composting process generates a small amount of heat, which helps in cold climates. In warm months, clean more frequently to keep ammonia levels down. If you can smell ammonia when you open the coop, the bedding needs attention right away.

@@ -97,8 +97,6 @@ Some practical additions that help going forward:
 
 ## When It's Worse Than You Think: Anemia and Secondary Problems
 
-## Sources
-
 This is the part most beginner guides skip, and it matters. Both northern fowl mite and red mite feed on blood. A heavy infestation can cause serious anemia, especially in young birds, small breeds, or birds that were already stressed. Signs of anemia in chickens: pale or white comb and wattles, lethargy, loss of appetite, decreased egg production, and in severe cases, death.
 
 Skin damage from heavy infestations can also become a secondary infection site. If you're seeing open sores or raw skin around the vent, keep it clean and consider applying an antibacterial ointment like plain Vetericyn or similar wound care spray. Watch for signs of infection.

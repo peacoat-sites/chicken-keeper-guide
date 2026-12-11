@@ -1,0 +1,116 @@
+{
+ "steps": {
+  "title": "Set up for a sitter",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Do a full coop check",
+   "Fill waterers and top up feed",
+   "Show the sitter the coop",
+   "Describe what normal looks like",
+   "Leave a number and task list",
+   "Leave the coop care checklist"
+  ],
+  "watch": {
+   "2": "The usual failure isn't that the waterer is empty on day one. It's that it's half full, the nipples have clogged with dirt or droppings, or the water froze overnight.",
+   "3": "Expect the sitter to get something wrong the first time. Most visits go fine, but the ones that don't usually involve a door that didn't close, a waterer that was never refilled, or a hen that was left in a nest box all"
+  }
+ },
+ "decide": {
+  "title": "Can your flock be left alone?",
+  "intro": "Answer these questions to see what your flock needs before you go.",
+  "start": "age_check",
+  "nodes": {
+   "age_check": {
+    "q": "Are any of your birds chicks?",
+    "hint": "Chicks are under about eight weeks old.",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "chicks"
+     },
+     {
+      "label": "No",
+      "next": "health_check"
+     }
+    ]
+   },
+   "health_check": {
+    "q": "Is any bird sick, injured, or on medication?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "sick"
+     },
+     {
+      "label": "No",
+      "next": "broody_check"
+     }
+    ]
+   },
+   "broody_check": {
+    "q": "Is any hen broody right now?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "broody"
+     },
+     {
+      "label": "No",
+      "next": "new_check"
+     }
+    ]
+   },
+   "new_check": {
+    "q": "Have you recently added new birds?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "new_flock"
+     },
+     {
+      "label": "No",
+      "next": "healthy"
+     }
+    ]
+   },
+   "chicks": {
+    "tone": "stop",
+    "tag": "Experienced help only",
+    "title": "Chicks need an experienced sitter",
+    "text": "Don't leave chicks for more than a day with someone who hasn't raised chicks. Chicks need supplemental heat and frequent checks.",
+    "cost": ""
+   },
+   "sick": {
+    "tone": "stop",
+    "tag": "Daily checks needed",
+    "title": "Sick birds need daily checks",
+    "text": "Sick or injured birds, birds on medication, and birds recovering from a predator attack need daily eyes on them. A few days alone is a bad bet.",
+    "cost": ""
+   },
+   "broody": {
+    "tone": "warn",
+    "tag": "Daily lift and feed",
+    "title": "Broody hen needs daily help",
+    "text": "A broody hen left alone can lose weight fast. Someone needs to lift her off the nest and make sure she eats and drinks once a day.",
+    "cost": ""
+   },
+   "new_flock": {
+    "tone": "warn",
+    "tag": "Wait or brief",
+    "title": "Let the flock settle first",
+    "text": "If you've just added birds, the pecking order is still settling. Wait until the flock is stable, or make sure the sitter knows what bullying looks like.",
+    "cost": ""
+   },
+   "healthy": {
+    "tone": "ok",
+    "tag": "Short trip is fine",
+    "title": "Healthy adults can manage a trip",
+    "text": "Most healthy adult chickens can go a few days without you, but only if the water, feed, and coop security are set up. Water is what fails first.",
+    "cost": ""
+   }
+  }
+ }
+}

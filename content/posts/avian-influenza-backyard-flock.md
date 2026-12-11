@@ -62,6 +62,8 @@ If you see any combination of these, especially in multiple birds at once, stop 
 
 You can find your state vet contact through the USDA APHIS website. Keep it saved somewhere you can find it in an actual emergency.
 
+{{< ib "decide" />}}
+
 ## The Question No One Wants to Ask
 
 Here it is: if HPAI is confirmed in your flock, will the government come and euthanize your birds?
@@ -78,13 +80,11 @@ That's exactly why prevention is worth the effort.
 
 - [Magali Guimarães](https://www.pexels.com/@magali-guimaraes-3411930)
 
-
 The current H5N1 strain has shown the ability to infect humans in a small number of cases, primarily people with direct, prolonged contact with infected birds or raw poultry products. As of 2026, there is no confirmed evidence of sustained human-to-human transmission. The risk to a backyard keeper who handles healthy birds normally is considered low by public health agencies.
 
 That said, if your birds are showing symptoms, wear a well-fitted N95 mask, eye protection, and gloves when you're around them. Avoid touching your face. Wash your hands thoroughly. These aren't overcautions. They're sensible precautions given what we know right now, and they cost you very little.
 
 ---
-
 
 ---
 

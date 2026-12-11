@@ -1,0 +1,83 @@
+{
+ "decide": {
+  "title": "Will Orpingtons fit your flock?",
+  "intro": "Answer two quick questions about your current birds.",
+  "start": "mixed",
+  "nodes": {
+   "mixed": {
+    "q": "Will Orpingtons share space with other breeds?",
+    "hint": "Think about the birds you already keep.",
+    "options": [
+     {
+      "label": "No, only Orpingtons",
+      "next": "docile_only"
+     },
+     {
+      "label": "Yes, with docile breeds like Cochins, Brahmas or Sussex",
+      "next": "docile_only"
+     },
+     {
+      "label": "Yes, with pushier breeds like Rhode Island Reds",
+      "next": "feeders"
+     }
+    ]
+   },
+   "feeders": {
+    "q": "Can you spread several feeders around the coop and run?",
+    "hint": "Lower-ranking birds need to eat without being harassed.",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "spread"
+     },
+     {
+      "label": "No",
+      "next": "separate"
+     }
+    ]
+   },
+   "docile_only": {
+    "q": "Do you plan to keep a rooster?",
+    "hint": "",
+    "options": [
+     {
+      "label": "No",
+      "next": "good"
+     },
+     {
+      "label": "Yes",
+      "next": "rooster"
+     }
+    ]
+   },
+   "good": {
+    "tone": "ok",
+    "tag": "Good fit",
+    "title": "Orpingtons should do well",
+    "text": "Gentle breeds get along with Orpingtons, and they handle well with children and beginners.",
+    "cost": ""
+   },
+   "rooster": {
+    "tone": "warn",
+    "tag": "Stay watchful",
+    "title": "Watch the rooster",
+    "text": "Most Orpington roosters are calm. Even a friendly cockerel can turn aggressive at sexual maturity, so don't drop your guard.",
+    "cost": ""
+   },
+   "spread": {
+    "tone": "warn",
+    "tag": "Go carefully",
+    "title": "Spread feeders and watch weight",
+    "text": "Place enough feeders around the coop and run so lower-ranking birds can eat. Watch for thin breastbones or hens hanging back while others eat.",
+    "cost": ""
+   },
+   "separate": {
+    "tone": "stop",
+    "tag": "Rethink the mix",
+    "title": "Keep them with docile breeds",
+    "text": "Reds will likely bully Orpingtons at the feeder, and they can lose weight before you notice. Keep them with docile breeds instead.",
+    "cost": ""
+   }
+  }
+ }
+}

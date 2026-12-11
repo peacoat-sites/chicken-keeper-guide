@@ -1,0 +1,72 @@
+{
+ "decide": {
+  "title": "What should you do about your flock?",
+  "intro": "Answer two quick questions to see what the article advises.",
+  "start": "deaths",
+  "nodes": {
+   "deaths": {
+    "q": "Have you lost more than one bird in a short period with no obvious injury or predator evidence?",
+    "hint": "Sudden death is the biggest red flag.",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "stop_now"
+     },
+     {
+      "label": "No",
+      "next": "signs"
+     }
+    ]
+   },
+   "signs": {
+    "q": "Do you see any of the other warning signs?",
+    "hint": "Head tilting, loss of coordination or circling; extreme breathing trouble; a sudden, sharp drop in eggs; swelling of the head, face or wattles; purple or blue comb and wattles.",
+    "options": [
+     {
+      "label": "Yes, a combination",
+      "next": "stop_now"
+     },
+     {
+      "label": "No signs",
+      "next": "travel"
+     }
+    ]
+   },
+   "travel": {
+    "q": "Have you recently been around other poultry, such as a feed store, swap or friend's farm?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "change_gear"
+     },
+     {
+      "label": "No",
+      "next": "prevent"
+     }
+    ]
+   },
+   "stop_now": {
+    "tone": "stop",
+    "tag": "Call right away",
+    "title": "Stop going into the coop and report",
+    "text": "Contact your state veterinarian's office or the USDA APHIS emergency line right away. It may feel extreme, but the reporting process exists to help you.",
+    "cost": ""
+   },
+   "change_gear": {
+    "tone": "warn",
+    "tag": "Change before entering",
+    "title": "Reset before handling your birds",
+    "text": "Change shoes and outer layers first, wash your hands, and if you can, wait before handling your birds. Going straight from other poultry to your coop is the riskiest move.",
+    "cost": ""
+   },
+   "prevent": {
+    "tone": "ok",
+    "tag": "Keep up prevention",
+    "title": "Keep your daily habits going",
+    "text": "Keep wild waterfowl away with a covered run and covered waterers. Use dedicated coop shoes and keep watching your birds closely.",
+    "cost": ""
+   }
+  }
+ }
+}

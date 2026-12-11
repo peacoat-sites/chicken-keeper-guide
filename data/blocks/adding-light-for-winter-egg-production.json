@@ -1,0 +1,69 @@
+{
+ "decide": {
+  "title": "Should you add light now?",
+  "intro": "Answer two questions to see what the article suggests for your flock.",
+  "start": "molting",
+  "nodes": {
+   "molting": {
+    "q": "Are your hens in a heavy molt right now?",
+    "hint": "Heavy feather loss and regrowth.",
+    "options": [
+     {
+      "label": "Yes, heavy molt",
+      "next": "wait_molt"
+     },
+     {
+      "label": "No",
+      "next": "breed"
+     }
+    ]
+   },
+   "breed": {
+    "q": "What kind of hens do you keep?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Production breeds (Leghorn, Golden Comet, ISA Brown)",
+      "next": "production"
+     },
+     {
+      "label": "Heritage breeds (Dominique, Buckeye)",
+      "next": "heritage"
+     },
+     {
+      "label": "Ornamental (Silkie, Easter Egger)",
+      "next": "ornamental"
+     }
+    ]
+   },
+   "wait_molt": {
+    "tone": "warn",
+    "tag": "Wait for molt",
+    "title": "Let the molt finish first",
+    "text": "Molt takes a lot of energy for feather regrowth. Forcing hens back into lay during a heavy molt can stress the flock. Let them finish, then start the light program.",
+    "cost": ""
+   },
+   "production": {
+    "tone": "ok",
+    "tag": "Start lighting",
+    "title": "Add morning light",
+    "text": "Production breeds respond fast and dramatically. They often return to around 90% production within about two weeks. Start before day length drops below 14 hours, by mid-September in most of the continental U.S.",
+    "cost": ""
+   },
+   "heritage": {
+    "tone": "warn",
+    "tag": "Slow results",
+    "title": "Expect a slower response",
+    "text": "Dominiques tend to come back more slowly. Buckeyes may barely budge until January regardless of light schedule. Heritage breeds make winter production harder.",
+    "cost": ""
+   },
+   "ornamental": {
+    "tone": "warn",
+    "tag": "Weak response",
+    "title": "Light may not help much",
+    "text": "Silkies, Easter Eggers and most ornamental breeds may not respond strongly at all. Know what you are optimizing for before adding light.",
+    "cost": ""
+   }
+  }
+ }
+}

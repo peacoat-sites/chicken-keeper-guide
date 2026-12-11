@@ -60,6 +60,8 @@ The research here is mixed on whether you should supplement light for hens going
 
 Some people will tell you that supplementing light delays molt, which is true but not necessarily a problem. Hens who didn't molt heavily the previous summer may skip or compress it. Watch your flock individually.
 
+{{< ib "decide" />}}
+
 ## The Breeds That Actually Respond
 
 | Breed Type | Response Speed | Production Level | Notes |

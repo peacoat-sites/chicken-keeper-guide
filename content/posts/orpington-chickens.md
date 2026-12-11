@@ -45,6 +45,8 @@ Most Orpington roosters follow the breed's temperament. They're calmer than, say
 
 They're not particularly flighty. They rarely try to escape a fenced run, and they're content to free-range without wandering too far from home. That predictability makes daily management much less stressful.
 
+{{< ib "decide" />}}
+
 ## Egg Production: What to Realistically Expect
 
 | Aspect | Orpington | Leghorn | Easter Egger |

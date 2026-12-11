@@ -1,0 +1,31 @@
+{
+ "title": "How to clean a chicken coop",
+ "steps": [
+  {
+   "icon": "shield-check",
+   "title": "Gear up first",
+   "text": "Gather a respirator, safety glasses, rubber gloves, old clothes and your cleaning tools before you open the coop door."
+  },
+  {
+   "icon": "bird",
+   "title": "Move the birds out",
+   "text": "Put your flock in a secure run or temporary pen so they are not underfoot or breathing disinfectant spray."
+  },
+  {
+   "icon": "shovel",
+   "title": "Remove all litter",
+   "text": "Take out feeders and waterers, then scrape and shovel the litter down to the floor, including walls and corners."
+  },
+  {
+   "icon": "spray-can",
+   "title": "Scrub, rinse and dry",
+   "text": "Scrub surfaces with dish soap and hot water, rinse until the water runs clear, and let everything dry completely."
+  },
+  {
+   "icon": "sparkles",
+   "title": "Disinfect and rebed",
+   "text": "Apply a poultry-safe disinfectant, then add fresh pine shavings and nesting material and put clean feeders and waterers back."
+  }
+ ],
+ "url": "/how-to-clean-chicken-coop/"
+}

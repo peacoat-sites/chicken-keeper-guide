@@ -2,16 +2,16 @@
   {
     "label": "Breed Comparison",
     "url": "/chicken-breed-comparison/",
-    "icon": "🧮",
+    "icon": "🐔",
     "match": [
       "breed"
     ],
     "desc": "Compare chicken breeds by eggs, temperament, and climate hardiness."
   },
   {
-    "label": "Coop Size Calc",
+    "label": "Coop Size Calculator",
     "url": "/chicken-coop-size-calculator/",
-    "icon": "🧮",
+    "icon": "📐",
     "match": [
       "coop",
       "size"
@@ -19,9 +19,9 @@
     "desc": "Calculate the coop and run size your flock needs to stay healthy."
   },
   {
-    "label": "Feed Cost Calc",
+    "label": "Feed Cost Calculator",
     "url": "/chicken-feed-cost-calculator/",
-    "icon": "🧮",
+    "icon": "🌾",
     "match": [
       "feed",
       "cost"
@@ -29,9 +29,9 @@
     "desc": "Estimate what it costs to feed your flock each month."
   },
   {
-    "label": "Egg Incubation Calc",
+    "label": "Egg Incubation Calculator",
     "url": "/egg-incubation-calculator/",
-    "icon": "🧮",
+    "icon": "🐣",
     "match": [
       "egg",
       "incubation"
@@ -39,9 +39,9 @@
     "desc": "Track incubation days and get your exact hatch date."
   },
   {
-    "label": "Egg Production Calc",
+    "label": "Egg Production Calculator",
     "url": "/chicken-egg-production-calculator/",
-    "icon": "🧮",
+    "icon": "🥚",
     "match": [
       "egg",
       "production"

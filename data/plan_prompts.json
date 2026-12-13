@@ -1,0 +1,101 @@
+{
+  "kicker": "Plan it with Claude",
+  "title": "Get a step-by-step flock plan in two minutes",
+  "intro": "Pick a goal, add a few details, and open a ready-made prompt in Claude. You get a plan built around your yard, your climate and your flock, written the way an experienced keeper would lay it out.",
+  "note": "Health plans are general guidance, not a diagnosis. If birds are dying, have bloody or foamy droppings, or several show symptoms at once, call a vet or your state veterinarian the same day. Report suspected bird flu to your state animal health agency.",
+  "plans": [
+    {
+      "key": "start",
+      "label": "Start a backyard flock",
+      "fields": [
+        {
+          "k": "household",
+          "l": "Household",
+          "ph": "family of 4, two kids, one works from home"
+        },
+        {
+          "k": "space",
+          "l": "Yard and space",
+          "ph": "small suburban lot, 10 x 12 ft back yard"
+        },
+        {
+          "k": "where",
+          "l": "Location and local rules",
+          "ph": "Ohio, city limits, not sure about flock limits"
+        },
+        {
+          "k": "budget",
+          "l": "Budget and start date",
+          "ph": "modest budget, start in spring"
+        }
+      ],
+      "prompt": "Act as an experienced backyard poultry keeper helping a beginner start a small flock.\n\nAbout me:\n- Household: {household}\n- Yard and space: {space}\n- Location and local rules: {where}\n- Budget and start date: {budget}\n\nGive me:\n1. How many chickens fit my household and space, with the reasons for that number.\n2. Two or three breeds that suit my goals and climate, and why each one fits.\n3. A startup checklist covering coop, run, feeders, waterers, bedding and first-week supplies, with what to buy first and what can wait.\n4. A week-by-week plan from choosing chicks or pullets to the first eggs, including when to add a heat source and when the birds can move outside full time.\n5. The rules to check before I buy birds, such as zoning, flock size limits and permits, and where to find each one.\n\nDo not invent prices, local ordinances or hatchery stock. Tell me where to check costs and rules instead. Ask me up to 3 questions first if something important is missing."
+    },
+    {
+      "key": "predator",
+      "label": "Predator-proof your coop",
+      "fields": [
+        {
+          "k": "coop",
+          "l": "Coop and run",
+          "ph": "wood coop 4 x 6 ft, wire run with dirt floor"
+        },
+        {
+          "k": "seen",
+          "l": "Predators you have seen",
+          "ph": "raccoons, a hawk, neighborhood dogs"
+        },
+        {
+          "k": "night",
+          "l": "Nightly lock-up routine",
+          "ph": "I shut the door at dusk, sometimes late"
+        }
+      ],
+      "prompt": "Act as an experienced poultry keeper and predator-control advisor who has audited many backyard coops.\n\nAbout me:\n- Coop and run: {coop}\n- Predators I have seen: {seen}\n- Nightly lock-up routine: {night}\n\nGive me:\n1. The predators most likely in my area based on what I have seen, and how each one gets into a coop (raccoons, foxes, hawks, dogs, rats, snakes).\n2. A gap audit of my coop and run: entry points, wire and mesh type, latches, floor, roof and run edges, with one specific fix for each gap.\n3. A lock-up routine with timing, and a backup plan for nights I cannot get home in time.\n4. A materials list and a build order from most to least important, so I fix the biggest risks first.\n5. A check schedule (nightly, weekly, after storms) to confirm the fixes still work.\n\nDo not invent local predator populations, product prices or ordinances. Tell me where to check local wildlife guidance and your local extension office instead. Ask me up to 3 questions first if something important is missing."
+    },
+    {
+      "key": "sick",
+      "label": "Treat a sick chicken at home",
+      "fields": [
+        {
+          "k": "symptoms",
+          "l": "What you see",
+          "ph": "watery green droppings, quiet, one bird affected"
+        },
+        {
+          "k": "flock",
+          "l": "Flock size and age",
+          "ph": "6 hens, about 2 years old"
+        },
+        {
+          "k": "changes",
+          "l": "Recent changes",
+          "ph": "new feed last week, hot spell, two birds added a month ago"
+        }
+      ],
+      "prompt": "Act as an experienced poultry keeper who knows when home care is enough and when a vet is needed. You are not a veterinarian and you do not diagnose.\n\nWhat I am seeing: {symptoms}\nMy flock: {flock}\nRecent changes: {changes}\n\nGive me:\n1. An isolation and observation checklist: separating the bird, setting up feed and water, cleaning, and what to log each day.\n2. Likely causes ranked from what I described, with the signs that help tell them apart.\n3. Home care steps that are reasonable to try now, and a list of things I should not give without a vet's advice.\n4. Red flags that mean I call a vet or my state veterinarian the same day, including signs that could point to avian influenza, and what to tell them when I call.\n5. A 48-hour log template and the questions to ask a vet, so the visit is faster and more useful.\n\nDo not invent medication names, doses, withdrawal times or diagnoses. Tell me where to check egg and meat withdrawal rules and where to find a poultry-experienced vet instead. Ask me up to 3 questions first if something important is missing."
+    },
+    {
+      "key": "intro",
+      "label": "Introduce new chickens to your flock",
+      "fields": [
+        {
+          "k": "current",
+          "l": "Current flock",
+          "ph": "4 hens and 1 rooster, all about 1 year old"
+        },
+        {
+          "k": "new",
+          "l": "New birds",
+          "ph": "3 pullets, 16 weeks old, from a different source"
+        },
+        {
+          "k": "setup",
+          "l": "Your setup",
+          "ph": "one coop, separate run available, no spare coop"
+        }
+      ],
+      "prompt": "Act as an experienced poultry keeper who has integrated many flocks without serious fighting.\n\nMy current flock: {current}\nNew birds: {new}\nMy setup: {setup}\n\nGive me:\n1. A quarantine plan for the new birds: how long, what to watch for, and what a healthy bird looks like before they mix with the flock.\n2. A week-by-week integration schedule, moving from seeing each other through a fence, to supervised time together, to full access.\n3. Setup changes that reduce bullying, such as extra feeders and waterers, perches, hiding spots and space to escape.\n4. The signs of serious trouble, and when to separate birds again.\n5. The order I should add birds in, and what to plan for if I have a rooster or a bird that is much older or younger.\n\nDo not invent quarantine rules, flock size limits or vet requirements. Tell me where to check local or state rules on moving birds. Ask me up to 3 questions first if something important is missing."
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "250 Chicks at Your Local Feed Store: A Beginner's Guide"
+title: "Buying Chicks at Your Local Feed Store: A Beginner's Guide"
 date: 2026-11-16T06:39:58.843842+00:00
 draft: false
 description: "Learn what to expect when buying chicks from your local feed store, including pricing, care requirements, and selection tips for new poultry keepers."

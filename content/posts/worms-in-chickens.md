@@ -1,5 +1,5 @@
 ---
-title: "Laying Hen Worms: How to Diagnose, Treat, and Prevent Them"
+title: "Worms in Laying Hens: How to Diagnose, Treat, and Prevent Them"
 date: 2026-05-24T17:40:59.070699+00:00
 draft: false
 description: "Discover how to identify, treat, and prevent worms in chickens. Learn the signs of infection, best treatments, and tips to keep your flock healthy and thriving."

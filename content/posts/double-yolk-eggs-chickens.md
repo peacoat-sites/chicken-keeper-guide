@@ -1,5 +1,5 @@
 ---
-title: "Why 30 Percent of Eggs Have Double Yolks From Certain Chickens"
+title: "Why Some Chickens Lay Eggs With Double Yolks"
 date: 2026-11-22T13:16:15.838238+00:00
 draft: false
 description: "Learn why some chicken breeds produce double yolk eggs more frequently, including the genetics and breeds most likely to lay them."

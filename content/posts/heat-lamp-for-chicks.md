@@ -1,5 +1,5 @@
 ---
-title: "Keep Baby Chicks Warm: Best Heat Lamp Guide"
+title: "Keep Baby Chicks Warm: The Best Heat Lamp Guide"
 date: 2026-06-03T14:09:49.538422+00:00
 draft: false
 description: "Keep baby chicks warm and healthy with the right heat lamp. Learn how to choose the best wattage, bulb type, and safe setup for your brooder."

@@ -1,5 +1,5 @@
 ---
-title: "The 10 Sq Ft Per Chicken Run Rule: What It Means"
+title: "The 10 Sq Ft Per Chicken Rule for Runs: What It Means"
 date: 2026-05-22T18:44:08.513237+00:00
 draft: false
 description: "Free-range or backyard flock? Learn the ideal chicken run size requirements to keep your hens healthy, happy, and stress-free with our easy guide."

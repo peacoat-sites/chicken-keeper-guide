@@ -1,5 +1,5 @@
 ---
-title: "What to Do With 20% of Retired Laying Hens"
+title: "What to Do With Retired Laying Hens"
 date: 2026-11-19T14:19:52.227211+00:00
 draft: false
 description: "Learn practical options for retired laying hens, from rehoming to sanctuaries. Discover cost-effective solutions for end-of-life care."

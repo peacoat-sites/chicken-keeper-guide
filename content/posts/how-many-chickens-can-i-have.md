@@ -1,5 +1,5 @@
 ---
-title: "How Many Chickens Can I Have: Legal Limits and Practicalities"
+title: "How Many Chickens Can I Have? Legal Limits and Practicalities"
 date: 2026-06-02T12:54:40.052776+00:00
 draft: false
 description: "Find out how many chickens you can keep based on local zoning laws, space requirements, flock size recommendations, and practical tips for happy, healthy hens."

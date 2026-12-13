@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to build a durable, budget-friendly chicken coop using reclaimed pallets. Step-by-step instructions and what supplies you'll need."
 image: "/img/heroes/18903798.jpg"
 categories: ["coop"]
-tags: ["build", "chicken", "coop", "pallets"]
+tags: ["coop design", "chicken costs"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

@@ -5,7 +5,7 @@ draft: false
 description: "Marek's disease in chickens explained: causes, symptoms, prevention and vaccination tips to help protect your flock from this common and serious viral condition"
 image: "/img/heroes/14776339.jpg"
 categories: ["health"]
-tags: ["Marek's", "disease", "chickens"]
+tags: ["chicken health", "disease prevention"]
 slug: "mareks-disease-chickens"
 affiliate_disclosure: false
 faqs:

@@ -4,7 +4,7 @@ title: "Are You Ready to Raise Backyard Chickens? (7-Question Quiz)"
 description: "Take this fun 7-question quiz to find out if you're ready to start a backyard flock. Get a personalized readiness score plus next steps for new chicken keepers."
 slug: "are-you-ready-to-raise-backyard-chickens"
 date: 2026-05-27T10:00:00+00:00
-tags: ["backyard chickens", "chicken keeping", "beginner guide", "homesteading", "quiz"]
+tags: ["flock management", "chicken costs"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

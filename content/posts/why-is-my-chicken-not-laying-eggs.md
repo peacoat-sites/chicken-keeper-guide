@@ -7,7 +7,7 @@ draft: true
 description: "Find out exactly why your chicken stopped laying eggs and what you can do to get her back on track fast with these proven solutions."
 image: "/img/heroes/31056807.jpg"
 categories: ["health"]
-tags: ["chicken", "laying", "eggs"]
+tags: ["egg laying", "chicken health"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

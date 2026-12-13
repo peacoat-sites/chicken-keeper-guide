@@ -6,7 +6,7 @@ draft: true
 description: "Discover how foxes and chickens interact in the wild and on farms, plus practical tips to protect your flock from fox predators naturally."
 image: "/img/heroes/8650973.jpg"
 categories: ["coop"]
-tags: ["foxes", "chickens"]
+tags: ["predator protection", "coop design"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

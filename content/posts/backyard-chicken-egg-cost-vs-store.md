@@ -6,7 +6,7 @@ draft: true
 description: "Discover if raising backyard chickens actually saves money on eggs. We break down real costs vs store prices to help you decide if it's worth it."
 image: "/img/heroes/15867214.jpg"
 categories: ["finances"]
-tags: ["backyard", "chicken", "cost", "store"]
+tags: ["chicken costs", "egg laying"]
 slug: "backyard-chicken-egg-cost-vs-store"
 affiliate_disclosure: false
 faqs:

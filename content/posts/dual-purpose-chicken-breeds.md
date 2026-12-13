@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best dual purpose chicken breeds that excel at both egg laying and meat production, perfect for backyard flocks and homesteaders seeking self-suffi"
 image: "/img/heroes/34415132.jpg"
 categories: ["breeds"]
-tags: ["dual", "purpose", "chicken", "breeds"]
+tags: ["chicken breeds", "egg laying"]
 slug: "dual-purpose-chicken-breeds"
 affiliate_disclosure: false
 faqs:

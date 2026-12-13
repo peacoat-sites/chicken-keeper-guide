@@ -7,7 +7,7 @@ draft: true
 description: "Learn if banana peels are safe for chickens to eat, nutritional benefits, and how to prepare them properly for your flock."
 image: "/img/heroes/5945855.jpg"
 categories: ["Can Chickens Eat"]
-tags: ["chickens", "banana", "peels"]
+tags: ["chicken treats", "chicken feed"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

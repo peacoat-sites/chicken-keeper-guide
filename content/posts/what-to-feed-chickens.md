@@ -5,7 +5,7 @@ draft: false
 description: "Discover what to feed chickens for optimal health and egg production. Learn the best grains, vegetables, proteins, and foods to avoid for a happy, thriving floc"
 image: "/img/heroes/35479289.jpg"
 categories: ["feeding"]
-tags: ["what", "feed", "chickens"]
+tags: ["chicken feed", "egg laying"]
 slug: "what-to-feed-chickens"
 affiliate_disclosure: false
 faqs:

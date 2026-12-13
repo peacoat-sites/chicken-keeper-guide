@@ -5,7 +5,7 @@ draft: false
 description: "Discover how to keep roosters in your backyard flock, from their benefits and behaviors to managing crowing and integrating them peacefully with hens."
 image: "/img/heroes/33809645.jpg"
 categories: ["flock"]
-tags: ["roosters", "backyard", "flock"]
+tags: ["rooster care", "chicken behavior"]
 slug: "roosters-in-backyard-flock"
 affiliate_disclosure: false
 faqs:

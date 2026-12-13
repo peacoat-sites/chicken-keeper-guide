@@ -6,7 +6,7 @@ draft: true
 description: "Chickens are clucking their way into American hearts and homes. Discover why backyard hens have become the country's third most popular pet and how to raise the"
 image: "/img/heroes/38405355.jpg"
 categories: ["trending"]
-tags: ["chickens", "america's", "third", "most", "popular"]
+tags: ["flock management", "chicken costs"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

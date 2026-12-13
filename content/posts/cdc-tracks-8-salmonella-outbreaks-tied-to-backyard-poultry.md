@@ -6,7 +6,7 @@ draft: true
 description: "Stay informed about the 8 active Salmonella outbreaks linked to backyard poultry. Learn CDC safety tips to protect yourself and your flock from infection."
 image: "/img/heroes/12932509.jpg"
 categories: ["trending"]
-tags: ["tracks", "salmonella", "outbreaks", "tied", "backyard"]
+tags: ["salmonella", "disease prevention"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

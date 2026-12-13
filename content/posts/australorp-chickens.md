@@ -7,7 +7,7 @@ draft: true
 description: "Learn about Australorp chickens, prolific egg layers producing up to 364 eggs yearly. Breed history, care requirements, and productivity."
 image: "/img/heroes/5215656.jpg"
 categories: ["breeds"]
-tags: ["australorp", "chickens"]
+tags: ["chicken breeds", "egg laying"]
 author: "Sarah Mills"
 author_slug: "sarah-mills"
 author_title: "Homestead Chickens"

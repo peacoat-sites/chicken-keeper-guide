@@ -5,7 +5,7 @@ draft: false
 description: "Boost winter egg production by adding artificial light to your chicken coop. Learn how many hours hens need and the best lighting setup."
 image: "/img/heroes/29051548.jpg"
 categories: ["eggs"]
-tags: ["adding", "light", "winter", "production"]
+tags: ["winter care", "egg laying"]
 author: "Mike Carter"
 author_slug: "mike-carter"
 author_title: "Coops"

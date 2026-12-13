@@ -6,7 +6,7 @@ draft: true
 description: "Discover everything about Golden Comet chickens, including their friendly temperament, impressive egg-laying abilities, care requirements, and why they make ide"
 image: "/img/heroes/25068183.jpg"
 categories: ["breeds"]
-tags: ["Golden", "Comet", "chickens"]
+tags: ["chicken breeds", "egg laying"]
 slug: "golden-comet-chickens"
 affiliate_disclosure: false
 faqs:

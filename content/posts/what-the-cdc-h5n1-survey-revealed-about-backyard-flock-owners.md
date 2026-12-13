@@ -6,7 +6,7 @@ draft: true
 description: "Learn what the CDC H5N1 survey found about backyard flock owners, their biosecurity practices, and what it means for protecting your birds and your family from "
 image: "/img/heroes/21482835.jpg"
 categories: ["trending"]
-tags: ["what", "h5n1", "survey", "revealed", "about"]
+tags: ["avian influenza", "disease prevention"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

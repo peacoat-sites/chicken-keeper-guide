@@ -7,7 +7,7 @@ draft: true
 description: "Learn why chickens dust bathe, what benefits this natural behavior provides, and how to create the perfect dust bath for your flock."
 image: "/img/heroes/36425372.jpg"
 categories: ["flock"]
-tags: ["chicken", "dust", "bathing"]
+tags: ["chicken behavior", "parasites"]
 author: "Sarah Mills"
 author_slug: "sarah-mills"
 author_title: "Homestead Chickens"

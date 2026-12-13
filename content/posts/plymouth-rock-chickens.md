@@ -7,7 +7,7 @@ draft: true
 description: "Learn about Plymouth Rock chickens, a dual-purpose breed known for reliable egg production and hardiness. Ideal for beginner and experienced chicken keepers."
 image: "/img/heroes/19972929.jpg"
 categories: ["breeds"]
-tags: ["plymouth", "rock", "chickens"]
+tags: ["chicken breeds", "egg laying"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

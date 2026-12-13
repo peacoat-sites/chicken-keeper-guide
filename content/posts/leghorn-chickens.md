@@ -7,7 +7,7 @@ draft: true
 description: "Leghorn chickens are prolific layers producing up to 350 eggs annually. Learn about their characteristics, care requirements, and why they're popular homestead "
 image: "/img/heroes/13690433.jpg"
 categories: ["breeds"]
-tags: ["leghorn", "chickens"]
+tags: ["chicken breeds", "egg laying"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

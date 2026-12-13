@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best organic chicken feed options to keep your flock healthy and thriving. Learn what ingredients to look for and how to choose the right feed."
 image: "/img/heroes/15645686.jpg"
 categories: ["feeding"]
-tags: ["organic", "chicken", "feed"]
+tags: ["chicken feed", "chicken health"]
 slug: "organic-chicken-feed"
 affiliate_disclosure: false
 faqs:

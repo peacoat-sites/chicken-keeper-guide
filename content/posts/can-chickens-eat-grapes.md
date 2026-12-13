@@ -7,7 +7,7 @@ draft: true
 description: "Chickens can eat grapes, but portion size matters. Learn how grapes' nutrition and sugar content affect your flock's health and how often to serve them."
 image: "/img/heroes/1410140.jpg"
 categories: ["Can Chickens Eat"]
-tags: ["chickens", "grapes"]
+tags: ["chicken treats"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

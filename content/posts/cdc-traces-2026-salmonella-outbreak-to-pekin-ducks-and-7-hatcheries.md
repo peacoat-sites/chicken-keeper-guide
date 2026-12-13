@@ -6,7 +6,7 @@ draft: true
 description: "CDC investigates a multistate 2026 Salmonella outbreak linked to Pekin ducks from 7 hatcheries. Learn about affected states, symptoms, and how to stay safe."
 image: "/img/heroes/17908033.jpg"
 categories: ["trending"]
-tags: ["traces", "2026", "salmonella", "outbreak", "pekin"]
+tags: ["salmonella", "buying chicks"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

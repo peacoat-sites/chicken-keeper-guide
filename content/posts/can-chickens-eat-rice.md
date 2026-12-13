@@ -7,7 +7,7 @@ draft: true
 description: "Learn whether rice is safe for chickens, how to prepare it, and how it fits into a balanced diet for your flock."
 image: "/img/heroes/34628048.jpg"
 categories: ["Can Chickens Eat"]
-tags: ["chickens", "rice"]
+tags: ["chicken feed"]
 author: "Sarah Mills"
 author_slug: "sarah-mills"
 author_title: "Homestead Chickens"

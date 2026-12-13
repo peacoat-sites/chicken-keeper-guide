@@ -6,7 +6,7 @@ draft: true
 description: "Keep your chicks warm and healthy with the perfect brooder setup. Learn about heat lamps, bedding, feeders, waterers, and space requirements for happy chicks."
 image: "/img/heroes/7883820.jpg"
 categories: ["chicks"]
-tags: ["brooder", "setup", "chicks"]
+tags: ["chick care", "heat care", "bedding"]
 slug: "brooder-setup-for-chicks"
 affiliate_disclosure: false
 faqs:

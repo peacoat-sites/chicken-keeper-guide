@@ -7,7 +7,7 @@ draft: true
 description: "Learn why raccoons kill 90% of backyard chickens and discover proven protection strategies to keep your flock safe from predators."
 image: "/img/heroes/5704306.jpg"
 categories: ["coop"]
-tags: ["raccoons", "chickens"]
+tags: ["predator protection"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

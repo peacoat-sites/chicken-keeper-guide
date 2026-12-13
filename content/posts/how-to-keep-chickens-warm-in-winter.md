@@ -7,7 +7,7 @@ draft: true
 description: "Learn how to keep your chickens warm in winter with practical coop tips, bedding strategies, and feeding advice to protect your flock from the cold."
 image: "/img/heroes/4200086.jpg"
 categories: ["flock"]
-tags: ["keep", "chickens", "warm", "winter"]
+tags: ["winter care", "bedding"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

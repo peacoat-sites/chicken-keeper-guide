@@ -7,7 +7,7 @@ draft: true
 description: "New USDA egg labeling rules level the playing field for small backyard flock producers. Learn how updated regulations create competitive advantages and new mark"
 image: "/img/heroes/29051725.jpg"
 categories: ["trending"]
-tags: ["usda", "label", "rules", "give", "backyard"]
+tags: ["egg sales", "local laws"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

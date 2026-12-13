@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to clean a chicken coop step by step. Discover the best tools, cleaning products, and schedules to keep your flock healthy and your coop odor-free."
 image: "/img/heroes/5704306.jpg"
 categories: ["coop"]
-tags: ["clean", "chicken", "coop"]
+tags: ["coop cleaning", "bedding"]
 slug: "how-to-clean-chicken-coop"
 affiliate_disclosure: false
 faqs:

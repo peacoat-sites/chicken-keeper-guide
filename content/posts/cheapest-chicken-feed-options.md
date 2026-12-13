@@ -7,7 +7,7 @@ draft: true
 description: "Compare the most affordable chicken feed brands and bulk options. Find ways to feed your flock for less without sacrificing nutrition or quality."
 image: "/img/heroes/17064389.jpg"
 categories: ["finances"]
-tags: ["cheapest", "chicken", "feed", "options"]
+tags: ["chicken feed", "chicken costs"]
 author: "Mike Carter"
 author_slug: "mike-carter"
 author_title: "Coops"

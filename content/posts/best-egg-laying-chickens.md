@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best egg laying chicken breeds for your flock. From prolific layers to hardy birds, find the perfect hens to keep your egg basket full year-round."
 image: "/img/heroes/4911793.jpg"
 categories: ["breeds"]
-tags: ["best", "laying", "chickens"]
+tags: ["egg laying", "chicken breeds"]
 slug: "best-egg-laying-chickens"
 affiliate_disclosure: false
 faqs:

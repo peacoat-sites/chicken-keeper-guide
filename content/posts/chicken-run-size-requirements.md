@@ -5,7 +5,7 @@ draft: false
 description: "Free-range or backyard flock? Learn the ideal chicken run size requirements to keep your hens healthy, happy, and stress-free with our easy guide."
 image: "/img/heroes/12888523.jpg"
 categories: ["coop"]
-tags: ["chicken", "size", "requirements"]
+tags: ["flock size", "coop design"]
 slug: "chicken-run-size-requirements"
 affiliate_disclosure: false
 faqs:

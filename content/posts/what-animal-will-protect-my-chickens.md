@@ -5,7 +5,7 @@ draft: false
 description: "Discover which animals protect chickens from predators. Learn about guard dogs, geese, and other proven options for securing your flock."
 image: "/img/heroes/18547223.jpg"
 categories: ["flock"]
-tags: ["what", "animal", "will", "protect", "chickens"]
+tags: ["predator protection"]
 author: "Mike Carter"
 author_slug: "mike-carter"
 author_title: "Coops"

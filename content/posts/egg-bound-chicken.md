@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to identify and treat an egg bound chicken with our expert guide. Discover symptoms, causes, and step-by-step treatment tips to save your hen."
 image: "/img/heroes/7202659.jpg"
 categories: ["health"]
-tags: ["bound", "chicken"]
+tags: ["chicken health", "egg laying"]
 slug: "egg-bound-chicken"
 affiliate_disclosure: false
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Learn what causes pasty butt in baby chicks, how to safely clean it, and simple steps to prevent this common but serious condition in your flock."
 image: "/img/heroes/35782962.jpg"
 categories: ["chicks"]
-tags: ["pasty", "butt", "chicks"]
+tags: ["chick care", "chicken health"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

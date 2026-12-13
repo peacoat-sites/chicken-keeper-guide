@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to raise backyard chickens with our beginner's guide. Discover essential tips on coops, feeding, breeds, and care to start your flock with confidence."
 image: "/img/heroes/35089300.jpg"
 categories: ["basics"]
-tags: ["backyard", "chickens", "beginners"]
+tags: ["flock management", "chicken breeds"]
 slug: "backyard-chickens-for-beginners"
 affiliate_disclosure: false
 faqs:

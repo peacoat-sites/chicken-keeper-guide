@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to sex baby chicks using vent sexing, feather sexing, and visual clues to tell pullets from cockerels early after hatching."
 image: "/img/heroes/8633668.jpg"
 categories: ["chicks"]
-tags: ["sexing", "baby", "chicks"]
+tags: ["chick care", "buying chicks"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

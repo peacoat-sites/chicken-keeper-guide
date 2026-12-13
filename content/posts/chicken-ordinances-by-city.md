@@ -5,7 +5,7 @@ draft: false
 description: "Find out if backyard chickens are allowed in your city. Explore local chicken ordinances, zoning laws, and flock size limits to stay compliant with your municip"
 image: "/img/heroes/18474429.jpg"
 categories: ["legal"]
-tags: ["chicken", "ordinances", "city"]
+tags: ["local laws", "flock size"]
 slug: "chicken-ordinances-by-city"
 affiliate_disclosure: false
 faqs:

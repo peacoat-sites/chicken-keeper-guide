@@ -5,7 +5,7 @@ draft: false
 description: "Discover how to identify, treat, and prevent mites on chickens with our expert guide. Protect your flock's health and keep your hens happy and productive."
 image: "/img/heroes/15645691.jpg"
 categories: ["health"]
-tags: ["mites", "chickens"]
+tags: ["parasites", "chicken health", "disease prevention"]
 slug: "mites-on-chickens"
 affiliate_disclosure: false
 faqs:

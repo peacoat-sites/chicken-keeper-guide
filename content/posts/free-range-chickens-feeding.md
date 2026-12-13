@@ -7,7 +7,7 @@ draft: true
 description: "Learn what free range chickens eat, from kitchen scraps to grains and greens. Optimize nutrition for healthy, productive birds."
 image: "/img/heroes/36285650.jpg"
 categories: ["feeding"]
-tags: ["free", "range", "chickens", "feeding"]
+tags: ["chicken feed", "chicken treats", "chicken health"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

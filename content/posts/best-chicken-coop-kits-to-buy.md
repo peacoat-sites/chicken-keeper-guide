@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best chicken coop kits available to buy right now. We review top options for every flock size and budget to help you choose the perfect coop."
 image: "/img/heroes/2157000.jpg"
 categories: ["products"]
-tags: ["best", "chicken", "coop", "kits"]
+tags: ["coop design", "flock size"]
 slug: "best-chicken-coop-kits-to-buy"
 affiliate_disclosure: false
 faqs:

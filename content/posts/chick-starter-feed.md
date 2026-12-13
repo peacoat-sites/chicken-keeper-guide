@@ -6,7 +6,7 @@ draft: true
 description: "Discover everything you need to know about chick starter feed, including nutrition, ingredients, and feeding tips to help your baby chicks grow healthy and stro"
 image: "/img/heroes/37935725.jpg"
 categories: ["chicks"]
-tags: ["chick", "starter", "feed"]
+tags: ["chick care", "chicken feed"]
 slug: "chick-starter-feed"
 affiliate_disclosure: false
 author: "Sarah Mills"

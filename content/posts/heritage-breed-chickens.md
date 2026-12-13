@@ -7,7 +7,7 @@ draft: true
 description: "Discover heritage breed chickens: their unique characteristics, egg and meat quality, temperament, and why they're becoming popular with homesteaders and small "
 image: "/img/heroes/18474429.jpg"
 categories: ["breeds"]
-tags: ["heritage", "breed", "chickens"]
+tags: ["chicken breeds", "egg quality"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

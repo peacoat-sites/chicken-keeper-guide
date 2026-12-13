@@ -6,7 +6,7 @@ draft: true
 description: "Warning: Drug-resistant Salmonella linked to backyard chickens is rising fast. Learn the risks, symptoms, and how to protect your family from this dangerous out"
 image: "/img/heroes/1089077.jpg"
 categories: ["trending"]
-tags: ["drug-resistant", "salmonella", "spreading", "from", "backyard"]
+tags: ["salmonella", "disease prevention"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

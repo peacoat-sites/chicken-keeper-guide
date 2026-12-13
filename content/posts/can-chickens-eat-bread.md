@@ -7,7 +7,7 @@ draft: true
 description: "Before you toss that leftover bread to your hens, find out what's safe, what's risky, and how much chickens can actually eat."
 image: "/img/heroes/583675.jpg"
 categories: ["Can Chickens Eat"]
-tags: ["chickens", "bread"]
+tags: ["chicken treats", "chicken feed"]
 author: "Sarah Mills"
 author_slug: "sarah-mills"
 author_title: "Homestead Chickens"

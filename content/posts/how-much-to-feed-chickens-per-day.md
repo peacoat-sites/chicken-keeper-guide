@@ -6,7 +6,7 @@ draft: true
 description: "Feeding chickens the right amount daily ensures healthy hens and optimal egg production. Learn proper portions, nutritional needs, and feeding schedules for you"
 image: "/img/heroes/11350102.jpg"
 categories: ["feeding"]
-tags: ["much", "feed", "chickens"]
+tags: ["chicken feed", "chicken costs"]
 slug: "how-much-to-feed-chickens-per-day"
 affiliate_disclosure: false
 faqs:

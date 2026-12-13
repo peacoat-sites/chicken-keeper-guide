@@ -5,7 +5,7 @@ draft: false
 description: "Keep baby chicks warm and healthy with the right heat lamp. Learn how to choose the best wattage, bulb type, and safe setup for your brooder."
 image: "/img/heroes/3151647.jpg"
 categories: ["chicks"]
-tags: ["heat", "lamp", "chicks"]
+tags: ["chick care", "heat care"]
 slug: "heat-lamp-for-chicks"
 affiliate_disclosure: false
 faqs:

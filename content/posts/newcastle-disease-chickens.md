@@ -6,7 +6,7 @@ draft: true
 description: "Learn how Newcastle disease affects chickens, including key symptoms, transmission routes, prevention strategies, and what to do if your flock is infected."
 image: "/img/heroes/19241494.jpg"
 categories: ["health"]
-tags: ["newcastle", "disease", "chickens"]
+tags: ["chicken health", "disease prevention"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

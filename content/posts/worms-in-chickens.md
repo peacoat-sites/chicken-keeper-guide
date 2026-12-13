@@ -5,7 +5,7 @@ draft: false
 description: "Discover how to identify, treat, and prevent worms in chickens. Learn the signs of infection, best treatments, and tips to keep your flock healthy and thriving."
 image: "/img/heroes/16733498.jpg"
 categories: ["health"]
-tags: ["worms", "chickens"]
+tags: ["parasites", "chicken health", "disease prevention"]
 slug: "worms-in-chickens"
 affiliate_disclosure: false
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best heat tolerant chicken breeds for hot climates. Learn which hardy hens thrive in summer heat and keep producing eggs even during the hottest mo"
 image: "/img/heroes/16232853.jpg"
 categories: ["breeds"]
-tags: ["heat", "tolerant", "chicken", "breeds"]
+tags: ["chicken breeds", "heat care"]
 slug: "heat-tolerant-chicken-breeds"
 affiliate_disclosure: false
 faqs:

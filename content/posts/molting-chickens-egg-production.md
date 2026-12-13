@@ -5,7 +5,7 @@ draft: false
 description: "Discover how molting affects your chickens egg production, how long it lasts, and simple tips to support your flock and get them laying again faster."
 image: "/img/heroes/6806626.jpg"
 categories: ["eggs"]
-tags: ["molting", "chickens", "production"]
+tags: ["molting", "egg laying"]
 slug: "molting-chickens-egg-production"
 affiliate_disclosure: false
 faqs:

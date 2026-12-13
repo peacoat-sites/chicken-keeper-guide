@@ -7,7 +7,7 @@ draft: true
 description: "Discover why your chicken appears lethargic and fluffed up. Learn the 5 most common causes and when to call a veterinarian for help."
 image: "/img/heroes/38944226.jpg"
 categories: ["health"]
-tags: ["chicken", "lethargic", "fluffed"]
+tags: ["chicken health", "heat care"]
 author: "Mike Carter"
 author_slug: "mike-carter"
 author_title: "Coops"

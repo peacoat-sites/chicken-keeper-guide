@@ -7,7 +7,7 @@ draft: true
 description: "Learn how to use apple cider vinegar safely for chickens with proper dosing, benefits, and proven application methods for flock health."
 image: "/img/heroes/35652554.jpg"
 categories: ["feeding"]
-tags: ["apple", "cider", "vinegar", "chickens"]
+tags: ["chicken health", "chicken water"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

@@ -6,7 +6,7 @@ draft: true
 description: "Foods chickens cannot eat: comprehensive guide to dangerous items including avocado, chocolate, salt, and toxic plants to keep your flock healthy and safe."
 image: "/img/heroes/19972944.jpg"
 categories: ["feeding"]
-tags: ["foods", "chickens", "cannot"]
+tags: ["chicken feed", "chicken health", "chicken treats"]
 slug: "foods-chickens-cannot-eat"
 affiliate_disclosure: false
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Find the best chicken waterer for your flock with our in-depth review covering capacity, durability, ease of cleaning, and value for every setup."
 image: "/img/heroes/4412608.jpg"
 categories: ["products"]
-tags: ["chicken", "waterer", "review"]
+tags: ["chicken water", "flock management"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best chicken breeds for beginners, including friendly, easy-to-raise options perfect for backyard flocks. Start your chicken-keeping journey with c"
 image: "/img/heroes/15232801.jpg"
 categories: ["breeds"]
-tags: ["best", "chicken", "breeds", "beginners"]
+tags: ["chicken breeds", "flock management"]
 slug: "best-chicken-breeds-for-beginners"
 affiliate_disclosure: false
 faqs:

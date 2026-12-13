@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best chicken coop bedding options to keep your flock healthy and comfortable. Compare straw, wood shavings, sand, and more to find the perfect fit."
 image: "/img/heroes/15645668.jpg"
 categories: ["coop"]
-tags: ["chicken", "coop", "bedding", "options"]
+tags: ["bedding", "coop cleaning"]
 slug: "chicken-coop-bedding-options"
 affiliate_disclosure: false
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to raise healthy baby chicks with expert tips on brooder setup, feeding, temperature control, and care essentials for your new flock."
 image: "/img/heroes/21591146.jpg"
 categories: ["chicks"]
-tags: ["raising", "baby", "chicks"]
+tags: ["chick care", "heat care"]
 slug: "raising-baby-chicks"
 affiliate_disclosure: false
 faqs:

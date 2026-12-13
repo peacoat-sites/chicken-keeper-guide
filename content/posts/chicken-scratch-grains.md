@@ -7,7 +7,7 @@ draft: true
 description: "Learn which scratch grains keep chickens healthy and happy. Compare options, feeding amounts, and why mixing matters for your flock."
 image: "/img/heroes/36025663.jpg"
 categories: ["feeding"]
-tags: ["chicken", "scratch", "grains"]
+tags: ["chicken feed", "chicken treats"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

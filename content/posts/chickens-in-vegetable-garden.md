@@ -5,7 +5,7 @@ draft: false
 description: "Discover how to use chickens in your vegetable garden to control pests, fertilize soil, and boost yields while keeping your plants safe from scratching and over"
 image: "/img/heroes/30669194.jpg"
 categories: ["sustainability"]
-tags: ["chickens", "vegetable", "garden"]
+tags: ["garden", "chicken fencing"]
 slug: "chickens-in-vegetable-garden"
 affiliate_disclosure: false
 author: "Sarah Mills"

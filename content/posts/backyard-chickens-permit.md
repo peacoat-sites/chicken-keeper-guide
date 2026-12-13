@@ -7,7 +7,7 @@ draft: true
 description: "Learn backyard chicken permit requirements, costs, and regulations. Find out if you can legally keep chickens in your area."
 image: "/img/heroes/20496286.jpg"
 categories: ["legal"]
-tags: ["backyard", "chickens", "permit"]
+tags: ["local laws"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

@@ -7,7 +7,7 @@ draft: true
 description: "Chickens can eat ripe tomatoes, but the leaves and stems are toxic. Learn what parts are safe to feed your flock and how much is too much."
 image: "/img/heroes/7782053.jpg"
 categories: ["Can Chickens Eat"]
-tags: ["chickens", "tomatoes"]
+tags: ["chicken treats", "chicken health"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

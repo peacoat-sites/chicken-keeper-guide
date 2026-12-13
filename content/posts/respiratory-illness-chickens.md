@@ -6,7 +6,7 @@ draft: true
 description: "Learn to identify and treat respiratory illness in chickens with expert tips on symptoms, causes, prevention, and the best treatments to keep your flock healthy"
 image: "/img/heroes/36750507.jpg"
 categories: ["health"]
-tags: ["respiratory", "illness", "chickens"]
+tags: ["chicken health", "disease prevention"]
 slug: "respiratory-illness-chickens"
 affiliate_disclosure: false
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to find a poultry vet, what to expect during chicken checkups, and how to keep your flock healthy with proper veterinary care."
 image: "/img/heroes/4911741.jpg"
 categories: ["health"]
-tags: ["care", "chickens"]
+tags: ["chicken health", "flock management"]
 author: "Sarah Mills"
 author_slug: "sarah-mills"
 author_title: "Homestead Chickens"

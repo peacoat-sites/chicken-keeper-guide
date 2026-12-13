@@ -7,7 +7,7 @@ draft: true
 description: "Discover which herbs improve chicken health, immunity, and egg laying. Learn how to grow and feed herbs to your backyard flock safely."
 image: "/img/heroes/38279069.jpg"
 categories: ["feeding"]
-tags: ["herbs", "chickens"]
+tags: ["chicken health", "chicken treats", "egg laying"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

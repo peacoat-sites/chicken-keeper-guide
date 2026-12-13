@@ -5,7 +5,7 @@ draft: false
 description: "Bird Flu Quarantine Hits Florida: What Backyard Keepers Must Know Now. Essential safety guidelines, containment protocols, and expert advice for protecting your"
 image: "/img/heroes/36367455.jpg"
 categories: ["trending"]
-tags: ["bird", "quarantine", "hits", "florida:", "what"]
+tags: ["avian influenza", "disease prevention"]
 author: "Sarah Mills"
 author_slug: "sarah-mills"
 author_title: "Homestead Chickens"

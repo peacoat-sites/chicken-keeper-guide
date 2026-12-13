@@ -7,7 +7,7 @@ draft: true
 description: "Learn if potato peels are safe for chickens. Discover nutrition facts, feeding guidelines, and what poultry experts recommend for your flock."
 image: "/img/heroes/5704306.jpg"
 categories: ["Can Chickens Eat"]
-tags: ["chickens", "potato", "peels"]
+tags: ["chicken treats", "chicken feed"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

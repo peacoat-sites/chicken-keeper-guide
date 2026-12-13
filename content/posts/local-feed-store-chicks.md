@@ -5,7 +5,7 @@ draft: false
 description: "Learn what to expect when buying chicks from your local feed store, including pricing, care requirements, and selection tips for new poultry keepers."
 image: "/img/heroes/39330858.jpg"
 categories: ["chicks"]
-tags: ["local", "feed", "store", "chicks"]
+tags: ["buying chicks", "chick care", "chicken costs"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

@@ -5,7 +5,7 @@ draft: false
 description: "Learn which vaccinations baby chicks need, when to give them, and how to protect your flock from common poultry diseases for a healthy, thriving backyard flock."
 image: "/img/heroes/5922105.jpg"
 categories: ["chicks"]
-tags: ["chick", "vaccinations"]
+tags: ["chicken health", "disease prevention"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

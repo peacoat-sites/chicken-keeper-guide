@@ -6,7 +6,7 @@ draft: true
 description: "Compare pine shavings vs straw bedding for chickens. Learn the pros, cons, cost, and health impacts of each option to choose the best coop litter."
 image: "/img/heroes/7782061.jpg"
 categories: ["coop"]
-tags: ["pine", "shavings", "straw", "chickens"]
+tags: ["bedding", "chicken health"]
 author: "Mike Carter"
 author_slug: "mike-carter"
 author_title: "Coops"

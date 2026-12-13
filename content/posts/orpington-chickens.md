@@ -5,7 +5,7 @@ draft: false
 description: "Discover the friendly and docile Orpington chicken breed. Learn about their history, temperament, egg production, and why they make perfect backyard flock addit"
 image: "/img/heroes/36025495.jpg"
 categories: ["breeds"]
-tags: ["Orpington", "chickens"]
+tags: ["chicken breeds", "chicken behavior"]
 slug: "orpington-chickens"
 affiliate_disclosure: false
 faqs:

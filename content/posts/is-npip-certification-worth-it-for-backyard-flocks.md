@@ -6,7 +6,7 @@ draft: true
 description: "Is NPIP Certification Worth It for Backyard Flocks? Explore the benefits, costs, and requirements of National Poultry Improvement Plan certification for small-s"
 image: "/img/heroes/38465854.jpg"
 categories: ["trending"]
-tags: ["npip", "certification", "worth", "backyard", "flocks?"]
+tags: ["disease prevention", "buying chicks"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

@@ -6,7 +6,7 @@ draft: true
 description: "Discover the benefits of feeding mealworms to chickens, including boosted protein, improved feather health, and tips for safe serving sizes your flock will love"
 image: "/img/heroes/7782058.jpg"
 categories: ["feeding"]
-tags: ["mealworms", "chickens"]
+tags: ["chicken treats", "chicken feed", "chicken health"]
 slug: "mealworms-for-chickens"
 affiliate_disclosure: false
 faqs:

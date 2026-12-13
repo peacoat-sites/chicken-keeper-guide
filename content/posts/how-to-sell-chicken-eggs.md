@@ -5,7 +5,7 @@ draft: false
 description: "Learn the essentials for selling fresh chicken eggs, from pricing and packaging to finding customers and legal requirements for small producers."
 image: "/img/heroes/35377946.jpg"
 categories: ["finances"]
-tags: ["sell", "chicken", "eggs"]
+tags: ["egg sales", "local laws"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

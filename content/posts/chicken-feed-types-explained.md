@@ -5,7 +5,7 @@ draft: false
 description: "Discover the different types of chicken feed including starter, grower, and layer feeds. Learn which feed is best for your flock at each stage of life."
 image: "/img/heroes/4911782.jpg"
 categories: ["feeding"]
-tags: ["chicken", "feed", "types", "explained"]
+tags: ["chicken feed", "chick care"]
 slug: "chicken-feed-types-explained"
 affiliate_disclosure: false
 faqs:

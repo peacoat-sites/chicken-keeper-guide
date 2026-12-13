@@ -6,7 +6,7 @@ draft: true
 description: "Discover Sussex chickens, a beloved dual-purpose breed known for their friendly temperament, beautiful plumage, and excellent egg-laying abilities for backyard "
 image: "/img/heroes/6463877.jpg"
 categories: ["breeds"]
-tags: ["sussex", "chickens"]
+tags: ["chicken breeds", "egg laying"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

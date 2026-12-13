@@ -5,7 +5,7 @@ draft: false
 description: "Find out how many chickens you really need based on your egg goals, available space, local laws, and flock dynamics to help you make the right choice."
 image: "/img/heroes/14780241.jpg"
 categories: ["basics"]
-tags: ["many", "chickens", "should"]
+tags: ["flock size", "egg laying", "local laws"]
 slug: "how-many-chickens-should-i-get"
 affiliate_disclosure: false
 faqs:

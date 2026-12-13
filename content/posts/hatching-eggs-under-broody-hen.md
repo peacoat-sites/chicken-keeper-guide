@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to hatch eggs under a broody hen naturally. Discover breed selection, egg candling, nest setup, and chick care tips for a successful hatch."
 image: "/img/heroes/15645725.jpg"
 categories: ["eggs"]
-tags: ["hatching", "eggs", "under", "broody"]
+tags: ["broody hens", "incubation", "chick care"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

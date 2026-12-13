@@ -6,7 +6,7 @@ draft: true
 description: "Learn about Ameraucana chickens, their distinctive blue eggs, temperament, and care requirements for backyard flocks."
 image: "/img/heroes/29456413.jpg"
 categories: ["breeds"]
-tags: ["ameraucana", "chickens"]
+tags: ["chicken breeds", "egg color", "chicken behavior"]
 author: "Sarah Mills"
 author_slug: "sarah-mills"
 author_title: "Homestead Chickens"

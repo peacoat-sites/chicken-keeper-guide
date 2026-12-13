@@ -7,7 +7,7 @@ draft: true
 description: "Learn how nipple drinker systems work for chickens, their advantages over traditional waterers, and how to install and maintain them properly."
 image: "/img/heroes/38160791.jpg"
 categories: ["feeding"]
-tags: ["nipple", "drinker", "chickens"]
+tags: ["chicken water", "flock management"]
 author: "Mike Carter"
 author_slug: "mike-carter"
 author_title: "Coops"

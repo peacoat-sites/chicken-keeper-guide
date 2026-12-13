@@ -5,7 +5,7 @@ draft: false
 description: "Fall migration is putting backyard flocks at peak HPAI risk. Learn how to protect your birds during this critical season with essential biosecurity measures."
 image: "/img/heroes/9081154.jpg"
 categories: ["trending"]
-tags: ["fall", "migration", "putting", "backyard", "flocks"]
+tags: ["avian influenza", "disease prevention"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

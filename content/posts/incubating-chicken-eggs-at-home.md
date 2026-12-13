@@ -7,7 +7,7 @@ draft: true
 description: "Learn how to successfully incubate chicken eggs at home with proper temperature, humidity, and turning techniques for maximum hatchability."
 image: "/img/heroes/12457411.jpg"
 categories: ["eggs"]
-tags: ["incubating", "chicken", "eggs", "home"]
+tags: ["incubation", "egg quality"]
 author: "Sarah Mills"
 author_slug: "sarah-mills"
 author_title: "Homestead Chickens"

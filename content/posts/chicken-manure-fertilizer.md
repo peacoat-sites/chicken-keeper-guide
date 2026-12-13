@@ -6,7 +6,7 @@ draft: true
 description: "Discover how chicken manure fertilizer enriches soil with essential nutrients, boosts plant growth, and improves garden yields naturally. Learn safe application"
 image: "/img/heroes/7728736.jpg"
 categories: ["sustainability"]
-tags: ["chicken", "manure", "fertilizer"]
+tags: ["garden", "coop cleaning"]
 slug: "chicken-manure-fertilizer"
 affiliate_disclosure: false
 faqs:

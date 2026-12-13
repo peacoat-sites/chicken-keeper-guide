@@ -5,7 +5,7 @@ draft: false
 description: "Learn whether a single chicken can thrive alone, the social needs of chickens, and what alternatives work best for lone birds."
 image: "/img/heroes/35580900.jpg"
 categories: ["flock"]
-tags: ["keep", "chicken", "alone"]
+tags: ["flock size", "chicken behavior"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

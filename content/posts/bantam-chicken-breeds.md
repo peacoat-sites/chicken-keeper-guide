@@ -5,7 +5,7 @@ draft: false
 description: "Discover the most popular bantam chicken breeds, their unique traits, sizes, and temperaments to help you choose the perfect small chicken for your flock."
 image: "/img/heroes/15645699.jpg"
 categories: ["breeds"]
-tags: ["bantam", "chicken", "breeds"]
+tags: ["chicken breeds", "flock size"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

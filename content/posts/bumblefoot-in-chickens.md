@@ -5,7 +5,7 @@ draft: false
 description: "Discover the causes, symptoms, and treatments of bumblefoot in chickens. Learn how to spot this common foot infection early and keep your flock healthy."
 image: "/img/heroes/15645692.jpg"
 categories: ["health"]
-tags: ["bumblefoot", "chickens"]
+tags: ["chicken health"]
 slug: "bumblefoot-in-chickens"
 affiliate_disclosure: false
 faqs:

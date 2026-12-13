@@ -5,7 +5,7 @@ draft: false
 description: "Find out how many chickens you can keep based on local zoning laws, space requirements, flock size recommendations, and practical tips for happy, healthy hens."
 image: "/img/heroes/22881999.jpg"
 categories: ["legal"]
-tags: ["many", "chickens", "have"]
+tags: ["flock size", "local laws"]
 slug: "how-many-chickens-can-i-have"
 affiliate_disclosure: false
 faqs:

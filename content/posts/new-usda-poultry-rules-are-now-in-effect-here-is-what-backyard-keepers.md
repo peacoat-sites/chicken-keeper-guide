@@ -6,7 +6,7 @@ draft: true
 description: "New USDA poultry rules are now in effect. Learn what backyard chicken and poultry keepers need to know about updated regulations and compliance requirements."
 image: "/img/heroes/2157000.jpg"
 categories: ["trending"]
-tags: ["usda", "poultry", "rules", "effect.", "here"]
+tags: ["local laws", "flock management"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

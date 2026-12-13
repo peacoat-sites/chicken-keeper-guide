@@ -6,7 +6,7 @@ draft: true
 description: "Discover Barred Rock chickens: a friendly, hardy dual-purpose breed perfect for backyard flocks. Learn about their care, egg production, and classic black-and-w"
 image: "/img/heroes/20631804.jpg"
 categories: ["breeds"]
-tags: ["barred", "rock", "chickens"]
+tags: ["chicken breeds", "egg laying"]
 author: "Mike Carter"
 author_slug: "mike-carter"
 author_title: "Coops"

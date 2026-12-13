@@ -5,7 +5,7 @@ draft: false
 description: "Discover everything about Easter Egger chickens, from their colorful egg varieties and friendly temperament to care tips, feeding needs, and why they make great"
 image: "/img/heroes/38018637.jpg"
 categories: ["breeds"]
-tags: ["Easter", "Egger", "chickens"]
+tags: ["egg color", "chicken breeds"]
 slug: "easter-egger-chickens"
 affiliate_disclosure: false
 faqs:

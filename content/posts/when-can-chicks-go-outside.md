@@ -6,7 +6,7 @@ draft: true
 description: "Wondering when chicks can go outside? Learn the ideal age, temperature requirements, and safety tips to successfully transition your baby chicks to outdoor livi"
 image: "/img/heroes/28430520.jpg"
 categories: ["chicks"]
-tags: ["when", "chicks", "outside"]
+tags: ["chick care", "heat care"]
 slug: "when-can-chicks-go-outside"
 affiliate_disclosure: false
 faqs:

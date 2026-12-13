@@ -7,7 +7,7 @@ draft: true
 description: "Learn the optimal hen-to-rooster ratio for a healthy flock. Expert guidance on flock management and rooster behavior to keep your chickens thriving."
 image: "/img/heroes/27908188.jpg"
 categories: ["flock"]
-tags: ["many", "hens", "rooster"]
+tags: ["rooster care", "flock management"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

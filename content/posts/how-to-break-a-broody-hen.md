@@ -5,7 +5,7 @@ draft: false
 description: "Discover simple, humane methods to break a broody hen quickly and get her laying eggs again. Learn the most effective techniques every chicken keeper should kno"
 image: "/img/heroes/10316778.jpg"
 categories: ["eggs"]
-tags: ["break", "broody"]
+tags: ["broody hens", "egg laying"]
 slug: "how-to-break-a-broody-hen"
 affiliate_disclosure: false
 faqs:

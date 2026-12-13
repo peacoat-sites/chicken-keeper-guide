@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to build a chicken coop with our step-by-step guide. Discover materials, tools, and expert tips to create a safe and comfortable home for your flock."
 image: "/img/heroes/7790131.jpg"
 categories: ["coop"]
-tags: ["build", "chicken", "coop"]
+tags: ["coop design", "predator protection"]
 slug: "how-to-build-a-chicken-coop"
 affiliate_disclosure: false
 faqs:

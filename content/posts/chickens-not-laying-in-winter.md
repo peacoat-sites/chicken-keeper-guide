@@ -5,7 +5,7 @@ draft: false
 description: "Discover why your chickens stop laying eggs in winter and learn simple tips to boost production, including lighting, nutrition, and coop management strategies."
 image: "/img/heroes/16514049.jpg"
 categories: ["eggs"]
-tags: ["chickens", "laying", "winter"]
+tags: ["winter care", "egg laying"]
 slug: "chickens-not-laying-in-winter"
 affiliate_disclosure: false
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Learn the correct ivermectin dosage for chickens, including application methods, safety tips, and how to treat mites and worms effectively."
 image: "/img/heroes/5623467.jpg"
 categories: ["health"]
-tags: ["ivermectin", "chickens", "dosage"]
+tags: ["parasites", "chicken health"]
 author: "Sarah Mills"
 author_slug: "sarah-mills"
 author_title: "Homestead Chickens"

@@ -6,7 +6,7 @@ draft: true
 description: "Learn what VP Vance's backyard chickens teach us all. Discover essential tips for new chicken keepers, from choosing breeds to coops, feed, and daily care basic"
 image: "/img/heroes/7782056.jpg"
 categories: ["trending"]
-tags: ["vance", "backyard", "chickens.", "here", "what"]
+tags: ["flock management", "chicken breeds"]
 author: "Sarah Mills"
 author_slug: "sarah-mills"
 author_title: "Homestead Chickens"

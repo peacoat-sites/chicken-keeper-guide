@@ -6,7 +6,7 @@ draft: true
 description: "Kitchen scraps can be a nutritious and cost-effective way to feed your chickens. Learn which foods are safe, which to avoid, and how to prepare them properly."
 image: "/img/heroes/37749342.jpg"
 categories: ["feeding"]
-tags: ["kitchen", "scraps", "chickens"]
+tags: ["chicken treats", "chicken feed"]
 slug: "kitchen-scraps-for-chickens"
 affiliate_disclosure: false
 faqs:

@@ -7,7 +7,7 @@ draft: true
 description: "Compare chicken coops at different price points. See what features and quality you get from budget to premium options."
 image: "/img/heroes/19972927.jpg"
 categories: ["products"]
-tags: ["chicken", "coop", "reviews"]
+tags: ["coop design", "chicken costs"]
 author: "Sarah Mills"
 author_slug: "sarah-mills"
 author_title: "Homestead Chickens"

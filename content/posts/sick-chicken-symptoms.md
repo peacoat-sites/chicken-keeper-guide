@@ -5,7 +5,7 @@ draft: false
 description: "Spot sick chicken symptoms early to protect your flock. Learn the warning signs of illness, from lethargy to respiratory issues, and when to call a vet."
 image: "/img/heroes/14148444.jpg"
 categories: ["health"]
-tags: ["sick", "chicken", "symptoms"]
+tags: ["chicken health", "flock management"]
 slug: "sick-chicken-symptoms"
 affiliate_disclosure: false
 faqs:

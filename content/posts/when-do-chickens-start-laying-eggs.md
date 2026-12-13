@@ -6,7 +6,7 @@ draft: true
 description: "Chickens typically start laying eggs at 16-20 weeks old. Learn about breed differences, factors affecting egg production, and how to prepare your coop."
 image: "/img/heroes/36241411.jpg"
 categories: ["eggs"]
-tags: ["when", "chickens", "start", "laying", "eggs"]
+tags: ["egg laying", "chicken breeds"]
 slug: "when-do-chickens-start-laying-eggs"
 affiliate_disclosure: false
 faqs:

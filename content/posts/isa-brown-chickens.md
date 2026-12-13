@@ -5,7 +5,7 @@ draft: false
 description: "ISA Brown chickens are prolific egg layers known for their docile temperament and adaptability, making them a top choice for backyard flocks and small farms."
 image: "/img/heroes/37770664.jpg"
 categories: ["breeds"]
-tags: ["brown", "chickens"]
+tags: ["chicken breeds", "egg laying"]
 author: "Mike Carter"
 author_slug: "mike-carter"
 author_title: "Coops"

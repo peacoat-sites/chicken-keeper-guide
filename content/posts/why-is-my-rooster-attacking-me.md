@@ -7,7 +7,7 @@ draft: true
 description: "Discover why roosters attack their owners and learn practical strategies to reduce aggression and establish safer interactions with your bird."
 image: "/img/heroes/38387974.jpg"
 categories: ["flock"]
-tags: ["rooster", "attacking"]
+tags: ["rooster care", "chicken behavior"]
 author: "Mike Carter"
 author_slug: "mike-carter"
 author_title: "Coops"

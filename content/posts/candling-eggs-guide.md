@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to candle eggs step by step to check fertility and development. Discover the best tools, timing, and techniques for successful egg candling."
 image: "/img/heroes/35589673.jpg"
 categories: ["eggs"]
-tags: ["candling", "eggs", "guide"]
+tags: ["incubation", "egg quality"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

@@ -6,7 +6,7 @@ draft: true
 description: "Discover how to build grit for chickens with essential bedding materials, dust bath options, and digestive health tips to keep your flock thriving and healthy."
 image: "/img/heroes/36879581.jpg"
 categories: ["feeding"]
-tags: ["grit", "chickens"]
+tags: ["chicken health", "bedding", "chicken feed"]
 slug: "grit-for-chickens"
 affiliate_disclosure: false
 faqs:

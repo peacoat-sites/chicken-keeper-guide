@@ -5,7 +5,7 @@ draft: false
 description: "Learn practical options for retired laying hens, from rehoming to sanctuaries. Discover cost-effective solutions for end-of-life care."
 image: "/img/heroes/39900202.jpg"
 categories: ["flock"]
-tags: ["retired", "laying", "what"]
+tags: ["flock management", "chicken costs"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

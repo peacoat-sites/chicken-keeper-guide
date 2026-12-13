@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best cold hardy chicken breeds that thrive in winter weather. Learn which breeds handle freezing temps best for a healthy, productive backyard floc"
 image: "/img/heroes/21482856.jpg"
 categories: ["breeds"]
-tags: ["cold", "hardy", "chicken", "breeds"]
+tags: ["chicken breeds", "winter care"]
 slug: "cold-hardy-chicken-breeds"
 affiliate_disclosure: false
 faqs:

@@ -7,7 +7,7 @@ draft: true
 description: "Discover the most common reasons chickens sneeze, from dust and ammonia to respiratory infections, and learn when to call a vet."
 image: "/img/heroes/20106425.jpg"
 categories: ["health"]
-tags: ["chicken", "sneezing"]
+tags: ["chicken health", "disease prevention"]
 author: "Mike Carter"
 author_slug: "mike-carter"
 author_title: "Coops"

@@ -7,7 +7,7 @@ draft: true
 description: "Discover why chickens lose feathers and how to identify molting, parasites, stress, and other causes affecting your flock's health."
 image: "/img/heroes/29456413.jpg"
 categories: ["health"]
-tags: ["chicken", "losing", "feathers"]
+tags: ["molting", "parasites", "chicken health"]
 author: "Sarah Mills"
 author_slug: "sarah-mills"
 author_title: "Homestead Chickens"

@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to identify broody hen behavior, what causes it, and how to manage or encourage it in your flock with practical tips for backyard chicken keepers."
 image: "/img/heroes/195226.jpg"
 categories: ["eggs"]
-tags: ["broody", "behavior"]
+tags: ["broody hens", "egg laying"]
 slug: "broody-hen-behavior"
 affiliate_disclosure: false
 faqs:

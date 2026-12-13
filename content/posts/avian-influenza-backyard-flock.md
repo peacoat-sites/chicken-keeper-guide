@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to protect your backyard flock from avian influenza with biosecurity tips, warning signs, and steps to keep your chickens safe."
 image: "/img/heroes/26933873.jpg"
 categories: ["health"]
-tags: ["avian", "influenza", "backyard", "flock"]
+tags: ["avian influenza", "disease prevention"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

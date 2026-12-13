@@ -5,7 +5,7 @@ draft: false
 description: "Discover the friendliest chicken breeds perfect for backyard flocks. Learn which breeds are calm, docile, and great with kids to find your ideal feathered compa"
 image: "/img/heroes/6436484.jpg"
 categories: ["breeds"]
-tags: ["friendly", "chicken", "breeds"]
+tags: ["chicken breeds", "chicken behavior"]
 slug: "friendly-chicken-breeds"
 affiliate_disclosure: false
 faqs:

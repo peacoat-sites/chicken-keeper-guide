@@ -7,7 +7,7 @@ draft: true
 description: "Discover how automatic chicken coop doors work, compare top models from $80-$250, and learn why 83% of owners recommend them for daily convenience."
 image: "/img/heroes/11039793.jpg"
 categories: ["products"]
-tags: ["automatic", "chicken", "coop", "door"]
+tags: ["coop design", "predator protection"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

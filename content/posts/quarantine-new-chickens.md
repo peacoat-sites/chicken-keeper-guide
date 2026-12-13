@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to properly quarantine new chickens to protect your flock from disease. Follow our expert tips to keep your birds safe and healthy during isolation."
 image: "/img/heroes/9821451.jpg"
 categories: ["health"]
-tags: ["quarantine", "chickens"]
+tags: ["disease prevention", "flock management"]
 slug: "quarantine-new-chickens"
 affiliate_disclosure: false
 faqs:

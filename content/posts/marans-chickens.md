@@ -6,7 +6,7 @@ draft: true
 description: "Discover Marans chickens, prized for their dark chocolate-brown eggs. Learn about their history, temperament, care needs, and why they're a favorite breed."
 image: "/img/heroes/4083587.jpg"
 categories: ["breeds"]
-tags: ["marans", "chickens"]
+tags: ["chicken breeds", "egg color", "chicken behavior"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

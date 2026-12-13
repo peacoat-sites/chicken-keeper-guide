@@ -7,7 +7,7 @@ draft: true
 description: "Learn why chickens lay soft shell eggs and how to fix calcium deficiencies, stress, and other common causes affecting your flock."
 image: "/img/heroes/32149473.jpg"
 categories: ["eggs"]
-tags: ["soft", "shell", "eggs", "causes"]
+tags: ["egg quality", "egg laying"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

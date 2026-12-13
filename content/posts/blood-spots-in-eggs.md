@@ -5,7 +5,7 @@ draft: false
 description: "Learn what causes blood spots in eggs, whether they're safe to consume, and how to identify them before cooking."
 image: "/img/heroes/24446353.jpg"
 categories: ["eggs"]
-tags: ["blood", "spots", "eggs"]
+tags: ["egg quality"]
 author: "Sarah Mills"
 author_slug: "sarah-mills"
 author_title: "Homestead Chickens"

@@ -6,7 +6,7 @@ draft: true
 description: "Find out how many nesting boxes per chicken you need for a happy, productive flock. Most flocks do well with one box per 3-4 hens."
 image: "/img/heroes/7782053.jpg"
 categories: ["coop"]
-tags: ["many", "nesting", "boxes", "chicken"]
+tags: ["coop design", "egg laying"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

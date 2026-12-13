@@ -6,7 +6,7 @@ draft: true
 description: "Discover how long chickens lay eggs and their peak production years. Learn about factors affecting laying cycles and when hens stop producing eggs."
 image: "/img/heroes/8987901.jpg"
 categories: ["eggs"]
-tags: ["long", "chickens", "eggs"]
+tags: ["egg laying", "flock management"]
 slug: "how-long-do-chickens-lay-eggs"
 affiliate_disclosure: false
 faqs:

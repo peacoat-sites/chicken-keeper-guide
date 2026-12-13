@@ -5,7 +5,7 @@ draft: false
 description: "H5N1 bird flu poses risks beyond poultry. Learn how backyard chickens can transmit avian influenza to cats, rats, and other animals on your property."
 image: "/img/heroes/8072760.jpg"
 categories: ["trending"]
-tags: ["h5n1", "your", "coop", "infect", "your"]
+tags: ["avian influenza", "disease prevention"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

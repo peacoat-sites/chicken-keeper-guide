@@ -7,7 +7,7 @@ draft: true
 description: "Learn effective strategies to protect chickens from hawks. Discover practical solutions including netting, shelters, and deterrents to keep your flock safe."
 image: "/img/heroes/8891564.jpg"
 categories: ["coop"]
-tags: ["hawks", "chickens"]
+tags: ["predator protection", "coop design"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

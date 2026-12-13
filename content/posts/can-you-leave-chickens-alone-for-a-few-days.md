@@ -5,7 +5,7 @@ draft: false
 description: "Learn how long chickens can stay unsupervised, what they need before you leave, and tips for keeping them safe while you're away."
 image: "/img/heroes/4412610.jpg"
 categories: ["flock"]
-tags: ["leave", "chickens", "alone", "days"]
+tags: ["flock management", "chicken water"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

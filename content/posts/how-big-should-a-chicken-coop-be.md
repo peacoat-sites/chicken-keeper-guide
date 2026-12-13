@@ -5,7 +5,7 @@ draft: false
 description: "Find out exactly how big your chicken coop should be with our easy sizing guide. Learn space requirements per bird to keep your flock healthy and happy."
 image: "/img/heroes/4911723.jpg"
 categories: ["coop"]
-tags: ["should", "chicken", "coop"]
+tags: ["coop design", "flock size"]
 slug: "how-big-should-a-chicken-coop-be"
 affiliate_disclosure: false
 faqs:

@@ -7,7 +7,7 @@ draft: true
 description: "Discover how fermented chicken feed improves digestion by 60% and boosts flock health. Learn fermentation methods and benefits for your birds."
 image: "/img/heroes/36879581.jpg"
 categories: ["feeding"]
-tags: ["fermented", "chicken", "feed"]
+tags: ["chicken feed", "chicken health"]
 author: "Mike Carter"
 author_slug: "mike-carter"
 author_title: "Coops"

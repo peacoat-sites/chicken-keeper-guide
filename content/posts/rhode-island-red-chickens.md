@@ -5,7 +5,7 @@ draft: false
 description: "Discover everything about Rhode Island Red chickens, from their hardy nature and egg-laying ability to care tips, history, and why they make ideal backyard bird"
 image: "/img/heroes/5371180.jpg"
 categories: ["breeds"]
-tags: ["Rhode", "Island", "chickens"]
+tags: ["chicken breeds", "egg laying"]
 slug: "rhode-island-red-chickens"
 affiliate_disclosure: false
 faqs:

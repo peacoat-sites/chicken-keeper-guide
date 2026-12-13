@@ -6,7 +6,7 @@ draft: true
 description: "Discover the ideal chicken roost height for happy, healthy hens. Learn how high to place roosting bars, spacing tips, and common mistakes to avoid in your coop."
 image: "/img/heroes/4911726.jpg"
 categories: ["coop"]
-tags: ["chicken", "roost", "height"]
+tags: ["coop design", "chicken behavior"]
 slug: "chicken-roost-height"
 affiliate_disclosure: false
 faqs:

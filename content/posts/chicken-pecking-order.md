@@ -5,7 +5,7 @@ draft: false
 description: "Discover how the chicken pecking order works, why it matters for flock health, and tips to reduce aggression and keep your chickens happy and stress-free."
 image: "/img/heroes/33934949.jpg"
 categories: ["flock"]
-tags: ["chicken", "pecking", "order"]
+tags: ["chicken behavior", "flock management"]
 slug: "chicken-pecking-order"
 affiliate_disclosure: false
 faqs:

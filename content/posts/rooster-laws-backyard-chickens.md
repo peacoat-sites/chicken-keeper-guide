@@ -6,7 +6,7 @@ draft: true
 description: "Discover rooster laws for backyard chickens, including local ordinances, noise regulations, zoning rules, and tips to keep your flock legal and neighbor-friendl"
 image: "/img/heroes/21221122.jpg"
 categories: ["flock"]
-tags: ["rooster", "laws", "backyard", "chickens"]
+tags: ["rooster care", "local laws"]
 slug: "rooster-laws-backyard-chickens"
 affiliate_disclosure: false
 author: "Carol Thompson"

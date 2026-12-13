@@ -6,7 +6,7 @@ draft: true
 description: "Discover Silkie chickens: their unique fluffy plumage, gentle temperament, care needs, and why they make wonderful backyard pets and show birds."
 image: "/img/heroes/9313058.jpg"
 categories: ["breeds"]
-tags: ["silkie", "chickens"]
+tags: ["chicken breeds", "chicken behavior"]
 author: "Sarah Mills"
 author_slug: "sarah-mills"
 author_title: "Homestead Chickens"

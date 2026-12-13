@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best chicken lice treatment options to protect your flock. Learn how to identify, treat, and prevent lice infestations quickly and effectively."
 image: "/img/heroes/18903798.jpg"
 categories: ["health"]
-tags: ["chicken", "lice", "treatment"]
+tags: ["parasites", "chicken health"]
 slug: "chicken-lice-treatment"
 affiliate_disclosure: false
 faqs:

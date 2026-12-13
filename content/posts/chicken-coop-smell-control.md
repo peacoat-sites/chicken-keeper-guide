@@ -6,7 +6,7 @@ draft: true
 description: "Eliminate chicken coop odors fast with proven ventilation, bedding, and cleaning tips that keep your flock healthy and your yard smelling fresh."
 image: "/img/heroes/15645658.jpg"
 categories: ["coop"]
-tags: ["chicken", "coop", "smell", "control"]
+tags: ["coop cleaning", "bedding", "coop design"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

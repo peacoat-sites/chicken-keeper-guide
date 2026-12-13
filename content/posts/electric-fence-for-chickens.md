@@ -7,7 +7,7 @@ draft: true
 description: "Learn how electric fencing keeps predators away from your flock. Setup tips, costs, and best practices for chicken protection."
 image: "/img/heroes/37798631.jpg"
 categories: ["coop"]
-tags: ["electric", "fence", "chickens"]
+tags: ["predator protection", "chicken fencing"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

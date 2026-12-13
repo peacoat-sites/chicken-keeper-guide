@@ -7,7 +7,7 @@ draft: true
 description: "H5N1 bird flu has spread globally, affecting poultry worldwide. Learn how this pandemic impacts your flock and what biosecurity measures you need now."
 image: "/img/heroes/31936991.jpg"
 categories: ["trending"]
-tags: ["h5n1", "reaches", "every", "continent:", "what"]
+tags: ["avian influenza", "disease prevention", "flock management"]
 author: "Mike Carter"
 author_slug: "mike-carter"
 author_title: "Coops"

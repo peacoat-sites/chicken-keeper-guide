@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to integrate chickens into your garden to control pests, fertilize soil, and boost yields while keeping your plants protected and flock healthy."
 image: "/img/heroes/34374502.jpg"
 categories: ["sustainability"]
-tags: ["chicken", "garden", "integration"]
+tags: ["garden", "flock management"]
 author: "Sarah Mills"
 author_slug: "sarah-mills"
 author_title: "Homestead Chickens"

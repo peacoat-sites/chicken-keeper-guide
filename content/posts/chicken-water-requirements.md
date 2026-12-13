@@ -6,7 +6,7 @@ draft: true
 description: "Chicken water requirements: Learn how much water chickens need daily, factors affecting intake, and tips for keeping your flock hydrated year-round."
 image: "/img/heroes/30692224.jpg"
 categories: ["feeding"]
-tags: ["chicken", "water", "requirements"]
+tags: ["chicken water", "heat care"]
 slug: "chicken-water-requirements"
 affiliate_disclosure: false
 faqs:

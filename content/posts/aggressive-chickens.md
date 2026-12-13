@@ -5,7 +5,7 @@ draft: false
 description: "Discover why chickens turn aggressive, what triggers their behavior, and how to calm or manage hostile hens and roosters to keep your flock peaceful and safe."
 image: "/img/heroes/26846854.jpg"
 categories: ["flock"]
-tags: ["aggressive", "chickens"]
+tags: ["chicken behavior", "rooster care", "flock management"]
 slug: "aggressive-chickens"
 affiliate_disclosure: false
 faqs:

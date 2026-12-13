@@ -5,7 +5,7 @@ draft: false
 description: "Learn how the deep litter method works for chickens, including bedding choices, layering tips, moisture control, and how to build healthy compost in your coop."
 image: "/img/heroes/58906.jpg"
 categories: ["coop"]
-tags: ["deep", "litter", "method", "chickens"]
+tags: ["bedding", "coop cleaning"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

@@ -6,7 +6,7 @@ draft: false
 description: "Explore the best chicken coop flooring options including dirt, sand, concrete, and deep litter to keep your flock healthy, dry, and easy to clean."
 image: "/img/heroes/30248442.jpg"
 categories: ["coop"]
-tags: ["chicken", "coop", "flooring", "options"]
+tags: ["coop design", "coop cleaning"]
 author: "Sarah Mills"
 author_slug: "sarah-mills"
 author_title: "Homestead Chickens"

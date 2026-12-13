@@ -6,7 +6,7 @@ draft: true
 description: "Discover delicious and nutritious chicken treats your whole family will love. From baked bites to grilled snacks, enjoy healthy, protein-packed recipes guilt-fr"
 image: "/img/heroes/6441.jpg"
 categories: ["feeding"]
-tags: ["chicken", "treats", "healthy"]
+tags: ["chicken treats", "chicken feed"]
 slug: "chicken-treats-healthy"
 affiliate_disclosure: false
 faqs:

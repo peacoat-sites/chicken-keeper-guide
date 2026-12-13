@@ -6,7 +6,7 @@ draft: true
 description: "Backyard chicken flocks are driving a surge in salmonella cases this summer. Learn how to protect your family from contamination and practice safe poultry handl"
 image: "/img/heroes/4474058.jpg"
 categories: ["trending"]
-tags: ["salmonella", "from", "backyard", "flocks", "spiking"]
+tags: ["salmonella", "disease prevention"]
 author: "Sarah Mills"
 author_slug: "sarah-mills"
 author_title: "Homestead Chickens"

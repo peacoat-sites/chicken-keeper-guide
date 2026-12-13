@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best nesting boxes for chickens to maximize egg production and keep your flock comfortable. Learn sizes, materials, and installation tips."
 image: "/img/heroes/35399517.jpg"
 categories: ["coop"]
-tags: ["nesting", "boxes", "chickens"]
+tags: ["coop design", "egg laying"]
 slug: "nesting-boxes-for-chickens"
 affiliate_disclosure: false
 faqs:

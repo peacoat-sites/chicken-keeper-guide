@@ -5,7 +5,7 @@ draft: false
 description: "Keep your flock safe with proven chicken coop predator protection tips. Learn how to secure your coop against foxes, raccoons, hawks, and more."
 image: "/img/heroes/14051542.jpg"
 categories: ["coop"]
-tags: ["chicken", "coop", "predator", "protection"]
+tags: ["predator protection", "chicken fencing", "coop design"]
 slug: "chicken-coop-predator-protection"
 affiliate_disclosure: false
 faqs:

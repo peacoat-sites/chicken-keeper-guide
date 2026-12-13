@@ -7,7 +7,7 @@ draft: true
 description: "Discover the reasons behind chicken pecking behavior, from stress to nutrition, and practical solutions to keep your flock healthy and calm."
 image: "/img/heroes/34200784.jpg"
 categories: ["flock"]
-tags: ["chickens", "pecking", "each", "other"]
+tags: ["chicken behavior", "flock management", "chicken health"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

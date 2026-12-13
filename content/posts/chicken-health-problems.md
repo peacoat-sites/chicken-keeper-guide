@@ -5,7 +5,7 @@ draft: false
 description: "Learn to identify and treat common chicken health problems including respiratory infections, mites, worms, and more to keep your flock happy and thriving."
 image: "/img/heroes/11891477.jpg"
 categories: ["health"]
-tags: ["chicken", "health", "problems"]
+tags: ["chicken health", "parasites", "disease prevention"]
 slug: "chicken-health-problems"
 affiliate_disclosure: false
 faqs:

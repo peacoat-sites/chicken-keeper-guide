@@ -5,7 +5,7 @@ draft: false
 description: "Layer feed vs starter feed: Compare nutrition, cost, and benefits of each poultry feed type to choose the best option for your flock's growth stage."
 image: "/img/heroes/8623995.jpg"
 categories: ["feeding"]
-tags: ["layer", "feed", "starter", "feed"]
+tags: ["chicken feed", "chick care"]
 slug: "layer-feed-vs-starter-feed"
 affiliate_disclosure: false
 faqs:

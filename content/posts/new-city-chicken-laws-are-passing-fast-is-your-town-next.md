@@ -7,7 +7,7 @@ draft: true
 description: "New city chicken laws are spreading rapidly across the country. Learn what regulations might be coming to your town and how to prepare for backyard poultry chan"
 image: "/img/heroes/20118295.jpg"
 categories: ["trending"]
-tags: ["city", "chicken", "laws", "passing", "fast."]
+tags: ["local laws", "flock size"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

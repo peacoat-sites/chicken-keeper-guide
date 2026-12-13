@@ -6,7 +6,7 @@ draft: true
 description: "Find out how HOA rules affect backyard chickens, what restrictions to expect, and how homeowners can navigate covenants to keep hens legally."
 image: "/img/heroes/15689798.jpg"
 categories: ["legal"]
-tags: ["rules", "backyard", "chickens"]
+tags: ["local laws", "flock size"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

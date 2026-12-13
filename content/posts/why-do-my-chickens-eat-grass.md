@@ -5,7 +5,7 @@ draft: false
 description: "Discover why chickens eat grass, what nutritional benefits it provides, and how to encourage healthy foraging habits in your flock."
 image: "/img/heroes/35301046.jpg"
 categories: ["feeding"]
-tags: ["chickens", "grass"]
+tags: ["chicken feed", "chicken behavior", "chicken health"]
 author: "Sarah Mills"
 author_slug: "sarah-mills"
 author_title: "Homestead Chickens"

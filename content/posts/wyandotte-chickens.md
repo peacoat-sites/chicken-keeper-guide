@@ -7,7 +7,7 @@ draft: true
 description: "Learn about Wyandotte chickens: egg production, temperament, care requirements, and why they're ideal for cold climates and small farms."
 image: "/img/heroes/38449561.jpg"
 categories: ["breeds"]
-tags: ["wyandotte", "chickens"]
+tags: ["chicken breeds", "egg laying", "winter care"]
 author: "Mike Carter"
 author_slug: "mike-carter"
 author_title: "Coops"

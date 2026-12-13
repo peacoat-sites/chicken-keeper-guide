@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to safely introduce chicks to your flock with our step-by-step guide. Reduce stress and pecking order issues for happy, healthy chickens."
 image: "/img/heroes/37469812.jpg"
 categories: ["flock"]
-tags: ["introducing", "chicks", "flock"]
+tags: ["chick care", "chicken behavior", "flock management"]
 slug: "introducing-chicks-to-flock"
 affiliate_disclosure: false
 faqs:

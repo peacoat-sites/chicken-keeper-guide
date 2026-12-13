@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to identify, treat, and prevent coccidiosis in chickens. Discover symptoms, causes, and effective management strategies to keep your flock healthy."
 image: "/img/heroes/34967706.jpg"
 categories: ["health"]
-tags: ["coccidiosis", "chickens"]
+tags: ["chicken health", "disease prevention"]
 slug: "coccidiosis-chickens"
 affiliate_disclosure: false
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Learn why some chicken breeds produce double yolk eggs more frequently, including the genetics and breeds most likely to lay them."
 image: "/img/heroes/7804959.jpg"
 categories: ["eggs"]
-tags: ["double", "yolk", "eggs", "chickens"]
+tags: ["egg quality", "chicken breeds"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

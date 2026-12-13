@@ -7,7 +7,7 @@ draft: true
 description: "Discover what causes chicken limping, from injuries and infections to nutritional deficiencies, and learn when to call a vet."
 image: "/img/heroes/18364306.jpg"
 categories: ["health"]
-tags: ["chicken", "limping"]
+tags: ["chicken health", "chicken feed"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

@@ -6,7 +6,7 @@ draft: true
 description: "Discover how often chickens lay eggs, factors affecting laying frequency, and tips to maximize egg production from your backyard flock."
 image: "/img/heroes/13690433.jpg"
 categories: ["eggs"]
-tags: ["often", "chickens", "eggs"]
+tags: ["egg laying", "egg quality"]
 slug: "how-often-do-chickens-lay-eggs"
 affiliate_disclosure: false
 faqs:

@@ -9,7 +9,7 @@ description: "Deworming Your Chickens: What the FDA Actually Approves
 Learn which deworming treatments are FDA-approved for chickens, safe dosing guidelines, and how to keep"
 image: "/img/heroes/5623467.jpg"
 categories: ["trending"]
-tags: ["deworming", "your", "chickens:", "what", "actually"]
+tags: ["parasites", "chicken health"]
 author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"

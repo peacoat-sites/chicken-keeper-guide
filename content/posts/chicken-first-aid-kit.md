@@ -7,7 +7,7 @@ draft: true
 description: "Build a complete chicken first aid kit with must-have supplies for treating injuries, illness, and emergencies in backyard flocks."
 image: "/img/heroes/6897347.jpg"
 categories: ["health"]
-tags: ["chicken", "first"]
+tags: ["chicken health", "flock management"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

@@ -5,7 +5,7 @@ draft: false
 description: "Discover the true cost of raising chickens, from buying chicks and building coops to ongoing feed and care expenses, to help you budget effectively."
 image: "/img/heroes/27557663.jpg"
 categories: ["finances"]
-tags: ["cost", "raising", "chickens"]
+tags: ["chicken costs", "buying chicks"]
 slug: "cost-of-raising-chickens"
 affiliate_disclosure: false
 faqs:

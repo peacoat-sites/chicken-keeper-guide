@@ -6,7 +6,7 @@ draft: true
 description: "Oyster shell supplements support chicken bone health and eggshell strength. Learn about calcium benefits, proper dosing, and feeding guidelines for laying hens."
 image: "/img/heroes/10375840.jpg"
 categories: ["feeding"]
-tags: ["oyster", "shell", "chickens"]
+tags: ["chicken feed", "egg quality", "egg laying"]
 slug: "oyster-shell-for-chickens"
 affiliate_disclosure: false
 faqs:

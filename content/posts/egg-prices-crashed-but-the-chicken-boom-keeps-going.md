@@ -7,7 +7,7 @@ draft: true
 description: "Egg prices have plummeted, yet the chicken industry continues its rapid expansion. Learn why demand remains strong despite falling costs and market shifts."
 image: "/img/heroes/2209439.jpg"
 categories: ["trending"]
-tags: ["prices", "crashed", "chicken", "boom", "keeps"]
+tags: ["egg sales", "chicken costs"]
 author: "Sarah Mills"
 author_slug: "sarah-mills"
 author_title: "Homestead Chickens"

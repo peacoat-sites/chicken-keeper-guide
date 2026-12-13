@@ -5,7 +5,7 @@ draft: false
 description: "Learn to identify internal and external parasites in chickens, including worms, mites, and lice, plus effective treatment and prevention strategies."
 image: "/img/heroes/23526674.jpg"
 categories: ["health"]
-tags: ["types", "chicken", "parasites"]
+tags: ["parasites", "chicken health"]
 author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"

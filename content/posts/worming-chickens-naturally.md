@@ -6,7 +6,7 @@ draft: true
 description: "Discover safe, natural methods to worm your chickens using herbs, foods, and preventative strategies that protect your flock without harsh chemical dewormers."
 image: "/img/heroes/37538276.jpg"
 categories: ["health"]
-tags: ["worming", "chickens", "naturally"]
+tags: ["parasites", "chicken health"]
 slug: "worming-chickens-naturally"
 affiliate_disclosure: false
 faqs:

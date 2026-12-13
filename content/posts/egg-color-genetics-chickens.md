@@ -5,7 +5,7 @@ draft: false
 description: "Learn how chicken genetics determine egg color, from blue and brown to white. Discover which breeds lay which shades."
 image: "/img/heroes/38341850.jpg"
 categories: ["eggs"]
-tags: ["color", "genetics", "chickens"]
+tags: ["egg color", "chicken breeds"]
 author: "Mike Carter"
 author_slug: "mike-carter"
 author_title: "Coops"

@@ -6,7 +6,7 @@ draft: true
 description: "Stop your chickens from escaping with these practical fencing solutions and techniques that actually work to contain your flock."
 image: "/img/heroes/6441.jpg"
 categories: ["flock"]
-tags: ["stop", "chickens", "flying", "over", "fence"]
+tags: ["chicken fencing", "chicken behavior"]
 author: "Tom Henderson"
 author_slug: "tom-henderson"
 author_title: "Flock Health"

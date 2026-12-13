@@ -5,7 +5,7 @@ draft: false
 description: "Discover how proper chicken coop ventilation keeps your flock healthy, prevents moisture buildup, and reduces ammonia. Learn the best tips for airflow all year "
 image: "/img/heroes/15322339.jpg"
 categories: ["coop"]
-tags: ["chicken", "coop", "ventilation"]
+tags: ["coop design", "chicken health", "heat care"]
 slug: "chicken-coop-ventilation"
 affiliate_disclosure: false
 faqs:

@@ -1,8 +1,8 @@
 ---
-title: "Chicken Vaccinations Every Backyard Keeper Should Know"
+title: "Do Chickens Need Vaccinations? A Backyard Flock Guide"
 date: 2026-06-27T08:06:14.593102+00:00
 draft: false
-description: "Learn which vaccinations baby chicks need, when to give them, and how to protect your flock from common poultry diseases for a healthy, thriving backyard flock."
+description: "Backyard chickens usually need only the Marek's vaccine; other chick vaccines depend on local disease, shows and flock setup. See what to give and when."
 image: "/img/heroes/5922105.jpg"
 categories: ["chicks"]
 tags: ["chicken health", "disease prevention"]
@@ -23,12 +23,12 @@ faqs:
    a: "Some vaccines, like Newcastle LaSota, can be given to adults as boosters. Marek's vaccination of adults offers minimal benefit since the protection window is at hatch. Your avian vet can guide you on what's worth doing for an established flock."
  - q: "Does the Marek's vaccine wear off?"
    a: "The research suggests HVT-based Marek's vaccines provide lifelong protection when administered correctly at hatch, but 'correctly' is the key word. Poor administration technique, storing the reconstituted vaccine too long before use, or exposing it to heat can all compromise efficacy. If you're doing it yourself, follow the diluent instructions precisely and work fast once the vial is reconstituted."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
 
-Backyard chicken keepers tend to fall into one of two camps: they either vaccinate everything religiously, or they never vaccinate a single chick and figure they'll deal with problems if they come. The second approach is risky with Marek's disease in particular. A single outbreak can kill a large share of a flock in one season, and by the time the first signs show up, the virus is already in the coop and the soil.
+**Most backyard chickens need only one vaccine, Marek's, and the rest depend on local disease activity and whether birds go to shows or mix with outside poultry.** Marek's vaccine is given to chicks within 24 hours of hatch and prevents disease rather than infection. Most commercial hatcheries include it. Newcastle, infectious bronchitis and coccidiosis vaccines are optional or conditional for small flocks.
 
-Chick vaccinations are one of those topics where the information online ranges from genuinely useful to wildly misleading, often within the same thread. For reliable answers, go to your state ag extension office, USDA flock health guidelines, and an avian vet. Ask each of them which diseases are active in your area and which vaccines make sense for a small flock. Here is a summary of what those sources point to.
+The rest of this article covers Marek's disease and how to get chicks vaccinated, the Newcastle and infectious bronchitis pair, and the coccidiosis vaccine, which cannot be combined with medicated starter feed. It closes with a practical setup for a small flock. State extension offices and avian vets can say which diseases are active locally.
 
 ## Marek's Disease: The One You Can't Afford to Skip
 

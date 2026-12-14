@@ -1,8 +1,8 @@
 ---
-title: "Worms in Laying Hens: How to Diagnose, Treat, and Prevent Them"
+title: "Laying Hen Worms: How to Spot, Test, and Treat Them"
 date: 2026-05-24T17:40:59.070699+00:00
 draft: false
-description: "Discover how to identify, treat, and prevent worms in chickens. Learn the signs of infection, best treatments, and tips to keep your flock healthy and thriving."
+description: "Laying hens can carry worms without looking sick. Learn the signs, how a fecal float confirms them, treatment limits for layers, and how to prevent them."
 image: "/img/heroes/16733498.jpg"
 categories: ["health"]
 tags: ["parasites", "chicken health", "disease prevention"]
@@ -23,11 +23,11 @@ author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"
 author_bio: "Janet Wilson is the byline used at Chicken Keeper Guide for articles on egg production, laying cycles and breed selection. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
-You've got a layer standing apart from the flock, tail drooping, looking thin even though she's eating fine. No respiratory issues. No visible mites. You worm her on a hunch, and two weeks later she's back to laying and acting normal. Internal parasites are often the most underdiagnosed health problem in backyard chickens, and most keepers don't catch an infestation until the bird is already struggling.
+**Yes, laying hens can carry worms without looking sick, and a fecal float is the most reliable way to confirm it.** Roundworms are the most common type in backyard flocks, and signs such as gradual weight loss, a pale comb and falling egg production are not definitive on their own. In the US, no wormer is FDA-approved for laying hens, so treatment is extra-label and calls for a vet's guidance and an egg withdrawal period.
 
-Many keepers handle worms the way most people start out: clean the coop, watch for mites, feed a decent layer pellet, and assume that covers it. Worms feel like a farm problem, not a backyard one. That assumption is the mistake. Say you run a fecal float on three apparently healthy hens out of curiosity. It would not be surprising if some came back positive for roundworms, because birds that look completely fine can still carry a worm burden. A single test on a few birds is the cheapest way to find out what is actually happening inside your flock.
+The rest of the article covers the main worm types, how chickens get infected, how to diagnose them, treatment options, a step-by-step plan for a flock, and prevention such as pasture rotation and dry conditions.
 
 ---
 

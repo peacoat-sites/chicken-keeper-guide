@@ -1,8 +1,8 @@
 ---
-title: "Swollen Chicken Feet: Bumblefoot Causes and Treatment"
+title: "Antibiotics for Bumblefoot in Chickens and When to Use Them"
 date: 2026-05-26T18:58:20.140233+00:00
 draft: false
-description: "Discover the causes, symptoms, and treatments of bumblefoot in chickens. Learn how to spot this common foot infection early and keep your flock healthy."
+description: "Mild bumblefoot is treated with topical antibiotic ointment, soaks and bandaging. Severe cases need vet-prescribed oral antibiotics. Know when each applies."
 image: "/img/heroes/15645692.jpg"
 categories: ["health"]
 tags: ["chicken health"]
@@ -23,11 +23,11 @@ author: "Carol Thompson"
 author_slug: "carol-thompson"
 author_title: "Backyard Flocks"
 author_bio: "Carol Thompson is the byline used at Chicken Keeper Guide for articles on keeping a small backyard flock: breeds, daily care and the first year. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
-You notice your Buff Orpington limping near the feeder one morning. She's still eating, still bossy with the other hens, but something's off. You pick her up, flip her over, and there it is: a hard, dark scab on the ball of her foot, surrounded by swollen, angry-looking tissue. That's bumblefoot. And if you caught it at this stage, you're lucky, a lot of people don't notice until the swelling has worked its way up into the leg and things get much more serious.
+**Mild bumblefoot is treated with topical antibiotic ointment after soaking, while severe cases need oral antibiotics prescribed by a vet.** Plain triple antibiotic ointment (without pain relief, which contains a compound toxic to birds) goes under a bandage for early and moderate cases. Oral antibiotics, usually Baytril or trimethoprim-sulfa, typically run 7 to 14 days, and some require discarding eggs for a set period.
 
-Bumblefoot sounds manageable until you're actually dealing with it. Mild cases respond well to home treatment. But "mild" has a narrow window, and plenty of chickens lose toes or worse because their owners waited too long, treated too casually, or didn't understand what they were looking at.
+The rest of this article explains how to judge severity, walks through home treatment step by step, covers when a vet is needed, and lists the roost, flooring and litter changes that prevent bumblefoot.
 
 <div class="value-module">
  <div class="vm-head">Bumblefoot Severity Staging Guide</div>

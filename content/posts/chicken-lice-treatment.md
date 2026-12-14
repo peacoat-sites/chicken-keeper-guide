@@ -1,8 +1,8 @@
 ---
-title: "Stop Lice From Destroying Your Flock: Treatment Guide"
+title: "Hen Lice Treatment That Works and When to Repeat It"
 date: 2026-05-27T20:54:47.700165+00:00
 draft: false
-description: "Discover the best chicken lice treatment options to protect your flock. Learn how to identify, treat, and prevent lice infestations quickly and effectively."
+description: "Hen lice treatment works best with 0.25% permethrin dust on every bird, repeated at 14 days. Learn how to confirm lice, treat the coop, and prevent a return."
 image: "/img/heroes/18903798.jpg"
 categories: ["health"]
 tags: ["parasites", "chicken health"]
@@ -23,9 +23,11 @@ author: "Janet Wilson"
 author_slug: "janet-wilson"
 author_title: "Egg Production"
 author_bio: "Janet Wilson is the byline used at Chicken Keeper Guide for articles on egg production, laying cycles and breed selection. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
-If you picked up one of your hens this week and noticed tiny, fast-moving specks scrambling through the feathers near her vent, you're probably feeling a mix of panic and disgust. Take a breath. Lice on chickens are incredibly common, they don't infest humans, and with the right treatment you can clear them up within two to three weeks. What trips most people up isn't finding the lice, it's not understanding the lifecycle, skipping the second treatment, or using a product that simply doesn't work on the species they have.
+**Treat every hen in the flock with 0.25% permethrin poultry dust, then repeat the treatment 14 days later.** Permethrin kills hatched lice but not eggs, and the lifecycle from egg to adult runs 18 to 25 days, so the second round catches the newly hatched generation. Spinosad is an organic-approved alternative, and ivermectin is not approved for laying hens in the US. Approval and egg withdrawal rules vary, so follow the product label.
+
+The rest of the article covers how to confirm lice (as opposed to mites), why flocks get them, a day-by-day treatment schedule, coop cleaning, and prevention through quarantine and regular checks.
 
 ---
 

@@ -1,0 +1,58 @@
+{
+ "decide": {
+  "title": "Pick your flock size",
+  "intro": "Answer two questions to see which part of this section fits your situation.",
+  "start": "goal",
+  "nodes": {
+   "goal": {
+    "q": "What is your main goal for the flock?",
+    "hint": "",
+    "options": [
+     {
+      "label": "A small net gain from eggs",
+      "next": "price"
+     },
+     {
+      "label": "Fresh eggs and the experience of keeping hens",
+      "next": "hobby_goal"
+     }
+    ]
+   },
+   "price": {
+    "q": "Can you realistically get $5 a dozen?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, I can get $5 a dozen",
+      "next": "modest_flock"
+     },
+     {
+      "label": "No, I can't get $5 a dozen",
+      "next": "lower_price"
+     }
+    ]
+   },
+   "hobby_goal": {
+    "tone": "ok",
+    "tag": "Hobby flock",
+    "title": "Profit is optional",
+    "text": "If you keep chickens mainly for fresh eggs and the satisfaction of keeping them, you don't need to show a profit at all. Just know which goal you're chasing, because the right flock size depends on it.",
+    "cost": ""
+   },
+   "modest_flock": {
+    "tone": "ok",
+    "tag": "Small surplus flock",
+    "title": "Aim for 4 to 8 hens",
+    "text": "For most people selling to neighbors and friends at $4 to $6 a dozen, 4 to 8 productive hens gives a modest surplus without turning your yard into a farm.",
+    "cost": ""
+   },
+   "lower_price": {
+    "tone": "warn",
+    "tag": "Rethink the setup",
+    "title": "Charge more or cut costs",
+    "text": "If you can't realistically get $5 a dozen, you probably need a bigger flock to cover fixed costs. That points toward charging more, building a much cheaper coop, or accepting that the flock is a hobby with eggs as a bonus.",
+    "cost": ""
+   }
+  }
+ }
+}

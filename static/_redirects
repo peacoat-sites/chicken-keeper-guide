@@ -85,3 +85,6 @@
 /why-is-my-chicken-limping /types-of-chicken-parasites/ 301
 /why-is-my-chicken-sneezing/ /types-of-chicken-parasites/ 301
 /why-is-my-chicken-sneezing /types-of-chicken-parasites/ 301
+# 2026-12-15: old URLs still requested (GA4 404 report)
+/tags/chickens/page/3/ / 301
+/tags/chickens/page/3 / 301

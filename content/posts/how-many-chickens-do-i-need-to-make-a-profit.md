@@ -1,5 +1,5 @@
 ---
-title: "How Many Chickens Do You Need to Make a Profit"
+title: "How Many Chickens Do You Need to Make a Profit?"
 date: 2026-12-14T22:25:50.868763+00:00
 draft: false
 description: "Learn the minimum flock size needed for profitable egg or meat production, plus startup costs and break-even timelines for small farms."

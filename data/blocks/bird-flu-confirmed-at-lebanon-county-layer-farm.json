@@ -1,0 +1,69 @@
+{
+ "decide": {
+  "title": "Check your situation",
+  "intro": "Answer two quick questions to see what applies to you.",
+  "start": "zone",
+  "nodes": {
+   "zone": {
+    "q": "Where is your address relative to the 10-kilometer area?",
+    "hint": "Use a map to measure the distance from the farm to your property.",
+    "options": [
+     {
+      "label": "Inside the 10-kilometer area",
+      "next": "signs"
+     },
+     {
+      "label": "Outside the 10-kilometer area",
+      "next": "outside"
+     },
+     {
+      "label": "I can't tell",
+      "next": "unsure"
+     }
+    ]
+   },
+   "signs": {
+    "q": "Are any birds showing warning signs?",
+    "hint": "Sudden death, swollen heads, purple combs or wattles, a sharp drop in laying, or birds that stop eating.",
+    "options": [
+     {
+      "label": "Yes, one or more birds",
+      "next": "report"
+     },
+     {
+      "label": "No",
+      "next": "inside"
+     }
+    ]
+   },
+   "report": {
+    "tone": "stop",
+    "tag": "Call right away",
+    "title": "Report it now",
+    "text": "Don't wait a day to see if it passes. Don't bury or move dead birds first. Call (717) 772-2852, option 1.",
+    "cost": ""
+   },
+   "inside": {
+    "tone": "warn",
+    "tag": "Expect state contact",
+    "title": "Inside the zone, no signs",
+    "text": "Being inside doesn't mean your birds are sick. Movement rules apply to poultry products, and this group is the most likely to get direct contact from state officials.",
+    "cost": ""
+   },
+   "outside": {
+    "tone": "warn",
+    "tag": "Stay alert",
+    "title": "Outside the zone",
+    "text": "Don't treat that as a pass. Wild birds don't respect county lines, and one commercial detection tells you the virus is active in the region's wild bird population right now.",
+    "cost": ""
+   },
+   "unsure": {
+    "tone": "warn",
+    "tag": "Measure, then decide",
+    "title": "Find out first",
+    "text": "Use a map to measure the distance from the farm to your property. Call the state if you can't tell.",
+    "cost": ""
+   }
+  }
+ }
+}

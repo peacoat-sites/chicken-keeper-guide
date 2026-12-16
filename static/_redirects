@@ -88,3 +88,8 @@
 # 2026-12-15: old URLs still requested (GA4 404 report)
 /tags/chickens/page/3/ / 301
 /tags/chickens/page/3 / 301
+# 2026-12-16: old URLs still requested (GA4 404 report)
+/tags/chicken/page/2/ / 301
+/tags/chicken/page/2 / 301
+/tags/chickens/page/2/ / 301
+/tags/chickens/page/2 / 301

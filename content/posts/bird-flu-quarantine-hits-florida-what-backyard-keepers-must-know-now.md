@@ -44,7 +44,7 @@ Stop flock additions for now. This is a terrible time to bring in new birds from
 
 ## Understanding the Risk, Without Exaggerating It
 
-The CDC has reported 75 human H5 bird flu cases and three deaths in the United States since February 2024, the vast majority among farm and poultry workers with direct, repeated exposure to infected birds. The risk to the general public remains low by current CDC assessment. That said, don't handle sick or dead birds without gloves and an N95. Wash hands thoroughly after any coop work. These are basic precautions that apply every flu season, not just during outbreaks.
+As of this article's writing, the CDC had reported 75 human H5 bird flu cases and three deaths in the United States since February 2024, the vast majority among farm and poultry workers with direct, repeated exposure to infected birds; check the CDC for current counts. The risk to the general public remains low by current CDC assessment. That said, don't handle sick or dead birds without gloves and an N95. Wash hands thoroughly after any coop work. These are basic precautions that apply every flu season, not just during outbreaks.
 
 Your eggs are safe to eat if cooked to 160°F, the USDA-recommended minimum internal temperature for egg dishes. There's no documented case of HPAI transmission through properly cooked eggs or poultry meat.
 

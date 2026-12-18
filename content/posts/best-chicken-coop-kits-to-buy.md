@@ -19,10 +19,10 @@ faqs:
     a: "Skipping predator reinforcement. The latches that come on most kit coops won't stop a determined raccoon. Replace or supplement them immediately with barrel bolt locks, and either bury hardware cloth around the run perimeter or lay an apron to stop digging predators."
   - q: "Can a kit coop survive winter in a cold climate?"
     a: "Most can, with preparation. Make sure your coop has ventilation that can be partially closed without sealing completely (moisture buildup causes more problems than cold in winter). Deep litter method inside the coop adds natural warmth. Avoid heat lamps if you can; they're a fire risk. Cold-hardy breeds like Wyandottes, Buckeyes, and Dominiques don't need supplemental heat in most climates below freezing."
-author: "Carol Thompson"
-author_slug: "carol-thompson"
-author_title: "Backyard Flocks"
-author_bio: "Carol Thompson is the byline used at Chicken Keeper Guide for articles on keeping a small backyard flock: breeds, daily care and the first year. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Many chicken coop kits look fine in the box and fall apart inside two winters. Thin panels, weak hardware, and unsealed wood are the usual causes. Before you buy, check the panel thickness, the type of wire on the windows and run, and the latches. Those three details tell you more than the photos do. Here is how to avoid the common failures.

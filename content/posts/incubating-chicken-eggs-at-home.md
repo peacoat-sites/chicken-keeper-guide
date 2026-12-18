@@ -8,10 +8,10 @@ description: "Learn how to successfully incubate chicken eggs at home with prope
 image: "/img/heroes/12457411.jpg"
 categories: ["eggs"]
 tags: ["incubation", "egg quality"]
-author: "Sarah Mills"
-author_slug: "sarah-mills"
-author_title: "Homestead Chickens"
-author_bio: "Sarah Mills is the byline used at Chicken Keeper Guide for articles on chickens in a homestead or garden system: foraging, compost and pest control. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "incubating-chicken-eggs-at-home"
 affiliate_disclosure: false
 faqs:

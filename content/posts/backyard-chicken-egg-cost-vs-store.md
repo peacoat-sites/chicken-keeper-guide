@@ -20,10 +20,10 @@ faqs:
    a: "The research here is mixed but leans toward yes for pasture-raised conditions. A 2010 study out of Penn State found eggs from hens with pasture access had 2x more omega-3 fatty acids, 3x more vitamin D, and 7x more beta-carotene than conventional eggs. Whether that translates to meaningful health differences over time is harder to say."
  - q: "What happens to egg production in winter?"
    a: "Most breeds slow down or stop laying when daylight drops below 14 hours, typically November through January in northern climates. Adding a simple 40-watt bulb on a timer to extend 'daylight' to 14-16 hours keeps most hens laying. Some keepers skip the light and let hens rest; it's not harmful, just means no eggs for a couple months."
-author: "Sarah Mills"
-author_slug: "sarah-mills"
-author_title: "Homestead Chickens"
-author_bio: "Sarah Mills is the byline used at Chicken Keeper Guide for articles on chickens in a homestead or garden system: foraging, compost and pest control. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most people figure out the real cost of backyard eggs the same way: they're standing in the feed store checkout line, staring at a $28 bag of layer pellets, doing math in their head that doesn't add up to "cheaper than the grocery store." Nobody warned them. Or if someone did, they said something vague like "it pays off in the long run," which is basically the chicken-keeping version of "it builds character."

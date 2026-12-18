@@ -9,10 +9,10 @@ categories: ["flock"]
 tags: ["rooster care", "local laws"]
 slug: "rooster-laws-backyard-chickens"
 affiliate_disclosure: false
-author: "Carol Thompson"
-author_slug: "carol-thompson"
-author_title: "Backyard Flocks"
-author_bio: "Carol Thompson is the byline used at Chicken Keeper Guide for articles on keeping a small backyard flock: breeds, daily care and the first year. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 My neighbor got a rooster by accident in 2021. Ordered a straight-run batch of Buff Orpingtons from Meyer Hatchery, and three of the six turned out to be cockerels. By the time those boys started crowing at 4:47 a.m., she'd already received two noise complaints and a letter from the city. She had to rehome all three within 10 days. The whole thing could have been avoided with about 20 minutes of research before the chicks arrived.

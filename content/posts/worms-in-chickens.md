@@ -19,10 +19,10 @@ faqs:
    a: "Some herbs like pumpkin seeds, black seed oil, and wormwood get mentioned frequently in chicken-keeping communities. The evidence for their effectiveness as standalone treatments in established infections is not convincing. Pumpkin seeds contain cucurbitacin, which has shown some anti-parasitic properties in studies, but not at levels that constitute reliable treatment. I wouldn't use them as a primary strategy if I knew my birds had a real infection. As a supportive addition to a clean management program? Probably harmless."
  - q: "What's the egg withdrawal period for fenbendazole?"
    a: "There's no officially established FDA withdrawal period because fenbendazole isn't approved for laying hens in the US. The commonly observed informal standard among backyard keepers and many avian vets is 14 days after the last treatment dose. Some err on the side of 17 to 21 days to be safe. If you're selling eggs or giving them to people who don't know about the treatment, 14 to 17 days minimum. When in doubt, talk to the vet who prescribed the medication."
-author: "Janet Wilson"
-author_slug: "janet-wilson"
-author_title: "Egg Production"
-author_bio: "Janet Wilson is the byline used at Chicken Keeper Guide for articles on egg production, laying cycles and breed selection. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Yes, laying hens can carry worms without looking sick, and a fecal float is the most reliable way to confirm it.** Roundworms are the most common type in backyard flocks, and signs such as gradual weight loss, a pale comb and falling egg production are not definitive on their own. In the US, no wormer is FDA-approved for laying hens, so treatment is extra-label and calls for a vet's guidance and an egg withdrawal period.

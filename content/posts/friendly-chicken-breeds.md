@@ -19,10 +19,10 @@ faqs:
    a: "Many calm, curious breeds like Speckled Sussex and Australorps will get comfortable around dogs and cats that have been properly introduced and aren't actively chasing them. The chicken's temperament matters, but the other animals' behavior matters more. Proper introduction protocols and supervision are essential. Even a calm Buff Orpington can learn to ignore a dog, but expect it to take months of managed exposure, such as short leashed or fenced sessions with the dog, not just throwing everyone in the yard together. Never leave a dog or cat alone with chickens until it reliably ignores them."
  - q: "Are friendly chicken breeds good for children?"
    a: "Absolutely, which is a big part of why they're so popular. Breeds like Silkies, Buff Orpingtons, and Easter Eggers are commonly used in children's programs, 4-H projects, and therapy settings. That said, supervise young children closely, not because the chickens will hurt the kids, but because small children can accidentally hurt the chickens by squeezing too hard or dropping them. Teach kids to sit on the ground and let the chickens come to them rather than chasing and grabbing."
-author: "Sarah Mills"
-author_slug: "sarah-mills"
-author_title: "Homestead Chickens"
-author_bio: "Sarah Mills is the byline used at Chicken Keeper Guide for articles on chickens in a homestead or garden system: foraging, compost and pest control. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Picture this: you're sitting in a lawn chair on a Saturday morning, coffee in hand, and a fluffy golden hen hops up onto your knee like she owns the place. She tilts her head, blinks at you with one amber eye, and settles in. That's not a fantasy. That's a Tuesday for people who keep the right breeds. Not every chicken is going to follow you around the yard like a golden retriever, and honestly, some breeds would rather eat your shoelaces than sit in your lap. But if you're choosing your first flock, adding birds to an existing one, or specifically want hens that your kids can handle, breed selection matters more than almost anything else.

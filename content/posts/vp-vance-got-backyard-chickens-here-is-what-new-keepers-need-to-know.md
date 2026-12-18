@@ -7,10 +7,10 @@ description: "Learn what VP Vance's backyard chickens teach us all. Discover ess
 image: "/img/heroes/7782056.jpg"
 categories: ["trending"]
 tags: ["flock management", "chicken breeds"]
-author: "Sarah Mills"
-author_slug: "sarah-mills"
-author_title: "Homestead Chickens"
-author_bio: "Sarah Mills is the byline used at Chicken Keeper Guide for articles on chickens in a homestead or garden system: foraging, compost and pest control. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "vp-vance-got-backyard-chickens-here-is-what-new-keepers-need-to-know"
 affiliate_disclosure: false
 lastmod: 2026-11-16T16:00:00Z

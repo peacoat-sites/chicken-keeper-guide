@@ -7,10 +7,10 @@ description: "Learn what the CDC H5N1 survey found about backyard flock owners, 
 image: "/img/heroes/21482835.jpg"
 categories: ["trending"]
 tags: ["avian influenza", "disease prevention"]
-author: "Carol Thompson"
-author_slug: "carol-thompson"
-author_title: "Backyard Flocks"
-author_bio: "Carol Thompson is the byline used at Chicken Keeper Guide for articles on keeping a small backyard flock: breeds, daily care and the first year. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "what-the-cdc-h5n1-survey-revealed-about-backyard-flock-owners"
 affiliate_disclosure: false
 lastmod: 2026-07-07

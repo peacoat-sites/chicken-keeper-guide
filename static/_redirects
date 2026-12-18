@@ -1,7 +1,7 @@
 
 # 2026-07-18 structural cleanup 301s
 /author/ /about/ 301
-/dr.-tom-henderson/ /tom-henderson/ 301
+/dr.-tom-henderson/ /editorial-team/ 301
 
 # 2026-07-18 duplicate-topic merges
 
@@ -12,7 +12,7 @@
 /categories/general/ /categories/basics/ 301
 /categories/homesteading/ /categories/sustainability/ 301
 /categories/seasonal-care/ /categories/flock/ 301
-/dr-tom-henderson/ /tom-henderson/ 301
+/dr-tom-henderson/ /editorial-team/ 301
 /sarah-chen/ /about/ 301
 /h5n1-can-kill-your-cat-what-backyard-flock-owners-must-know/ /h5n1-in-your-coop-can-infect-your-cat-and-rats-too/ 301
 /bird-flu-is-hitting-backyard-flocks-harder-this-fall-migration/ /fall-migration-is-putting-backyard-flocks-at-peak-hpai-risk-right-now/ 301
@@ -33,14 +33,14 @@
 /introducing-chicks-to-flock /quarantine-new-chickens/ 301
 # 2026-12-10: trailing-slash variants (Cloudflare matches the slash exactly)
 /author /about/ 301
-/dr.-tom-henderson /tom-henderson/ 301
+/dr.-tom-henderson /editorial-team/ 301
 /categories/breed-guide /categories/breeds/ 301
 /categories/chicken-behavior /categories/flock/ 301
 /categories/chicken-care /categories/health/ 301
 /categories/general /categories/basics/ 301
 /categories/homesteading /categories/sustainability/ 301
 /categories/seasonal-care /categories/flock/ 301
-/dr-tom-henderson /tom-henderson/ 301
+/dr-tom-henderson /editorial-team/ 301
 /sarah-chen /about/ 301
 /h5n1-can-kill-your-cat-what-backyard-flock-owners-must-know /h5n1-in-your-coop-can-infect-your-cat-and-rats-too/ 301
 /bird-flu-is-hitting-backyard-flocks-harder-this-fall-migration /fall-migration-is-putting-backyard-flocks-at-peak-hpai-risk-right-now/ 301
@@ -93,3 +93,14 @@
 /tags/chicken/page/2 / 301
 /tags/chickens/page/2/ / 301
 /tags/chickens/page/2 / 301
+# byline consolidation 2026-12-18
+/carol-thompson/ /editorial-team/ 301
+/carol-thompson /editorial-team/ 301
+/janet-wilson/ /editorial-team/ 301
+/janet-wilson /editorial-team/ 301
+/mike-carter/ /editorial-team/ 301
+/mike-carter /editorial-team/ 301
+/sarah-mills/ /editorial-team/ 301
+/sarah-mills /editorial-team/ 301
+/tom-henderson/ /editorial-team/ 301
+/tom-henderson /editorial-team/ 301

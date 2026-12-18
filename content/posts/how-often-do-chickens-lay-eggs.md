@@ -20,10 +20,10 @@ faqs:
    a: "Soft or thin shells almost always point to a calcium deficiency. Offer free-choice oyster shell immediately. If the problem persists despite adequate calcium, it can sometimes indicate a vitamin D deficiency, a disease like infectious bronchitis, or an aging hen whose reproductive system is declining."
  - q: "Can a chicken lay two eggs in one day?"
    a: "Technically possible but very rare. Because the laying cycle takes 24 to 26 hours, a hen almost never produces two fully formed eggs in a single day. When it does happen, one of the eggs usually has a thin shell or abnormality. Don't count on it as a regular event."
-author: "Sarah Mills"
-author_slug: "sarah-mills"
-author_title: "Homestead Chickens"
-author_bio: "Sarah Mills is the byline used at Chicken Keeper Guide for articles on chickens in a homestead or garden system: foraging, compost and pest control. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 A brand-new hen from a production breed can lay up to 300 eggs in her first year. That's nearly an egg a day, almost every single day, for twelve months straight. If you've just brought home your first flock expecting that kind of output from every bird, every year, you're about to be disappointed. Egg production is way more variable than most beginners expect, and understanding what drives it will save you from standing at an empty nesting box wondering what went wrong.

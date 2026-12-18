@@ -19,10 +19,10 @@ faqs:
    a: "Normal droppings are brown and firm with a white urate cap. Cecal droppings are dark, smelly, and almost liquid, normal once or twice a day. Yellow-green, watery, or bloody droppings are not normal. If you're unsure, search 'normal chicken poop chart' and compare visually."
  - q: "My hen is sitting in the nesting box all day. Is she sick or broody?"
    a: "Feel her. A broody hen is puffed up, warm, growly, and will peck you when you reach under her. She has a bare patch of skin on her belly (the brood patch) and she'll flatten herself over imaginary eggs. A sick hen sitting in the nesting box is quiet, doesn't react much, and feels cool or limp. Broodiness is completely normal behavior. A sick hen sitting in a box is a different situation requiring immediate attention."
-author: "Sarah Mills"
-author_slug: "sarah-mills"
-author_title: "Homestead Chickens"
-author_bio: "Sarah Mills is the byline used at Chicken Keeper Guide for articles on chickens in a homestead or garden system: foraging, compost and pest control. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You walk out to the coop on a Tuesday morning, toss in the scratch, and one of your hens just... stands there. Doesn't run for the feed. Doesn't jockey for position like usual. She's puffed up, tail down, and when you pick her up she feels lighter than she should. Most new chicken keepers see that and think "she's probably just tired." I'll be honest: that hen might be 24 to 48 hours from dying. Chickens are prey animals. They hide illness aggressively, hardwired by evolution to avoid looking weak. By the time a chicken *looks* sick to an untrained eye, she's often been sick for days.

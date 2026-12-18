@@ -2,15 +2,15 @@
 title: "Egg Production by Chicken Breed (2026): Annual Yield Comparison"
 image: "/img/heroes/34000202.jpg"
 description: "USDA chicken breed productivity data. Leghorn 320 eggs/year vs Silkie 150. Choose layers, dual-purpose, or ornamental based on your goals."
-author: "Sarah Mills"
-author_slug: "sarah-mills"
-author_title: "Homestead Chickens"
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
 date: 2026-06-28
 featured_depth: true
 categories: ["sustainability"]
 keywords: ["egg production by breed", "best laying chicken breeds", "chicken productivity", "annual eggs per breed"]
 lastmod: 2026-07-07
-author_bio: "Sarah Mills is the byline used at Chicken Keeper Guide for articles on chickens in a homestead or garden system: foraging, compost and pest control. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 ---
 
 Pick the wrong breed and you'll get 150 eggs/year. Pick the right one and you'll get 320.

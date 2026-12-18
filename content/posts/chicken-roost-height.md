@@ -20,10 +20,10 @@ faqs:
     a: "At minimum 12 inches per bird. For large breeds, 15 inches. Crowding leads to competition, pecking, and birds falling off overnight. If you're adding to your flock, add roost length at the same time."
   - q: "Should roosts be at the same height or staggered?"
     a: "Staggered works better for mixed flocks because it lets birds sort by rank without every bird competing for the exact same spot. Just make sure each level is offset horizontally (like stair steps) rather than directly above each other, or the lower birds get droppings rained on them all night."
-author: "Mike Carter"
-author_slug: "mike-carter"
-author_title: "Coops"
-author_bio: "Mike Carter is the byline used at Chicken Keeper Guide for articles on coop design and building: space, ventilation and predator proofing. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most chicken-keeping guides tell you to put roosts "18 inches off the ground" and call it a day. That number isn't wrong exactly, but it's incomplete in ways that'll cost you: broken toes, bumblefoot, a flock that refuses to use the roosts you built, or hens sleeping in the nesting boxes and fouling every egg you collect. Roost height is more nuanced than the hatchery FAQs let on. The right answer depends on your breed, your coop layout, and how your birds actually move.

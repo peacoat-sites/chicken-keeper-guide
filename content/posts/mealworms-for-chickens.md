@@ -20,10 +20,10 @@ faqs:
     a: "They can contribute, but I wouldn't rely on them as a replacement. During molt, I switch my birds to a higher-protein feed like Purina Flock Raiser (20% protein) and use mealworms as a supplement on top of that, not as the main protein source."
   - q: "Do mealworms carry any diseases I should worry about?"
     a: "The risk is low with commercially raised dried mealworms, which are typically dried at temperatures high enough to kill pathogens. Live mealworms from reputable reptile suppliers are also generally safe. The bigger biosecurity risk with any treat is using something that's been stored improperly or contaminated with rodent droppings, so keep your bags sealed and stored off the floor."
-author: "Mike Carter"
-author_slug: "mike-carter"
-author_title: "Coops"
-author_bio: "Mike Carter is the byline used at Chicken Keeper Guide for articles on coop design and building: space, ventilation and predator proofing. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 My chickens would do anything for mealworms. Truly, anything. I once accidentally dropped a bag near the coop door and had six hens in a full sprint before the bag even hit the ground. That part's fun. What's less fun is realizing, a few months into keeping chickens, that you've been treating mealworms like a staple feed instead of what they actually are.

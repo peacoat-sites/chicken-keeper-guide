@@ -19,10 +19,10 @@ faqs:
    a: "It's a breed characteristic that was preserved because Orpingtons were developed partly as a utility bird that could hatch and raise its own chicks. Some lines are broodier than others. Production hatchery lines have had some of that broodiness selected out; heritage lines tend to go broody more often. If you don't want broody hens, collect eggs daily and remove any hen showing broody behavior from the nesting box repeatedly and quickly. Breaking a broody hen early is much easier than waiting until she's been sitting for a week."
  - q: "What health problems should I watch for?"
    a: "The biggest concerns with Orpingtons are obesity, bumblefoot, and mites or lice hiding in their dense feathering. Check under the wings and around the vent feathers regularly for parasites. Keep the run dry and the coop clean. For bumblefoot, catching it early when it's just a small dark scab and addressing it with antiseptic spray and a bandage is far better than waiting until it becomes a deep infection. A wound spray such as Vetericyn is a sensible item to keep in a coop kit year-round for exactly these moments. (This site may earn a commission on qualifying purchases.)"
-author: "Mike Carter"
-author_slug: "mike-carter"
-author_title: "Coops"
-author_bio: "Mike Carter is the byline used at Chicken Keeper Guide for articles on coop design and building: space, ventilation and predator proofing. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Picture a Buff Orpington pullet in your hands: round, dense, impossibly soft, and completely unfazed by being picked up by a stranger. That calm temperament isn't an accident. It's been bred into this bird for over a century, and it's exactly why Orpingtons remain one of the most popular backyard breeds in the world despite never winning any egg-laying contests.

@@ -20,10 +20,10 @@ faqs:
    a: "Yes, and it matters. Coarse oyster shell (around 1-3mm particle size) is absorbed more slowly, which is ideal for laying hens since it releases calcium overnight when the shell is forming. Fine oyster shell or oyster flour is absorbed faster. For most backyard flocks, coarse oyster shell is the right choice."
  - q: "Should I give oyster shell to meat birds?"
    a: "Generally, no. Meat breeds like Cornish Cross are slaughtered before they reach laying age, so calcium supplementation for eggshell production isn't relevant. Feeding high calcium to young, fast-growing broilers can actually stress their kidneys. Stick to the feeding program designed for meat birds."
-author: "Janet Wilson"
-author_slug: "janet-wilson"
-author_title: "Egg Production"
-author_bio: "Janet Wilson is the byline used at Chicken Keeper Guide for articles on egg production, laying cycles and breed selection. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You crack open an egg from your backyard flock and the shell crumbles in your fingers before you can even get it into the pan. Thin, fragile eggshells are one of the most common complaints among backyard chicken keepers, and there's almost always the same culprit: calcium deficiency. The fix? Oyster shell. It's cheap, it's simple, and it works, yet a surprising number of chicken owners either skip it entirely or get it wrong.

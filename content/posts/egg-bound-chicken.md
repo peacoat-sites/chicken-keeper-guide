@@ -20,10 +20,10 @@ faqs:
    a: "Not exactly, but they're related. A soft-shelled egg is more likely to get stuck or collapse mid-passage because it lacks structural integrity. If your hen is regularly laying soft or shell-less eggs, she's either calcium-deficient, has a vitamin D problem, or has an underlying reproductive issue. Get that sorted before egg binding becomes the next thing you're dealing with."
  - q: "What's the difference between egg binding and internal laying?"
    a: "Internal laying (when eggs are deposited into the body cavity instead of the oviduct) is a chronic condition, not an acute emergency in the same way. Those hens develop a swollen, doughy abdomen over weeks, not hours. They're often sick for a long time before the situation becomes critical. Egg binding is sudden and acute. Both are serious. Neither has a great long-term prognosis without veterinary involvement, but they require completely different immediate responses."
-author: "Janet Wilson"
-author_slug: "janet-wilson"
-author_title: "Egg Production"
-author_bio: "Janet Wilson is the byline used at Chicken Keeper Guide for articles on egg production, laying cycles and breed selection. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your hen's been squatting in the nesting box for hours, puffed up like a football, straining hard, and nothing's coming out. Most guides tell you to call a vet and that's it. Useless advice when it's Sunday night, the nearest avian vet is 45 minutes away, and your bird is getting worse by the hour. Egg binding is one of the few chicken emergencies where the right move at home, done fast, actually saves a life. The wrong move kills her. Here's what you need to know.

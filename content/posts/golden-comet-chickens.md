@@ -20,10 +20,10 @@ faqs:
     a: "Honestly, yes. They're forgiving about feed changes, don't require special housing, and aren't aggressive toward people. The one thing beginners should know upfront is the shortened productive lifespan, manage your expectations around year three."
   - q: "What's the difference between a Golden Comet and an ISA Brown?"
     a: "Both are red sex-link hybrids, and their performance is nearly identical in practice. The main difference is the parent stock and the company that developed the genetics. ISA Browns were developed by Institut de Sélection Animale in France; Golden Comets are an American version. For a backyard keeper, the distinction doesn't matter much."
-author: "Mike Carter"
-author_slug: "mike-carter"
-author_title: "Coops"
-author_bio: "Mike Carter is the byline used at Chicken Keeper Guide for articles on coop design and building: space, ventilation and predator proofing. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most hatchery descriptions of Golden Comets read like they were written by someone who has never actually owned one. "Friendly, prolific layers", sure, technically accurate, but that sells them either too hard or not hard enough depending on what you actually need from a flock. Let me give you the real picture.

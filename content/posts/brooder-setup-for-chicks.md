@@ -20,10 +20,10 @@ faqs:
    a: "Gently dip its beak into the water and then the feed once or twice. Sometimes shipped chicks are stressed and need a prompt. If a chick stays lethargic and uninterested after 24 hours, separate it from the flock and observe closely. A chick that's not eating or drinking by day two is in real trouble and often doesn't recover, but isolation prevents it from getting trampled."
  - q: "Is medicated chick starter necessary?"
    a: "Not universally. It's worth using if your chicks weren't vaccinated for coccidiosis, which is common with hatchery birds that only received Marek's vaccine. If your chicks were vaccinated specifically for coccidiosis, skip the medicated feed since amprolium can interfere with the vaccine building immunity. When in doubt, ask your hatchery directly."
-author: "Mike Carter"
-author_slug: "mike-carter"
-author_title: "Coops"
-author_bio: "Mike Carter is the byline used at Chicken Keeper Guide for articles on coop design and building: space, ventilation and predator proofing. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 I killed six chicks my first year because I didn't understand heat gradients. Not a brooder fire, not a predator, not disease. I kept the whole brooder at one temperature, the chicks got too hot, stressed out, piled on top of each other anyway, and the smallest ones suffocated. That was twenty-something chicks worth of learning happening in about four days, and I still think about it.

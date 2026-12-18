@@ -19,10 +19,10 @@ faqs:
    a: "You can, but you'll end up managing to the needs of your most sensitive birds. A Leghorn in a flock of Wyandottes still needs comb care in hard freezes. If you're in a genuinely cold climate and want low-maintenance winters, sticking to cold hardy breeds simplifies your life considerably."
  - q: "How young can chicks of cold hardy breeds handle cold temperatures?"
    a: "Chicks of any breed need a heat source down to around 95 degrees Fahrenheit in week one, dropping 5 degrees per week until they're fully feathered, usually around 6 to 8 weeks. Cold hardiness only becomes relevant once birds are mature and fully feathered. Don't let the breed's reputation lead you to shortcut brooding temperatures with young chicks."
-author: "Carol Thompson"
-author_slug: "carol-thompson"
-author_title: "Backyard Flocks"
-author_bio: "Carol Thompson is the byline used at Chicken Keeper Guide for articles on keeping a small backyard flock: breeds, daily care and the first year. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 It's February, 7 degrees outside, and you're trudging through a foot of snow to check on your flock. You get to the coop, slide open the door, and find your Leghorns huddled in a miserable pile, barely eating, and one has a blackened frostbitten comb. Meanwhile, your neighbor three doors down is out there with her Black Australorps and Rhode Island Reds, collecting eggs like it's a mild October morning. That's not luck. That's breed selection. If you're tired of nursing frost-damaged birds through every winter, or you're just starting out and want to get this right from day one, choosing cold hardy breeds is one of the most important decisions you'll make as a backyard keeper.

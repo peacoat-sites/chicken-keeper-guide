@@ -5,8 +5,8 @@ date: 2026-06-10
 slug: "chicken-feed-cost-calculator"
 description: "Calculate your monthly and annual chicken feed costs by flock size and feed type. See cost per dozen eggs to understand the real economics of backyard chickens."
 categories: ["Flock Management"]
-author: "Mike Carter"
-author_slug: "mike-carter"
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
 image: "https://images.pexels.com/photos/32653692/pexels-photo-32653692.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
 ---
 

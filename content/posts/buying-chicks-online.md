@@ -19,10 +19,10 @@ faqs:
    a: "Photograph everything before removing birds from the box. Contact the hatchery immediately, usually within 24 to 48 hours of arrival. Reputable hatcheries like Meyer, Murray McMurray, and Cackle will reship or refund losses. Most have specific claim windows, so don't wait."
  - q: "Can I order chicks year-round?"
    a: "Technically yes, but I wouldn't order in the middle of winter unless you're in a mild climate. Cold transit conditions are brutal on shipped chicks. Late March through May and again in September are the sweet spots for most of the country. Plus, spring chicks raised through summer are laying before their first winter."
-author: "Tom Henderson"
-author_slug: "tom-henderson"
-author_title: "Flock Health"
-author_bio: "Tom Henderson is the byline used at Chicken Keeper Guide for articles on poultry health, common diseases, biosecurity and when to call a vet. It is a pen name, not a veterinarian; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Ordering chicks online can feel reckless the first time. You pay $6 to $12 per chick, plus $30 or more in shipping, for birds you can't inspect, from a hatchery you've never visited, and they travel through the United States Postal Service. Most shipments arrive with chicks alive, alert, and loud, often at the local post office early in the morning, but some go badly wrong. Here's the real rundown.

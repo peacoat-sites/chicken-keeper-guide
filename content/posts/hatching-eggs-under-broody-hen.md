@@ -6,10 +6,10 @@ description: "Learn how to hatch eggs under a broody hen naturally. Discover bre
 image: "/img/heroes/15645725.jpg"
 categories: ["eggs"]
 tags: ["broody hens", "incubation", "chick care"]
-author: "Tom Henderson"
-author_slug: "tom-henderson"
-author_title: "Flock Health"
-author_bio: "Tom Henderson is the byline used at Chicken Keeper Guide for articles on poultry health, common diseases, biosecurity and when to call a vet. It is a pen name, not a veterinarian; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "hatching-eggs-under-broody-hen"
 affiliate_disclosure: false
 faqs:

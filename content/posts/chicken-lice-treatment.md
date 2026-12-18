@@ -19,10 +19,10 @@ faqs:
    a: "Bare patches and raw skin around the vent are common with heavy body louse infestations. Treat the lice as described above, and the skin usually heals on its own once the irritation source is removed. If the skin looks broken, infected, or if other hens are pecking at the area, separate the affected bird until she heals. A product like Vetericyn Plus Poultry Care Spray can help protect irritated skin during recovery (our site may earn a commission on purchases through Amazon)."
  - q: "Do I need to treat my chickens differently in winter versus summer?"
    a: "The treatment protocol is the same year-round, but application in cold weather requires some practical adjustments. Dust treatments work in any temperature. Liquid spray products need to dry completely before birds go to roost, so apply them earlier in the day in winter. Avoid soaking birds in cold weather. Keep treated birds out of drafts until they're fully dry. Lice infestations can actually be worse in winter when birds spend more time in close contact inside the coop, so don't assume cold weather protects your flock."
-author: "Janet Wilson"
-author_slug: "janet-wilson"
-author_title: "Egg Production"
-author_bio: "Janet Wilson is the byline used at Chicken Keeper Guide for articles on egg production, laying cycles and breed selection. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Treat every hen in the flock with 0.25% permethrin poultry dust, then repeat the treatment 14 days later.** Permethrin kills hatched lice but not eggs, and the lifecycle from egg to adult runs 18 to 25 days, so the second round catches the newly hatched generation. Spinosad is an organic-approved alternative, and ivermectin is not approved for laying hens in the US. Approval and egg withdrawal rules vary, so follow the product label.

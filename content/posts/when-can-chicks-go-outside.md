@@ -20,10 +20,10 @@ faqs:
    a: "They can. Severe pecking that draws blood can escalate quickly in a flock setting. It's not guaranteed, but it's common enough that you should treat integration as a serious risk management situation, not a casual introduction. Follow a slow integration process and never assume your established birds will just 'figure it out.'"
  - q: "What's the earliest chicks can go outside permanently?"
    a: "In warm climates with consistent nighttime lows above 60°F, some fully feathered birds can transition permanently as early as five and a half to six weeks. That's the early edge. Most birds in most climates are safer at seven to eight weeks. If you're rushing it, you're almost always doing it for your convenience, not theirs."
-author: "Carol Thompson"
-author_slug: "carol-thompson"
-author_title: "Backyard Flocks"
-author_bio: "Carol Thompson is the byline used at Chicken Keeper Guide for articles on keeping a small backyard flock: breeds, daily care and the first year. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people wait too long. Or they rush it. The advice online often swings between extremes, making it hard to know what's actually right.

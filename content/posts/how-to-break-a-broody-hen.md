@@ -19,10 +19,10 @@ faqs:
    a: "Yes, completely normal. Broody hens often become territorial, especially around the nest boxes. They may also be grumpy and snappy toward flock mates when they make their brief daily trips out to eat. This usually resolves once you break the broodiness and her hormone levels return to normal. In the meantime, make sure your other hens have access to food and water that the broody isn't guarding."
  - q: "She broke out of broodiness but now she's at the bottom of the pecking order. What happened?"
    a: "After a long broody spell, a hen can lose social standing in the flock, particularly if the other hens have had weeks without her being a regular part of daily flock dynamics. This usually resolves itself within a week or two as she reasserts herself. Give her extra feed access during this period, and make sure she can reach the waterer without being blocked. Adding a second poultry feeder can help reduce competition during the reintegration period."
-author: "Mike Carter"
-author_slug: "mike-carter"
-author_title: "Coops"
-author_bio: "Mike Carter is the byline used at Chicken Keeper Guide for articles on coop design and building: space, ventilation and predator proofing. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 If you walked out to the coop this morning and found one of your hens puffed up like a football, sitting flat on the nest box and making that low, rattling growl when you reached toward her, you already know something has shifted. She's not laying. She's barely eating or drinking. And if you have other hens, she may be hogging a nest box that everyone else needs. You've got a broody hen on your hands, and whether you want to let her hatch eggs or not, you need to understand what's happening in her body and what your options actually are.

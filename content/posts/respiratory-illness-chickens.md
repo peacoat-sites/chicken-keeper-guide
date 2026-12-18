@@ -20,10 +20,10 @@ faqs:
    a: "For some diseases, yes. Marek's disease vaccine is standard practice for chicks and works well. Vaccines for Infectious Bronchitis and Newcastle Disease are available, typically through hatcheries as in-ovo or day-old chick vaccines. They help but don't provide absolute protection, especially since IB has multiple serotypes. If you're buying chicks, ask whether they've been vaccinated and for which diseases."
  - q: "What's the fastest way to get a diagnosis without a poultry vet nearby?"
    a: "Contact your state's poultry diagnostic lab directly, most are affiliated with land-grant universities and don't require a vet referral for flock owners. You can submit a swab or a deceased bird. If the bird is still alive and you need faster answers, the Merck Veterinary Manual has a free online respiratory disease guide that's genuinely useful for narrowing down possibilities based on specific symptoms."
-author: "Mike Carter"
-author_slug: "mike-carter"
-author_title: "Coops"
-author_bio: "Mike Carter is the byline used at Chicken Keeper Guide for articles on coop design and building: space, ventilation and predator proofing. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A wet, rattling wheeze, puffy eye, or runny nose can be alarming, but respiratory illness happens to most flock keepers eventually. What you do in the next 24 to 48 hours matters a lot.

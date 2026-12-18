@@ -19,10 +19,10 @@ faqs:
    a: "Yes. You can and should physically step in to stop an attack in progress if a bird is being seriously injured. Pick up the aggressor and carry her around for a few minutes. Being held lowers a chicken's perceived social status because it signals vulnerability. This is a short-term tool, not a long-term solution, but it stops the immediate situation."
  - q: "My rooster is attacking one specific hen. What's going on?"
    a: "Roosters sometimes fixate on a lower-ranked hen, especially if she's smaller, newly introduced, or was injured and her wound attracted attention. This can also happen if the hen is resisting mating. Separate her, let her heal and recover condition, and reintroduce her with the same 'after dark' method described above. If the rooster continues targeting her specifically after reintroduction, you may need to consider separating them permanently."
-author: "Sarah Mills"
-author_slug: "sarah-mills"
-author_title: "Homestead Chickens"
-author_bio: "Sarah Mills is the byline used at Chicken Keeper Guide for articles on chickens in a homestead or garden system: foraging, compost and pest control. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You walked out to the coop one morning and found one of your hens huddled in the corner, feathers missing from her back, not moving toward the feeder. The other birds are acting completely normal. You're wondering if something attacked her overnight, or if she's sick. Then you watch for ten minutes and realize it's the big Buff Orpington doing it, the one you thought was gentle. That right there is the pecking order, and if you don't understand how it actually works, you'll keep treating symptoms while the real problem keeps going.

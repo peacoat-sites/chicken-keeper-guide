@@ -19,10 +19,10 @@ faqs:
    a: "Pine shavings are the most popular choice and for good reason: they're absorbent, widely available, and easy to compost. Avoid cedar shavings, which have aromatic oils that can irritate birds' respiratory systems. The deep litter method, where you let bedding build up 6-12 inches and turn it periodically, is a legitimate low-labor approach that actually generates some heat in the floor during winter. It only works if the bedding stays dry and crumbly, so if it smells of ammonia or feels damp, add fresh shavings and turn it more often. Just make sure your ventilation is solid before trying it."
  - q: "How do I keep a chicken coop warm in winter without electricity?"
    a: "Insulation and ventilation are your best tools, and they work together better than most people realize. A well-insulated coop with proper venting retains body heat from the birds without getting damp and cold. Most standard breeds handle temperatures well below freezing without supplemental heat. Seal drafts, add extra bedding depth, and make sure roost bars are wide enough (at least 2 inches) so birds can sit flat on their feet and warm them with their bodies. If you're in an extreme climate, a flat-panel radiant heater like the Cozy Products Chicken Coop Heater is safer than a heat lamp and"
-author: "Janet Wilson"
-author_slug: "janet-wilson"
-author_title: "Egg Production"
-author_bio: "Janet Wilson is the byline used at Chicken Keeper Guide for articles on egg production, laying cycles and breed selection. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most first-time builders underestimate the square footage they'll need by half. You start planning for four hens, think a 4x4 coop sounds reasonable, and a year later you've got eight birds crammed into a space that smells like a locker room and looks like poultry chaos. Flocks tend to grow, because chicks are hard to resist and a few extra hens always seem to find their way in. Getting the size right before you swing a single hammer is the single most important thing you can do, and it's just the beginning.

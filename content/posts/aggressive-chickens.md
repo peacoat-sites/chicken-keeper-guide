@@ -19,10 +19,10 @@ faqs:
     a: "Pinless peepers are plastic blinders that clip onto the beak and restrict a bird's forward vision, reducing feather-pecking and some aggression. They work reasonably well for chronic feather-peckers and some bully hens. They don't work on rooster aggression toward humans (he knows exactly where you are). Application requires a bit of practice, and some birds find ways to remove them, but they're a legitimate tool, not a cruel one, when used appropriately."
   - q: "My flock was calm for two years and suddenly two hens are fighting constantly. What changed?"
     a: "Look first at whether anything in the flock composition changed: a bird died, you added someone, a bird started laying or stopped, a predator scared them. Also look at the season. Spring specifically kicks off hormonal shifts in hens that can restart pecking order disputes that were settled. If nothing obvious changed, get a close look at both birds for signs of illness or injury. A sick bird often gets targeted, and the sick bird will sometimes preemptively attack to defend herself before she can be driven down."
-author: "Carol Thompson"
-author_slug: "carol-thompson"
-author_title: "Backyard Flocks"
-author_bio: "Carol Thompson is the byline used at Chicken Keeper Guide for articles on keeping a small backyard flock: breeds, daily care and the first year. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Picture a photo of an arm with three long scratches and a caption reading "Day 47 of owning a rooster." Forty-seven comments, all some version of "same." Rooster scratches and spur wounds are common enough that most keepers recognize the scene right away.

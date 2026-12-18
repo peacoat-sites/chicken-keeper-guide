@@ -20,10 +20,10 @@ faqs:
     a: "No withdrawal period is needed for any of these natural methods. One clear advantage over conventional chemical dewormers, which often require egg withdrawal periods of 7 to 14 days (depending on the product)."
   - q: "Can a heavy worm infestation be cleared with natural methods alone?"
     a: "Honestly, probably not. A heavy load confirmed by fecal test in a symptomatic bird needs real intervention. Use fenbendazole or another veterinary-recommended option, then shift to natural maintenance afterward. Trying to ride out a serious infestation on pumpkin seeds and garlic is one of those things that sounds good until a bird dies from it."
-author: "Mike Carter"
-author_slug: "mike-carter"
-author_title: "Coops"
-author_bio: "Mike Carter is the byline used at Chicken Keeper Guide for articles on coop design and building: space, ventilation and predator proofing. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most natural worming guides tell you to throw some pumpkin seeds at your flock and call it a day. That's not wrong exactly, but it's maybe 10% of the picture, and if your birds are carrying a heavy worm load, pumpkin seeds alone aren't going to cut it.

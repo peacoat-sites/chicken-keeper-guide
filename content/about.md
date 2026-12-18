@@ -11,15 +11,9 @@ layout: "about-page"
 
 Chicken Keeper Guide is a practical resource for backyard and homestead flocks: breeds, coops, feed, egg production and flock health.
 
-## Who writes here
+## Who writes here
 
-Articles are published under pen names, each covering one part of the site:
-
-- **[Carol Thompson](/carol-thompson/)**: keeping a small backyard flock: breeds, daily care and the first year
-- **[Tom Henderson](/tom-henderson/)**: poultry health, common diseases, biosecurity and when to call a vet
-- **[Janet Wilson](/janet-wilson/)**: egg production, laying cycles and breed selection
-- **[Mike Carter](/mike-carter/)**: coop design and building: space, ventilation and predator proofing
-- **[Sarah Mills](/sarah-mills/)**: chickens in a homestead or garden system: foraging, compost and pest control
+Every article is published under one byline, the Chicken Keeper Guide Editorial Team. The site does not use individual author personas or author photos. [See all articles and how the team works](/editorial-team/).
 
 ## How we work
 

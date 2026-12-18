@@ -4,8 +4,8 @@ date: 2026-07-14
 slug: "us-egg-price-tracker"
 description: "Live monthly tracker of average US egg prices (Grade A large, per dozen) from official BLS data, with month-over-month and year-over-year changes."
 categories: ["Egg Production"]
-author: "Mike Carter"
-author_slug: "mike-carter"
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
 lastmod: 2026-07-15
 ---
 

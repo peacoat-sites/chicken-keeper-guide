@@ -20,10 +20,10 @@ faqs:
     a: "Some, yes. Cooked vegetables, plain cooked meat or fish, fruit, and grains are generally fine. Avoid anything salty, heavily seasoned, moldy, or from the toxic list above. I keep a small bucket on the counter and toss appropriate scraps in throughout the day, then bring it out in the afternoon so it doesn't sit too long."
   - q: "Do chickens need grit if I'm giving them treats?"
     a: "Yes. If your chickens aren't free-ranging on natural ground, they need access to insoluble grit (granite grit, not oyster shell, which is calcium, not grit) to grind up anything that isn't crumble or pellet. A small dish of Manna Pro Poultry Grit left out free-choice is cheap insurance. I learned this one the hard way when a hen got impacted crop from eating too much fibrous material without enough grit available."
-author: "Carol Thompson"
-author_slug: "carol-thompson"
-author_title: "Backyard Flocks"
-author_bio: "Carol Thompson is the byline used at Chicken Keeper Guide for articles on keeping a small backyard flock: breeds, daily care and the first year. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Many chicken keepers start giving treats with the best intentions and accidentally turn their flock into picky, nutritionally-compromised birds. It's easy to do: tossing scratch grains, bread crusts, and leftover pasta seems harmless, especially when the hens eagerly devour it. But egg production often suffers as a result.

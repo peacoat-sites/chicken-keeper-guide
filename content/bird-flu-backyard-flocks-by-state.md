@@ -2,9 +2,9 @@
 title: "Bird Flu in Backyard Flocks by State: USDA Detection Tracker"
 slug: "bird-flu-backyard-flocks-by-state"
 date: 2026-12-01
-author: "Tom Henderson"
-author_slug: "tom-henderson"
-author_title: "Flock Health"
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
 description: "How many backyard and commercial flocks in your state have had confirmed bird flu (HPAI) since 2022, the latest backyard case and the months when risk peaks, updated weekly from USDA data."
 categories: ["health"]
 featured_depth: true

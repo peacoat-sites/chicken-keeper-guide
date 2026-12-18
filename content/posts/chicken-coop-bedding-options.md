@@ -19,10 +19,10 @@ faqs:
    a: "Old hay is risky. Hay retains more moisture than straw (it's cut at a leafy, higher-moisture stage), and old hay is particularly prone to mold. Aspergillus mold in hay can cause fatal respiratory infections in poultry. If you have dry, good-quality hay and nowhere else to use it, small amounts mixed into a deep litter pile are probably fine. As primary bedding, straw is almost always a better and safer choice."
  - q: "My coop smells even with fresh bedding. What's wrong?"
    a: "Nine times out of ten, ventilation. Ammonia is heavier than air and sinks to floor level. It builds up in closed coops incredibly fast, especially in winter when keepers close vents to keep birds warm. Birds need fresh air more than they need a warm coop. Open your upper vents even in cold weather. Check that droppings boards under roosts are being cleaned every few days, since that concentrated pile under the roost is the main ammonia source. A product like Sweet PDZ Coop Refresher sprinkled under roosts can help manage ammonia between cleanings. (This site may earn a commission on purchases."
-author: "Mike Carter"
-author_slug: "mike-carter"
-author_title: "Coops"
-author_bio: "Mike Carter is the byline used at Chicken Keeper Guide for articles on coop design and building: space, ventilation and predator proofing. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Picture a keeper who spends three weekends in a row completely stripping out the coop, scrubbing the floor, and reloading fresh pine shavings, only to have the smell return within days. The bedding isn't failing her. Her management system is. Switching to the [deep litter method](/deep-litter-method-chickens/) can move a keeper like this from weekly strip-outs to a full cleanout twice a year. That kind of shift is possible for most backyard keepers, but you have to understand your options first.

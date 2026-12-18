@@ -19,10 +19,10 @@ faqs:
     a: "Yes. A fertilized egg is indistinguishable from an unfertilized one in taste, texture, and nutrition. The embryo develops only under sustained incubation temperatures above 99°F. An egg collected daily from a nesting box and stored at room temperature or refrigerated has no development occurring."
   - q: "What do I do with unwanted roosters?"
     a: "This is the question nobody wants to answer. Rehoming cockerels is genuinely difficult: shelters rarely take them, Craigslist is flooded with free roosters, and farms that claim to take 'pets' have limited capacity. Realistic options are processing them for meat (even small cockerels are edible), finding a rural contact through a local poultry swap or feed store, or advertising in Backyard Chickens forums and Facebook groups. Plan for this outcome before purchasing straight-run chicks. About half will be male."
-author: "Tom Henderson"
-author_slug: "tom-henderson"
-author_title: "Flock Health"
-author_bio: "Tom Henderson is the byline used at Chicken Keeper Guide for articles on poultry health, common diseases, biosecurity and when to call a vet. It is a pen name, not a veterinarian; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Nobody warns you about the noise at 3 a.m.

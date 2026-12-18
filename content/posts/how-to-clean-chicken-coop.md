@@ -19,10 +19,10 @@ faqs:
    a: "More aggressively than normal. Remove all litter and bag it rather than compost it. Scrub every surface with soap, rinse, then apply disinfectant at a stronger concentration per label directions. For confirmed cases of Marek's disease or other highly contagious conditions, consult your vet about whether fumigation or lime treatment is warranted. The Chicken Health Handbook by Gail Damerow is the best single resource I know for guiding disease-response protocols."
  - q: "Do I need to clean the coop in winter?"
    a: "Yes, but with adjustments. Ventilation in winter is crucial because moisture and ammonia accumulate faster in a closed coop. You may not be able to do a full wet wash in freezing temperatures since the coop won't dry properly. A thorough dry clean, removing all litter and adding a heavy fresh layer, along with a light diatomaceous earth treatment, gets you through until conditions allow a proper wet deep clean. Don't let winter be an excuse to let months go by without addressing litter buildup."
-author: "Carol Thompson"
-author_slug: "carol-thompson"
-author_title: "Backyard Flocks"
-author_bio: "Carol Thompson is the byline used at Chicken Keeper Guide for articles on keeping a small backyard flock: breeds, daily care and the first year. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 There's a smell that every chicken keeper knows. You open the coop door on a warm morning, and it hits you like a wall: ammonia, damp shavings, and something that falls somewhere between a barn and a locker room. If your eyes are watering before you even step inside, the coop is overdue for a serious clean. Coop cleaning isn't just about comfort. It's one of the most direct things you do to protect your flock's health.

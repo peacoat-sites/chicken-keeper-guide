@@ -19,10 +19,10 @@ faqs:
    a: "This is a genuine judgment call and it depends on your situation. Whole-flock culling makes sense if: you're a serious breeder, losses are high, or you want a clean start. For most backyard keepers, it isn't necessary. Surviving birds in a Marek's-positive flock often have natural resistance and can live out normal laying lives. The trade-off is that your property will remain Marek's-positive, so every bird you add going forward must be vaccinated at hatch."
  - q: "How long does the Marek's virus survive in the environment?"
    a: "This is what makes Marek's so persistent. Infectious virus in feather follicle epithelium (shed dander and dust) can survive for several months to over a year in a dry environment. Heat, UV light, and proper disinfectants reduce but don't eliminate it. For practical purposes, assume your coop is permanently contaminated once the virus is present. Plan your flock management around vaccination and bird sourcing accordingly, not around trying to sterilize the environment."
-author: "Sarah Mills"
-author_slug: "sarah-mills"
-author_title: "Homestead Chickens"
-author_bio: "Sarah Mills is the byline used at Chicken Keeper Guide for articles on chickens in a homestead or garden system: foraging, compost and pest control. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You buy six pullets from a local farm. They're healthy, active, eating well. Three months later, one of them can't stand up. Her legs are splayed, she's losing weight, and her eye looks gray and misshapen. You call the farm. They say it's probably "just a vitamin deficiency." It isn't. It's Marek's disease, and by the time that first bird goes down, the virus has likely been circulating through your flock for weeks.

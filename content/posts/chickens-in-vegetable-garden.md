@@ -8,10 +8,10 @@ categories: ["sustainability"]
 tags: ["garden", "chicken fencing"]
 slug: "chickens-in-vegetable-garden"
 affiliate_disclosure: false
-author: "Sarah Mills"
-author_slug: "sarah-mills"
-author_title: "Homestead Chickens"
-author_bio: "Sarah Mills is the byline used at Chicken Keeper Guide for articles on chickens in a homestead or garden system: foraging, compost and pest control. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Letting chickens into a vegetable garden unsupervised can wipe out a bed of seedlings in minutes. A small flock will scratch up every row of newly planted lettuce and spinach, and they will do it contentedly. The idea sounds elegant: chickens eat bugs, chickens fertilize soil, everyone wins. The catch is that chickens don't distinguish between a pest and a plant.

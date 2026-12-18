@@ -1,37 +1,9 @@
 [
   {
-    "slug": "carol-thompson",
-    "name": "Carol Thompson",
-    "title": "Backyard Flocks",
-    "specialty": "Backyard Flocks",
-    "bio": "Carol Thompson is the byline used at Chicken Keeper Guide for articles on keeping a small backyard flock: breeds, daily care and the first year. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "tom-henderson",
-    "name": "Tom Henderson",
-    "title": "Flock Health",
-    "specialty": "Flock Health",
-    "bio": "Tom Henderson is the byline used at Chicken Keeper Guide for articles on poultry health, common diseases, biosecurity and when to call a vet. It is a pen name, not a veterinarian; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "janet-wilson",
-    "name": "Janet Wilson",
-    "title": "Egg Production",
-    "specialty": "Egg Production",
-    "bio": "Janet Wilson is the byline used at Chicken Keeper Guide for articles on egg production, laying cycles and breed selection. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "mike-carter",
-    "name": "Mike Carter",
-    "title": "Coops",
-    "specialty": "Coops",
-    "bio": "Mike Carter is the byline used at Chicken Keeper Guide for articles on coop design and building: space, ventilation and predator proofing. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "sarah-mills",
-    "name": "Sarah Mills",
-    "title": "Homestead Chickens",
-    "specialty": "Homestead Chickens",
-    "bio": "Sarah Mills is the byline used at Chicken Keeper Guide for articles on chickens in a homestead or garden system: foraging, compost and pest control. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+    "slug": "editorial-team",
+    "name": "Chicken Keeper Guide Editorial Team",
+    "title": "Editorial team",
+    "specialty": "Chicken Keeper Guide",
+    "bio": "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
   }
 ]

@@ -19,10 +19,10 @@ faqs:
    a: "It varies significantly by breed. Production breeds like Golden Comets or Leghorns can start as early as 16-18 weeks. Heritage breeds like Dominiques or Australorps typically take 20-24 weeks. Silkies and some ornamental breeds might not lay until 7-9 months. Season matters too: chicks hatched in late summer may delay their first lay until the following spring due to shortening daylight hours."
  - q: "Do I need a rooster for my hens to lay eggs?"
    a: "No. Hens lay eggs regardless of whether a rooster is present. A rooster is only needed if you want fertilized eggs for hatching chicks. Many municipalities that allow backyard hens specifically prohibit roosters, so check your local ordinances before you ever consider keeping one."
-author: "Sarah Mills"
-author_slug: "sarah-mills"
-author_title: "Homestead Chickens"
-author_bio: "Sarah Mills is the byline used at Chicken Keeper Guide for articles on chickens in a homestead or garden system: foraging, compost and pest control. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most chick losses in the first weeks come from problems that looked fine at a glance. The brooder temperature was "about right." The water was clean. The feed was there. Baby chicks exist on a knife's edge for the first few weeks of their lives, and vague is the enemy. Put a thermometer at chick height, check it at each end of the brooder, and look at the chicks themselves at least twice a day.

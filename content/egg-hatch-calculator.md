@@ -3,8 +3,8 @@ title: "Egg Incubation Calculator: Hatch Date, Candling & Lockdown Schedule"
 hide_title: true
 date: "2026-06-10"
 slug: "egg-incubation-calculator"
-author: "Janet Wilson"
-author_slug: "janet-wilson"
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
 categories: ["Hatching Eggs"]
 description: "Free egg incubation calculator for chickens, ducks, quail, turkeys, and more. Get your hatch date, first candling date, and lockdown day in seconds."
 faqs:

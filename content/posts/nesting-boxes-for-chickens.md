@@ -19,10 +19,10 @@ faqs:
    a: "The boxes themselves should be inside the coop where hens feel safe and protected. The egg collection door, however, should open from outside the coop. This lets you gather eggs quickly without going through the main door, which is cleaner and more convenient."
  - q: "At what age do hens start using nesting boxes?"
    a: "Most hens begin laying between 18 and 24 weeks of age depending on breed. You can introduce fake eggs or golf balls to the boxes a couple of weeks before that window so pullets start associating the boxes with laying before their first egg arrives."
-author: "Tom Henderson"
-author_slug: "tom-henderson"
-author_title: "Flock Health"
-author_bio: "Tom Henderson is the byline used at Chicken Keeper Guide for articles on poultry health, common diseases, biosecurity and when to call a vet. It is a pen name, not a veterinarian; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A hen refusing her nesting box isn't being stubborn. She's telling you something's broken. Maybe the box is too small, too bright, lacks privacy, or sits in the wrong spot, chickens have weirdly specific demands about where they'll lay. Fix this problem and you'll collect clean eggs from the same spots every morning. Mess it up and you're hunting eggs in corners, under feeders, and places you'd rather forget exist.

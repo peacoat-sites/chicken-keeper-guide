@@ -19,10 +19,10 @@ faqs:
    a: "Most pullets begin laying between 18 and 22 weeks. Production strains tend toward the earlier end of that range. Heritage birds sometimes take until 24 weeks. The first eggs are often small and occasionally double-yolked or oddly shaped as the pullet's system gets calibrated. Give it two to three weeks and things usually normalize."
  - q: "Do Rhode Island Red roosters need special management?"
    a: "More than some breeds, yes. RIR roosters can be assertive toward other roosters and occasionally toward people. Socialization from a young age helps, but temperament also has a genetic component. Keep only one rooster per flock unless you have significant space. A ratio of one rooster to 8 to 12 hens keeps the hens from being over-mated. If a rooster shows consistent aggression toward people, especially toward children, that's a bird you cull or rehome. It rarely gets better on its own."
-author: "Janet Wilson"
-author_slug: "janet-wilson"
-author_title: "Egg Production"
-author_bio: "Janet Wilson is the byline used at Chicken Keeper Guide for articles on egg production, laying cycles and breed selection. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Walk into almost any farm store during chick days and ask which breed beginners should start with. You'll walk out with a Rhode Island Red in your brooder box. That reputation is well earned. But new keepers often get blindsided by things nobody mentioned, like the split between production and heritage strains, molting pauses, and bossy roosters. Let's talk about the whole picture.

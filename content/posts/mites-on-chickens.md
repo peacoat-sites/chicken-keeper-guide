@@ -19,10 +19,10 @@ faqs:
     a: "Food-grade diatomaceous earth is safe for chickens in small amounts, particularly in dust baths. The concern is respiratory: fine silica dust is not good for anyone's lungs, chicken or human, to breathe in quantity. Don't dump large amounts of DE in an enclosed coop and let birds kick it up into the air. Use it mixed into dust bath areas where it's closer to the ground, and wear a dust mask when you're applying it."
   - q: "My chickens free-range. Can I still treat them effectively?"
     a: "Yes, but it requires catching each bird individually, which takes more effort. A good handling setup helps enormously. Consider a temporary smaller pen or use the coop at night when birds are roosted and easier to catch. Don't let the challenge of catching free-range birds become an excuse to skip treatment or re-treatment. That second treatment is especially important, and you need to get every bird, not just the ones that were easy to grab."
-author: "Janet Wilson"
-author_slug: "janet-wilson"
-author_title: "Egg Production"
-author_bio: "Janet Wilson is the byline used at Chicken Keeper Guide for articles on egg production, laying cycles and breed selection. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You go out to collect eggs one morning and notice your best layer, the big Barred Rock who gives you an egg almost every single day, is sitting hunched in the corner of the nesting box looking miserable. You pick her up and part the feathers near her vent. What you see stops you cold: a gray, writhing mass of tiny insects packed so densely around the base of her feathers that the skin underneath looks raw and angry. That's northern fowl mite. And if you're seeing it on one bird, I promise you it's already on more of them.

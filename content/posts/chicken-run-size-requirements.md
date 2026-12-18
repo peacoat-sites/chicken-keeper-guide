@@ -19,10 +19,10 @@ faqs:
    a: "In some guidelines, yes, and the birds do use the coop floor during the day to a small degree. But in practical terms, I count them separately. Coop space is for sleeping and laying. Run space is for living, foraging, and movement. Don't try to stretch your run numbers by including the coop floor."
  - q: "What's the biggest run I've seen backyard keepers wish they'd built?"
    a: "Most keepers who stay with chickens for a few years end up wanting more room, and running out of space is one of the most common reasons people rebuild. Extra space is rarely regretted, while too little forces costly expansions. Build as big as your yard and budget allow on day one, and size the run and coop for the flock you expect to have in two years. Future you will be grateful."
-author: "Janet Wilson"
-author_slug: "janet-wilson"
-author_title: "Egg Production"
-author_bio: "Janet Wilson is the byline used at Chicken Keeper Guide for articles on egg production, laying cycles and breed selection. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A flock of six hens in a 6x6 foot run. Looks fine on paper, right? That's 36 square feet, or 6 square feet per bird. You'll see that exact number on dozens of websites and it technically hits the minimum recommendation. In practice, a 6x6 run for six standard-size chickens often results in bare dirt, stressed birds, and a pecking order enforced with blood. Space matters more than beginners realize. Those minimums printed in guides? They're the bare minimum to survive, not thrive.

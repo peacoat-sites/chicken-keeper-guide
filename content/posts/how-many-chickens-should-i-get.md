@@ -19,10 +19,10 @@ faqs:
    a: "Meat birds like Cornish Cross are usually kept separately from laying hens. They grow fast and are typically processed at 8 to 10 weeks, so they're a timed project rather than a permanent addition to your flock. Count their space and feed needs separately from your layers. Starting with 10 to 25 meat birds is a manageable first batch for a backyard operation."
  - q: "Is it better to start small and add more, or start with the right number from the beginning?"
    a: "Honestly, starting with your target number from the beginning is easier. Integrating new birds into an established flock takes real effort: you need a quarantine period of at least 30 days for new birds, and the pecking order reshuffling can be stressful for everyone. If you start with four and try to add two more a year later, expect a few weeks of chaos. It's doable, but not as smooth as getting your flock established all at once."
-author: "Carol Thompson"
-author_slug: "carol-thompson"
-author_title: "Backyard Flocks"
-author_bio: "Carol Thompson is the byline used at Chicken Keeper Guide for articles on keeping a small backyard flock: breeds, daily care and the first year. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people start with three chickens. Then they go to pick them up, see all those fluffy little faces, and come home with six. What starts as a sensible, practical decision often turns into what the chicken community calls "chicken math," where keepers end up pricing out a second coop before they expected to. So before you get swept up in the cuteness, let's talk numbers in a real, grounded way so you can make a decision you won't regret, whether you're starting from scratch or expanding an existing flock.

@@ -19,10 +19,10 @@ faqs:
    a: "A healthy hen can live 8 to 10 years, but peak egg production drops off significantly after years 2 and 3. By year 4 most hens are laying at 30 to 50 percent of their peak capacity. What you do with older hens is a personal decision every keeper eventually faces, and there's no single right answer."
  - q: "What's the biggest mistake beginners make?"
    a: "Skimping on coop size and predator protection. Every experienced chicken keeper has a story about the night a predator got in. Hardware cloth, a sturdy latch with a carabiner or padlock, and a covered run are worth every penny. The other big one is buying too many breeds at once from too many sources before you understand flock dynamics. Start simple, learn the basics, then expand."
-author: "Mike Carter"
-author_slug: "mike-carter"
-author_title: "Coops"
-author_bio: "Mike Carter is the byline used at Chicken Keeper Guide for articles on coop design and building: space, ventilation and predator proofing. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Your neighbor shows up at your fence one Saturday morning holding a cardboard box with holes punched in the lid. Inside: six fluffy Buff Orpington chicks, peeping like crazy. She got them on impulse at the feed store, her landlord said absolutely not, and now she's looking at you with that face. That's how a lot of people get into chickens. Maybe that's you right now, staring at a box of chicks with zero idea what to do next. The good news is you're not in over your head. Chickens are genuinely one of the more forgiving livestock animals a beginner can start with, but they do have real needs, and getting those basics right in the first few months sets the tone for everything.

@@ -19,10 +19,10 @@ faqs:
    a: "They're one of the best choices for beginners. They're hardy, friendly, not prone to going broody constantly, and they lay well. The only beginner trap is expecting uniform results. Their variability in appearance and egg color can feel chaotic to someone who wants predictability. If you want consistency, pair a couple of Easter Eggers with a more uniform breed like a Barred Rock or Black Australorp."
  - q: "How do I tell a rooster Easter Egger from a pullet as a chick?"
    a: "It's hard, honestly. Easter Egger chicks are notoriously difficult to sex based on appearance alone because they come in so many color variations. Hatcheries typically offer sexed Easter Eggers at 90-95% accuracy. By 6-8 weeks, males will show noticeably thicker legs, more upright posture, and the beginnings of pointed saddle feathers. If you're really uncertain, wait until 10-12 weeks and look for the development of a more pronounced pea comb and the first appearance of pointed hackle feathers around the neck."
-author: "Mike Carter"
-author_slug: "mike-carter"
-author_title: "Coops"
-author_bio: "Mike Carter is the byline used at Chicken Keeper Guide for articles on coop design and building: space, ventilation and predator proofing. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Hold an Easter Egger egg up to different light and the color can change. A shell that looks teal in natural light can look aqua under a kitchen fluorescent and almost sage in a dim henhouse. That is the appeal and the frustration of Easter Eggers for beginners: they are wonderfully unpredictable, endlessly variable, and somehow exactly what most backyard flocks need. To judge an egg's true color, check it in daylight next to an egg you already know.

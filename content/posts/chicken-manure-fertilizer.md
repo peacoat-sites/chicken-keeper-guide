@@ -20,10 +20,10 @@ faqs:
    a: "Absolutely. Over-application builds up phosphorus and potassium levels in soil over time, which can create nutrient imbalances and make it harder for plants to take up other minerals. If you're spreading hundreds of pounds per small bed every single year, it's worth getting a soil test every two or three years. Your local cooperative extension office usually does them for $15 to $25."
  - q: "My chicken manure smells terrible. What am I doing wrong?"
    a: "Strong ammonia smell usually means too much nitrogen with not enough carbon, or the pile is too wet. Add dry brown material (straw, wood shavings, dry leaves) and turn it to introduce oxygen. If you're storing fresh manure before composting, keep it covered to reduce moisture and contain odors."
-author: "Carol Thompson"
-author_slug: "carol-thompson"
-author_title: "Backyard Flocks"
-author_bio: "Carol Thompson is the byline used at Chicken Keeper Guide for articles on keeping a small backyard flock: breeds, daily care and the first year. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most backyard chicken keepers treat manure like a waste problem. That's the wrong way to think about it. Chicken manure is the single best thing that can happen to a vegetable garden, and many keepers wish they had understood that from the start rather than years in.

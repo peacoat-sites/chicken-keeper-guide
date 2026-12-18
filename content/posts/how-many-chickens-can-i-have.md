@@ -19,10 +19,10 @@ faqs:
    a: "This depends on your setup, but 10 to 12 well-housed birds is a manageable solo operation for most people. Beyond that, daily chores, cleaning rotations, and health monitoring start to take a meaningful chunk of time. Thirty birds on a small property is not a weekend hobby. It's a part-time job. A good test is to time your daily routine of feeding, watering, egg collection, and a quick health check, then multiply the cleaning and bedding work for the larger flock before you commit."
  - q: "Can I keep ducks with my chickens and does that count toward my limit?"
    a: "Ducks and chickens can coexist, with some caveats: ducks make a mess of water, they need different nutrition (no added niacin in standard layer feed isn't enough for ducks), and they can bully or be bullied depending on breed. Whether ducks count toward your bird limit depends entirely on how your local ordinance is written. Some say 'chickens,' some say 'poultry,' some say 'fowl.' Read the exact language and call to confirm."
-author: "Janet Wilson"
-author_slug: "janet-wilson"
-author_title: "Egg Production"
-author_bio: "Janet Wilson is the byline used at Chicken Keeper Guide for articles on egg production, laying cycles and breed selection. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've done your research, you've watched the YouTube videos, and you've already mentally named a few of your future hens. Now you're staring at your backyard trying to figure out the actual number you can keep without running into trouble with your neighbor, your city code enforcement officer, or your own sanity. It's a more complicated question than it looks, and the answer you'll find on most hatchery websites, "get at least three," leaves out about 90% of what you actually need to know.

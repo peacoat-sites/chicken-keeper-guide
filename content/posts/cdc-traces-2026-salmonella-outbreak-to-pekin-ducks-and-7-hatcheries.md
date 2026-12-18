@@ -7,10 +7,10 @@ description: "CDC investigates a multistate 2026 Salmonella outbreak linked to P
 image: "/img/heroes/17908033.jpg"
 categories: ["trending"]
 tags: ["salmonella", "buying chicks"]
-author: "Tom Henderson"
-author_slug: "tom-henderson"
-author_title: "Flock Health"
-author_bio: "Tom Henderson is the byline used at Chicken Keeper Guide for articles on poultry health, common diseases, biosecurity and when to call a vet. It is a pen name, not a veterinarian; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "cdc-traces-2026-salmonella-outbreak-to-pekin-ducks-and-7-hatcheries"
 affiliate_disclosure: false
 lastmod: 2026-11-16T16:00:00Z

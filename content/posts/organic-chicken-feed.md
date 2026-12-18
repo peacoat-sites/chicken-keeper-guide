@@ -20,10 +20,10 @@ faqs:
     a: "Organic feeds skip synthetic preservatives like ethoxyquin, which is why they're more vulnerable to moisture and heat. Store in a sealed metal container in a cool, dry location, buy in smaller quantities so you rotate through it faster, and check the milling date on the bag when you purchase. Anything older than 3 months off the mill is already on borrowed time."
   - q: "Do I need to supplement hens on organic feed differently than conventional?"
     a: "Not really, as long as you're offering oyster shell free-choice on the side and they have access to fresh water always. One thing to watch: some organic soy-free feeds rely on peas for protein and may be lower in methionine, an amino acid hens need. If you're on a soy-free organic ration and you see feather pecking or slow molting, a methionine supplement or some black soldier fly larvae can help fill that gap."
-author: "Sarah Mills"
-author_slug: "sarah-mills"
-author_title: "Homestead Chickens"
-author_bio: "Sarah Mills is the byline used at Chicken Keeper Guide for articles on chickens in a homestead or garden system: foraging, compost and pest control. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Organic chicken feed costs more than conventional. Sometimes a lot more. And if you've just bought your first 50-pound bag of Scratch and Peck Feeds Cluckin' Good Organic Layer Mash for $42 versus the $18 Dumor bag sitting right next to it at Tractor Supply, you might be wondering whether you just made a very expensive rookie mistake.

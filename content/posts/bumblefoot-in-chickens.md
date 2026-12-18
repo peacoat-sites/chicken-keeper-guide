@@ -19,10 +19,10 @@ faqs:
    a: "Some people do use fish antibiotics or medications from farm supply stores, and I understand the appeal when vets are hard to find or expensive. But without a proper diagnosis and sensitivity test, you risk using the wrong antibiotic, under-dosing, or contributing to antibiotic resistance. For severe cases, please see a vet. For mild cases, topical antibiotic ointment without a prescription is appropriate and effective."
  - q: "What does bumblefoot look like in the early stages?"
    a: "Early bumblefoot typically looks like a small, round, dark or black scab on the foot pad, specifically on the ball of the foot. The scab might be anywhere from the size of a BB to a pea. The surrounding tissue looks mostly normal with minimal or no swelling. The chicken may not even be limping yet. This is exactly the stage you want to catch it."
-author: "Carol Thompson"
-author_slug: "carol-thompson"
-author_title: "Backyard Flocks"
-author_bio: "Carol Thompson is the byline used at Chicken Keeper Guide for articles on keeping a small backyard flock: breeds, daily care and the first year. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Mild bumblefoot is treated with topical antibiotic ointment after soaking, while severe cases need oral antibiotics prescribed by a vet.** Plain triple antibiotic ointment (without pain relief, which contains a compound toxic to birds) goes under a bandage for early and moderate cases. Oral antibiotics, usually Baytril or trimethoprim-sulfa, typically run 7 to 14 days, and some require discarding eggs for a set period.

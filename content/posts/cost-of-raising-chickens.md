@@ -19,10 +19,10 @@ faqs:
     a: "Startup coop and run construction, by a significant margin. Done right, with quality materials and genuine predator protection, it's a $500-$1,000 investment before you account for anything else. The ongoing feed cost is real but manageable; it's the upfront infrastructure that trips people up."
   - q: "How long do hens lay eggs, and how does that affect the cost calculation?"
     a: "Hens typically lay well for two to three years, with peak production in years one and two. After that, production drops significantly but doesn't stop entirely. Many backyard keepers keep hens past their peak, which increases the cost-per-egg ratio. If you're purely cost-focused, rotating in new pullets every two years and rehoming older hens makes the most financial sense, though that's a complicated calculation most people don't want to do."
-author: "Tom Henderson"
-author_slug: "tom-henderson"
-author_title: "Flock Health"
-author_bio: "Tom Henderson is the byline used at Chicken Keeper Guide for articles on poultry health, common diseases, biosecurity and when to call a vet. It is a pen name, not a veterinarian; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Many new chicken keepers discover that their "cheap" backyard egg setup costs $1,400 or more before a single hen lays her first egg.  It is easy to assume that buying an $89 starter coop and six chicks at $4.99 each from the local feed store is a smart, frugal approach. That assumption tends not to hold up.

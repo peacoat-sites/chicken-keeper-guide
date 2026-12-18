@@ -19,10 +19,10 @@ faqs:
     a: "Most chicks are fully feathered and can tolerate ambient temperatures around 65°F without supplemental heat by 5-6 weeks old. If your outdoor temperatures are warmer than that, transition earlier. Don't go by age alone; go by feather coverage and watch how they behave when you turn the lamp off briefly."
   - q: "Is a red heat lamp better than a white one for chicks?"
     a: "The theory is that red light reduces pecking because chicks see blood less clearly. The honest answer is that the evidence is anecdotal and the effect is probably minor in a properly managed brooder with appropriate stocking density. Ceramic heat emitters (no light at all) are a better choice if you want to reduce stress and let chicks sleep normally."
-author: "Carol Thompson"
-author_slug: "carol-thompson"
-author_title: "Backyard Flocks"
-author_bio: "Carol Thompson is the byline used at Chicken Keeper Guide for articles on keeping a small backyard flock: breeds, daily care and the first year. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Overheating kills more brooder chicks than most beginners expect, and it is easy to cause by accident. Say a 250-watt red heat lamp hangs about 18 inches above the bedding because a quick web search said that was about right. If the brooder is small, the whole floor ends up hot. Chicks pile into one corner and pant, and that panting is the warning sign. Check for it in the first hours and again the next day, and raise the lamp or add space before any chicks are lost.

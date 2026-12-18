@@ -19,10 +19,10 @@ faqs:
    a: "Possibly. Some hens, particularly from hatcheries with mixed quality control, have reproductive abnormalities and will never lay. But the more common culprits are late hatch dates (a hen hatched in August or September may not reach laying age until November or December, just as days shorten and lay onset gets suppressed), breed maturity timeline (Orpingtons and other heavy breeds can take 6 to 8 months to start), or a molt so early and subtle you missed it. Give her until she's 9 months old in good light conditions before assuming a real problem."
  - q: "Should I be worried about egg production dropping in my older hens?"
    a: "A 2-year-old hen lays roughly 80% of what she laid at her peak. By year 3, you're often looking at 50 to 60%. Winter amplifies this. An older hen who gave you 5 eggs a week in her first summer might give you one or two a week in her third winter even with supplemental light. This is normal aging, not illness. If production drops suddenly and dramatically outside of the normal seasonal pattern, especially accompanied by behavior changes, that warrants a health check."
-author: "Mike Carter"
-author_slug: "mike-carter"
-author_title: "Coops"
-author_bio: "Mike Carter is the byline used at Chicken Keeper Guide for articles on coop design and building: space, ventilation and predator proofing. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You go out to the coop on a cold December morning, lift the nesting box lid, and find exactly nothing. Again. Six hens. Reliable all spring and summer. And now it's been three weeks since you've seen more than one or two eggs on a good day. Something's wrong. Has to be.

@@ -19,10 +19,10 @@ faqs:
    a: "It's not toxic, but it's nutritionally poor. Think of it as junk food. A handful of scratch as an afternoon treat is fine and useful in winter since digesting corn generates some body heat. Making it a significant part of the diet dilutes protein and micronutrient intake. If you see a drop in egg production, watery droppings, or birds that look underweight, scratch overfeeding is often one of the first things to check."
  - q: "Do I need to feed oyster shell if I'm using layer feed?"
    a: "Layer feed already contains added calcium, but some high-producing hens need more. Thin or pitted eggshells are a sign the hen isn't getting enough calcium for her output. Keeping oyster shell available free-choice costs almost nothing and removes the guesswork. Hens are good at self-regulating calcium intake. You're not going to cause calcium toxicity by offering free-choice oyster shell alongside layer feed."
-author: "Sarah Mills"
-author_slug: "sarah-mills"
-author_title: "Homestead Chickens"
-author_bio: "Sarah Mills is the byline used at Chicken Keeper Guide for articles on chickens in a homestead or garden system: foraging, compost and pest control. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most new chicken keepers walk into a feed store for the first time, stare at a wall of bags labeled "starter," "grower," "layer," "flock raiser," and "finisher," and leave with whatever has the prettiest rooster on the label. It happens more than you'd think. The wrong feed won't always cause an obvious crisis right away, but over months it'll show up as poor egg production, weak shells, slow growth, rough feathering, and birds that just look tired. Understanding what's actually in those bags is one of the most practical moves you can make for your flock.

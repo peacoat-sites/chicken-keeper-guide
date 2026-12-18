@@ -3,8 +3,8 @@ title: "Chicken Keeping Glossary: 37 Terms Explained in Plain English"
 date: 2026-07-15
 slug: "glossary"
 description: "Every chicken keeping term you keep running into, defined in plain English. 37 definitions, alphabetical, written for beginners."
-author: "Mike Carter"
-author_slug: "mike-carter"
+author: "Chicken Keeper Guide Editorial Team"
+author_slug: "editorial-team"
 lastmod: 2026-07-16
 ---
 

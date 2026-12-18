@@ -1,0 +1,97 @@
+{
+ "steps": {
+  "title": "Check a panting bird step by step",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Check the air and place",
+   "",
+   "Look at face and eyes",
+   "Check tail and body",
+   "",
+   "Avoid unnecessary handling",
+   "Watch it or call a vet"
+  ],
+  "watch": {
+   "4": "Tail bobbing is the sign to act on fastest.",
+   "7": "Egg binding can become fatal in hours, so a straining hen that doesn't pass an egg needs a vet the same day."
+  }
+ },
+ "decide": {
+  "title": "Work out what the panting means",
+  "intro": "Answer a few quick questions about the bird to see what the signs point to.",
+  "start": "weather",
+  "nodes": {
+   "weather": {
+    "q": "Is the bird panting in hot weather or in cool conditions?",
+    "hint": "Cool conditions includes panting at night or after the air has cooled.",
+    "options": [
+     {
+      "label": "Hot weather",
+      "next": "signs"
+     },
+     {
+      "label": "Cool weather or at night",
+      "next": "cool_panting"
+     }
+    ]
+   },
+   "signs": {
+    "q": "Which of these does the bird show?",
+    "hint": "Rattling or gurgling breath, sneezing, discharge, tail bobbing, swollen or tender belly.",
+    "options": [
+     {
+      "label": "Tail bobbing or rattling",
+      "next": "tail_bob"
+     },
+     {
+      "label": "Discharge or sneezing",
+      "next": "discharge"
+     },
+     {
+      "label": "Swollen or tender belly, or straining",
+      "next": "belly"
+     },
+     {
+      "label": "None of these, breathing is quiet",
+      "next": "heat_stress"
+     }
+    ]
+   },
+   "cool_panting": {
+    "tone": "stop",
+    "tag": "Get it checked",
+    "title": "Panting in cool weather",
+    "text": "Panting that continues in cool weather is a different problem and needs attention now.",
+    "cost": ""
+   },
+   "tail_bob": {
+    "tone": "stop",
+    "tag": "Call a vet",
+    "title": "Tail bobbing with breathing",
+    "text": "Tail bobbing with each breath signals real respiratory distress, not simple heat stress. Call a vet.",
+    "cost": ""
+   },
+   "discharge": {
+    "tone": "warn",
+    "tag": "Vet if it lasts",
+    "title": "Discharge or sneezing",
+    "text": "Discharge or sinus swelling usually needs treatment beyond fresh litter. Call a vet if breathing problems last more than a day.",
+    "cost": ""
+   },
+   "belly": {
+    "tone": "stop",
+    "tag": "Same-day vet",
+    "title": "Swollen belly or straining",
+    "text": "Egg binding can become fatal in hours, so a straining hen that doesn't pass an egg needs a vet the same day.",
+    "cost": ""
+   },
+   "heat_stress": {
+    "tone": "ok",
+    "tag": "Likely heat stress",
+    "title": "Quiet panting in heat",
+    "text": "Heat panting is quiet and steady. Move the bird into shade, offer cool water, and watch whether it settles within an hour or two.",
+    "cost": ""
+   }
+  }
+ }
+}

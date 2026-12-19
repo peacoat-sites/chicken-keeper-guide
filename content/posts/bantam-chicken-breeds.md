@@ -1,5 +1,5 @@
 ---
-title: "Best Bantam Chicken Breeds For Small Backyards"
+title: "Best Bantam Chicken Breeds for Small Backyards"
 date: 2026-06-17T10:02:35.782960+00:00
 draft: false
 description: "Discover the most popular bantam chicken breeds, their unique traits, sizes, and temperaments to help you choose the perfect small chicken for your flock."

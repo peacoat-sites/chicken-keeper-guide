@@ -1,5 +1,5 @@
 ---
-title: "When To Switch Your Chickens From Starter Feed"
+title: "When to Switch Your Chickens From Starter Feed"
 date: 2026-05-27T06:36:41.758065+00:00
 draft: false
 description: "Layer feed vs starter feed: Compare nutrition, cost, and benefits of each poultry feed type to choose the best option for your flock's growth stage."

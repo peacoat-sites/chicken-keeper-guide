@@ -1,5 +1,5 @@
 ---
-title: "The Calmest Chicken Breeds For Backyard Flocks"
+title: "The Calmest Chicken Breeds for Backyard Flocks"
 date: 2026-05-21T02:38:53.246058+00:00
 draft: false
 description: "Discover the friendliest chicken breeds perfect for backyard flocks. Learn which breeds are calm, docile, and great with kids to find your ideal feathered compa"

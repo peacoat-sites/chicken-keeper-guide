@@ -1,5 +1,5 @@
 ---
-title: "Best Nesting Boxes For Happy, Productive Hens"
+title: "Best Nesting Boxes for Happy, Productive Hens"
 date: 2026-05-27T17:18:09.248694+00:00
 draft: false
 description: "Discover the best nesting boxes for chickens to maximize egg production and keep your flock comfortable. Learn sizes, materials, and installation tips."

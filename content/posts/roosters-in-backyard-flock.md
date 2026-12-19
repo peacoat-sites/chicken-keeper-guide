@@ -1,5 +1,5 @@
 ---
-title: "Why Roosters Matter In Your Backyard Flock"
+title: "Why Roosters Matter in Your Backyard Flock"
 date: 2026-06-04T12:19:11.915227+00:00
 draft: false
 description: "Discover how to keep roosters in your backyard flock, from their benefits and behaviors to managing crowing and integrating them peacefully with hens."

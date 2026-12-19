@@ -1,5 +1,5 @@
 ---
-title: "Keep Chickens Out Of Your Vegetable Garden"
+title: "Keep Chickens Out of Your Vegetable Garden"
 date: 2026-06-11T09:20:07.203428+00:00
 draft: false
 description: "Discover how to use chickens in your vegetable garden to control pests, fertilize soil, and boost yields while keeping your plants safe from scratching and over"

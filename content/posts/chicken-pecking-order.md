@@ -1,5 +1,5 @@
 ---
-title: "Why Your Chickens Fight For Pecking Order"
+title: "Why Your Chickens Fight for Pecking Order"
 date: 2026-05-26T23:59:33.041373+00:00
 draft: false
 description: "Discover how the chicken pecking order works, why it matters for flock health, and tips to reduce aggression and keep your chickens happy and stress-free."

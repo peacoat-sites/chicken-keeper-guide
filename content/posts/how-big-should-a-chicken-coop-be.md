@@ -1,5 +1,5 @@
 ---
-title: "The Right Chicken Coop Size For Your Flock"
+title: "The Right Chicken Coop Size for Your Flock"
 date: 2026-05-23T04:51:33.717776+00:00
 draft: false
 description: "Find out exactly how big your chicken coop should be with our easy sizing guide. Learn space requirements per bird to keep your flock healthy and happy."

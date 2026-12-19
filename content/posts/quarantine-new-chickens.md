@@ -1,5 +1,5 @@
 ---
-title: "How Long To Quarantine New Chickens Before Introduction"
+title: "How Long to Quarantine New Chickens Before Introduction"
 date: 2026-05-22T07:59:11.915575+00:00
 draft: false
 description: "Learn how to properly quarantine new chickens to protect your flock from disease. Follow our expert tips to keep your birds safe and healthy during isolation."

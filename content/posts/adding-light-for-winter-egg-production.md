@@ -72,7 +72,7 @@ Some people will tell you that supplementing light delays molt, which is true bu
 
 Not every breed cares equally about this. Production breeds, your Leghorns, Golden Comets, ISA Browns, will respond fast and dramatically, often returning to around 90% production within about two weeks of starting the light program. Heritage breeds are more variable. Dominiques tend to come back more slowly, and Buckeyes may barely budge until January regardless of light schedule. Silkies, Easter Eggers, and most ornamental breeds may not respond strongly at all.
 
-I'll be honest: if winter production is your main goal, heritage breeds make this harder than the hatchery descriptions imply. They're wonderful birds for a hundred other reasons, but "good winter layer" is a stretch for many of them, light or no light.
+If winter production is the main goal, heritage breeds make this harder than the hatchery descriptions imply. They're wonderful birds for a hundred other reasons, but "good winter layer" is a stretch for many of them, light or no light.
 
 ## The Welfare Debate
 

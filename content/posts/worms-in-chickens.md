@@ -92,7 +92,7 @@ None of these symptoms are definitive on their own. A bird losing weight could h
 
 ## Treatment Options: The Practical Reality
 
-The research here is a little frustrating for backyard keepers in the United States, and I'll be direct about why. There are no FDA-approved anthelmintics (wormers) specifically licensed for laying hens in the US. That means any worming treatment you use on a laying hen is technically an extra-label use, which legally requires a veterinarian's prescription and guidance.
+The research here is a little frustrating for backyard keepers in the United States. There are no FDA-approved anthelmintics (wormers) specifically licensed for laying hens in the US. That means any worming treatment used on a laying hen is technically an extra-label use, which legally requires a veterinarian's prescription and guidance.
 
 The practical reality is that many keepers use over-the-counter products. I'm not recommending you bypass your vet. What I am saying is that you should understand the landscape.
 

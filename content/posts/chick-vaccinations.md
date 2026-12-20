@@ -63,7 +63,7 @@ For most backyard keepers in areas without a recent Newcastle outbreak and with 
 
 This one operates differently. Cocci vaccines (the most common brand is Coccivac) work by exposing chicks to controlled doses of live oocysts, letting them build immunity gradually. The important thing to understand: if you vaccinate against coccidiosis, you cannot use medicated starter feed at the same time. Medicated starter contains amprolium, which interferes with coccidiosis vaccination by limiting the very exposure the vaccine depends on. A lot of people make this mistake.
 
-I'll be honest, for most backyard flocks on non-commercial ground that aren't under intense density pressure, good management (dry bedding, not overcrowding, gradual outdoor exposure) controls cocci about as well as vaccination does. But if you're brooding chicks on soil that's had chickens on it before, or you're dealing with recurring wet-bedding issues, the vaccine is worth considering.
+For most backyard flocks on non-commercial ground that aren't under intense density pressure, good management (dry bedding, not overcrowding, gradual outdoor exposure) controls cocci about as well as vaccination does. But if you're brooding chicks on soil that's had chickens on it before, or you're dealing with recurring wet-bedding issues, the vaccine is worth considering.
 
 ## What to Actually Do, and Why
 

@@ -48,7 +48,7 @@ There is no universal answer to how many chickens you can have. The number that 
 | Free range or large run | 4 sq ft indoor | 50+ sq ft or unlimited | The outdoor space compensates enormously |
 | Heavy breeds (Orpingtons, Brahmas) | 6-8 sq ft | 15-20 sq ft | Larger bodies need more room to move comfortably |
 
-The most commonly cited guideline is 4 square feet of indoor coop space per bird and 10 square feet of outdoor run space per bird. Those numbers are reasonable minimums, but I want to be honest with you: birds kept at those minimums will have a lower quality of life than birds given more room, and crowding is one of the primary drivers of pecking, feather pulling, and disease transmission.
+The most commonly cited guideline is 4 square feet of indoor coop space per bird and 10 square feet of outdoor run space per bird. Those numbers are reasonable minimums, but birds kept at those minimums will have a lower quality of life than birds given more room, and crowding is one of the primary drivers of pecking, feather pulling, and disease transmission.
 
 Here's a more useful framework:
 

@@ -48,7 +48,7 @@ Why does this matter practically? Feed costs, coop space requirements, egg size,
 | Dutch Bantam | True Bantam | ~200 | Active, not broody | Egg production |
 | Cochin Bantam | True Bantam | 100-150 | Very docile, broody | Brooding/pet |
 
-I'll be honest: not all bantams are worth your time, and the popular ones aren't always the best.
+Not all bantams are worth your time, and the popular ones aren't always the best.
 
 **Silkies** are the breed everyone defaults to. Fluffy, weird-looking, docile. They make exceptional broody hens and will hatch basically anything you put under them, including duck eggs. Their eggs are small but they lay reasonably well through spring and early summer. The downsides are real though: their foot feathering is a mud magnet, they're practically blind in wet weather because their crest flops over their eyes, and they're so calm that dominant birds will bully them relentlessly in a mixed flock. Keep them with their own kind or with other gentle breeds.
 

@@ -90,7 +90,7 @@ Easter Eggers are generally hardy birds. Because they're hybrids with a wide gen
 
 **Respiratory illness** is the most common issue in backyard flocks generally. Keep coops well-ventilated but draft-free. Ammonia buildup from wet bedding is a major respiratory irritant. Use the deep litter method or clean frequently, especially in wet seasons.
 
-**External parasites**, particularly mites and lice, affect Easter Eggers like any other chicken. Check under wings and around the vent area monthly. Keep food-grade diatomaceous earth in dust bath areas as a preventive measure. Some keepers also stock [Vet-Rx Poultry Remedy](https://amzn.to/VetRxPoultry) (affiliate link) for respiratory support.
+**External parasites:** Particularly mites and lice, affect Easter Eggers like any other chicken. Check under wings and around the vent area monthly. Keep food-grade diatomaceous earth in dust bath areas as a preventive measure. Some keepers also stock [Vet-Rx Poultry Remedy](https://amzn.to/VetRxPoultry) (affiliate link) for respiratory support.
 
 **Egg-laying issues** are worth watching in high-production periods. Egg binding can affect any layer. If a hen is straining, sitting puffed up, or hasn't laid in more than 48 hours, a warm 20-minute soak can help. Keep a poultry-specific calcium supplement on hand, especially for older hens.
 

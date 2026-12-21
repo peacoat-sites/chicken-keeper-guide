@@ -1,0 +1,118 @@
+{
+ "steps": {
+  "title": "Collect eggs from the coop",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Bring a cushioned basket",
+   "Check every nest and the floor",
+   "Lift each egg gently from below",
+   "Look over each egg",
+   "Separate dirty, stained, or soft eggs",
+   "Close the coop door behind you",
+   "Refrigerate eggs as soon as possible"
+  ],
+  "watch": {
+   "2": "Eggs laid on the floor are a separate problem.",
+   "7": "Set your fridge thermometer and check it, because many home fridges run warmer than people assume."
+  }
+ },
+ "decide": {
+  "title": "Which problem are you seeing?",
+  "intro": "Answer a few questions to find the fix that fits your flock.",
+  "start": "problem",
+  "nodes": {
+   "problem": {
+    "q": "What problem are you seeing?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Hens are eating eggs",
+      "next": "eat_check"
+     },
+     {
+      "label": "Shells are soft or thin",
+      "next": "out_soft"
+     },
+     {
+      "label": "A hen keeps sitting on nests",
+      "next": "broody_check"
+     },
+     {
+      "label": "Hens fight over nest boxes",
+      "next": "out_crowd"
+     }
+    ]
+   },
+   "eat_check": {
+    "q": "Is one hen the culprit?",
+    "hint": "Watch who is near the nests when eggs go missing or break.",
+    "options": [
+     {
+      "label": "Yes, one hen is doing it",
+      "next": "out_one_hen"
+     },
+     {
+      "label": "Not sure",
+      "next": "out_eating_general"
+     }
+    ]
+   },
+   "broody_check": {
+    "q": "Do you want chicks from her clutch?",
+    "hint": "",
+    "options": [
+     {
+      "label": "No",
+      "next": "out_broody_move"
+     },
+     {
+      "label": "Yes",
+      "next": "out_broody_keep"
+     }
+    ]
+   },
+   "out_one_hen": {
+    "tone": "warn",
+    "tag": "Separate the hen",
+    "title": "Separate the egg-eating hen",
+    "text": "If one hen is the culprit, a few keepers use a pullet nest or a temporary separation. There's no single guaranteed fix.",
+    "cost": ""
+   },
+   "out_eating_general": {
+    "tone": "warn",
+    "tag": "Change the routine",
+    "title": "Tighten the collection routine",
+    "text": "Collect more often, and keep nests dark and private. Make sure the diet includes enough calcium, and remove any broken egg immediately.",
+    "cost": ""
+   },
+   "out_soft": {
+    "tone": "warn",
+    "tag": "Check the feed",
+    "title": "Check calcium and the flock",
+    "text": "Soft shells are often a calcium or timing issue. Check the feed and provide oyster shell free choice. A pattern across several hens warrants a closer look at the whole flock.",
+    "cost": ""
+   },
+   "out_broody_move": {
+    "tone": "warn",
+    "tag": "Move her out",
+    "title": "Move the broody hen",
+    "text": "Move her to a separate pen or a dark box with food and water for a few days. Then return her to the flock.",
+    "cost": ""
+   },
+   "out_broody_keep": {
+    "tone": "ok",
+    "tag": "Let her sit",
+    "title": "Let the hen sit",
+    "text": "Let her sit and be prepared for a few weeks of minimal collection in that nest. She will sometimes bite when you reach in.",
+    "cost": ""
+   },
+   "out_crowd": {
+    "tone": "ok",
+    "tag": "Add a nest box",
+    "title": "Add another nest box",
+    "text": "Add another box, or make sure there is roughly one nest box for every four or five hens. Flocks vary, and some hens prefer a particular box.",
+    "cost": ""
+   }
+  }
+ }
+}

@@ -72,7 +72,7 @@ Then there's bedding. If you're using the deep litter method in a walk-in coop, 
 
 Scratch grains, oyster shell for calcium, occasional treats. Another $5-$10 per month on average if you're doing this right. Grit too, if your birds don't have access to natural ground. Not a big expense, a $10 bag lasts a small flock several months, but it's another thing people forget to budget.
 
-Healthcare costs are where people get genuinely blindsided. Keepers can generally expect at least one significant health situation per year across a flock of six. Respiratory infections, wry neck from vitamin deficiency, bumblefoot, egg binding. A vet visit for a chicken runs $50-$150 at an avian vet, and not every town has one within a reasonable drive. Many keepers learn to treat a number of common conditions at home. Vetericyn Poultry Care spray ($14 on Amazon) is a commonly recommended staple to keep on hand. Tylan Soluble powder for respiratory infections, around $18, is a cost-effective option that experienced keepers rely on heavily.  Unexpected losses are a reality of keeping a flock.
+Healthcare costs are where people get blindsided. Keepers can generally expect at least one significant health situation per year across a flock of six. Respiratory infections, wry neck from vitamin deficiency, bumblefoot, egg binding. A vet visit for a chicken runs $50-$150 at an avian vet, and not every town has one within a reasonable drive. Many keepers learn to treat a number of common conditions at home. Vetericyn Poultry Care spray ($14 on Amazon) is a commonly recommended staple to keep on hand. Tylan Soluble powder for respiratory infections, around $18, is a cost-effective option that experienced keepers rely on heavily.  Unexpected losses are a reality of keeping a flock.
 
 A realistic monthly operating cost for six laying hens: $38-$60 per month, or roughly $450-$720 per year.
 
@@ -84,7 +84,7 @@ Over a year, six hens might produce 100-130 dozen eggs. At current grocery store
 
 Your annual operating cost is $450-$720. Your first-year cost, amortized over four years (optimistic hen lifespan for production), adds another $250-$330 per year. Total annual cost is somewhere between $700 and $1,050 in a realistic scenario.
 
-The math only works if the eggs are valued at premium price and the flock performs well. Most backyard setups do not pay for themselves in any reasonable timeframe when counting labor, even at minimum wage. What they do provide is eggs you know the provenance of, a connection to your food, genuine entertainment, and a hobby that's genuinely absorbing. If those benefits matter, the cost is justified. 
+The math only works if the eggs are valued at premium price and the flock performs well. Most backyard setups do not pay for themselves in any reasonable timeframe when counting labor, even at minimum wage. What they do provide is eggs you know the provenance of, a connection to your food, genuine entertainment, and a hobby that's absorbing. If those benefits matter, the cost is justified. 
 
 ## Where You Can Save (And Where You Shouldn't)
 
@@ -92,7 +92,7 @@ Skimping on coop construction and predator protection is the most expensive mist
 
 Feed quality matters, but the difference between a $22 bag of Purina Layena and the cheapest bulk layer pellet at your co-op isn't going to be dramatic. What matters more is freshness and whether the feed has been stored properly. Old, moldy feed is a health problem.
 
-Where you genuinely can save:
+Where it is possible to save:
 
 **Breed selection.** A production red or ISA Brown costs $4-$6 as a chick and lays 280-300 eggs per year. An ornamental or rare breed might cost $20-$60 as a pullet and lay 150-200 eggs. If eggs are the primary goal, stick with sex-linked production breeds. Breeds kept for egg color, such as Easter Eggers, are a fine choice for a colorful basket, but they are not production machines, so budget for fewer eggs per hen.
 

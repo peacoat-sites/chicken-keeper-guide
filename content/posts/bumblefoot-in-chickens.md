@@ -16,7 +16,7 @@ faqs:
  - q: "Do I have to cut out the core to treat bumblefoot?"
    a: "For Tier 1 cases, no. Soaking, topical antibiotics, and consistent clean bandaging is often enough to resolve early-stage cases without any cutting. For Tier 2 cases with an established plug, removing the core gives you a much better chance of success because antibiotics have a hard time penetrating the dense caseous material."
  - q: "Can I use human antibiotics to treat bumblefoot?"
-   a: "Some people do use fish antibiotics or medications from farm supply stores, and I understand the appeal when vets are hard to find or expensive. But without a proper diagnosis and sensitivity test, you risk using the wrong antibiotic, under-dosing, or contributing to antibiotic resistance. For severe cases, please see a vet. For mild cases, topical antibiotic ointment without a prescription is appropriate and effective."
+   a: "Some people do use fish antibiotics or medications from farm supply stores, and the appeal is understandable when vets are hard to find or expensive. But without a proper diagnosis and sensitivity test, there is a risk of using the wrong antibiotic, under-dosing, or contributing to antibiotic resistance. For severe cases, a vet visit is recommended. For mild cases, topical antibiotic ointment without a prescription is appropriate and effective."
  - q: "What does bumblefoot look like in the early stages?"
    a: "Early bumblefoot typically looks like a small, round, dark or black scab on the foot pad, specifically on the ball of the foot. The scab might be anywhere from the size of a BB to a pea. The surrounding tissue looks mostly normal with minimal or no swelling. The chicken may not even be limping yet. This is exactly the stage you want to catch it."
 author: "Chicken Keeper Guide Editorial Team"
@@ -56,7 +56,7 @@ Bumblefoot occurs across breeds but is most common in heavier dual-purpose birds
 
 Not every dark spot on a chicken's foot is bumblefoot, and not every bumblefoot case requires surgery. Learning to grade severity before you reach for the scalpel saves stress for both you and your bird.
 
-For practical home treatment, I think in three tiers:
+For practical home treatment, it helps to think in three tiers:
 
 **Tier 1: Early.** A small, dark scab on the foot pad with mostly normal surrounding tissue. No significant swelling. The chicken walks without much of a limp. The scab is flat or only slightly raised. This is very treatable at home with soaking, topical antibiotics, and good bandaging.
 
@@ -102,7 +102,7 @@ Get your supplies together before you catch the bird. Chasing a chicken down twi
 
 ## When to Call a Vet (And What to Expect)
 
-Let me be direct: a lot of chicken keeping content online massively understates how often bumblefoot requires veterinary care. Not because the infection itself is always severe, but because people wait too long.
+To be direct: a lot of chicken keeping content online massively understates how often bumblefoot requires veterinary care. Not because the infection itself is always severe, but because people wait too long.
 
 If you're looking at a foot that's hot, hard, and swollen to the point that the toes are being spread apart, or if there's any discoloration moving up the leg, that bird needs a vet. Joint involvement, called septic arthritis, is painful, debilitating, and very hard to reverse once it sets in.
 
@@ -116,7 +116,7 @@ Oral antibiotics for bumblefoot typically run 7 to 14 days. The vet may culture 
 
 - [vet finder tool](https://www.aav.org/search/custom.asp?id=1803)
 
-Prevention is genuinely easier than treatment, and most of it comes down to coop management that's good for your flock across the board.
+Prevention is easier than treatment, and most of it comes down to coop management that's good for your flock across the board.
 
 **Roost design:** Use 2x4 lumber laid flat, with the 4-inch side up. This lets the chicken's toes wrap around naturally while their foot pads rest flat. Sand the roost smooth. Set roost height at 18 to 24 inches for heavy breeds, up to 36 inches for lighter ones. Provide ramps or steps if needed.
 

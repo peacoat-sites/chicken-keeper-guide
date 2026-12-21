@@ -14,7 +14,7 @@ faqs:
  - q: "Should I separate a sick chicken from the flock right away?"
    a: "Yes, always. Separation reduces stress on the sick bird, prevents bullying from healthy birds, and contains potential contagion. Even if it turns out to be something non-contagious like egg binding or crop impaction, the sick bird will recover faster without competition for food and water."
  - q: "Can chickens recover from respiratory illness on their own?"
-   a: "Sometimes, but I wouldn't count on it. Mild Mycoplasma infections can become chronic rather than clearing completely, meaning the bird becomes a carrier who can infect new birds you introduce. If you hear rattling, bubbling, or see discharge alongside breathing changes, a course of Tylan (tylosin) or doxycycline prescribed by a vet is usually the right call."
+   a: "Sometimes, but it's not something to count on. Mild Mycoplasma infections can become chronic rather than clearing completely, meaning the bird becomes a carrier who can infect new birds introduced to the flock. If rattling, bubbling, or discharge appears alongside breathing changes, a course of Tylan (tylosin) or doxycycline prescribed by a vet is usually the right call."
  - q: "What does a normal chicken dropping look like?"
    a: "Normal droppings are brown and firm with a white urate cap. Cecal droppings are dark, smelly, and almost liquid, normal once or twice a day. Yellow-green, watery, or bloody droppings are not normal. If you're unsure, search 'normal chicken poop chart' and compare visually."
  - q: "My hen is sitting in the nesting box all day. Is she sick or broody?"
@@ -85,7 +85,7 @@ Acting fast matters. Here's the sequence to follow every time a bird doesn't loo
 
 **Step 5: Provide supportive care while you figure out the cause.** Warm environment (a heat lamp set to one side so she can self-regulate), fresh water with electrolytes, and a probiotic supplement. [Rooster Booster Poultry Cell](https://www.amazon.com/s?k=rooster+booster+poultry+cell&tag=contentportfo-20) is a liquid vitamin and mineral supplement worth keeping on hand specifically for sick birds, so you aren't hunting for supplies while a hen declines. *Note: This site may earn a commission on qualifying Amazon purchases.*
 
-**Step 6: Call a vet if you see respiratory symptoms, neurological signs, bloody droppings, or if she's not eating after 24 hours.** I know some people resist vet visits for chickens, but a fecal float test and basic bloodwork can tell you in 20 minutes what you'd spend a week guessing. A poultry-savvy vet is worth finding before you need one.
+**Step 6: Call a vet if you see respiratory symptoms, neurological signs, bloody droppings, or if she's not eating after 24 hours.** Some people resist vet visits for chickens, but a fecal float test and basic bloodwork can provide answers in 20 minutes that might otherwise take a week of guessing. A poultry-savvy vet is worth finding before one is needed.
 
 **Step 7: Decide on biosecurity.** If you suspect contagious disease, treat the flock as potentially exposed. Hold off on new birds, clean waterers and feeders with diluted bleach, and monitor everyone closely for 10 to 14 days.
 

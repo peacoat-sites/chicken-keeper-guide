@@ -35,7 +35,7 @@ In a backyard flock, this same system plays out every single day. The hierarchy 
 
 The pecking order is never truly done. It reshuffles when you add a new bird, lose one, move to a new coop, or introduce a rooster. Even seasonal changes like molt or a drop in egg production can trigger low-level social recalibration. Adding new birds without proper introduction can destabilize a flock that's been established for years.
 
-Rank depends on age, size, breed temperament, and individual personality. A large Brahma can be a total pushover while a small Easter Egger runs the whole show. You genuinely can't predict it in advance.
+Rank depends on age, size, breed temperament, and individual personality. A large Brahma can be a total pushover while a small Easter Egger runs the whole show. It can't be predicted in advance.
 
 ## The Difference Between Normal Hierarchy and Actual Bullying
 
@@ -61,7 +61,7 @@ If you've got a bird being drawn to blood, remove her from the flock immediately
 
 Most pecking order problems aren't really about hierarchy at all. They're resource management problems. When birds have to compete for limited food, water, or space, the hierarchy becomes volatile and aggressive.
 
-**Feeder and waterer space.** The rule is 1 linear inch of feeder space per bird, but I'd push that to 2-3 inches per bird to reduce competition. One small feeder for eight hens means the dominant birds guard it and the lowest-ranked ones may not get adequate nutrition. Weak birds make easy targets.
+**Feeder and waterer space.** The rule is 1 linear inch of feeder space per bird, but 2-3 inches per bird is better for reducing competition. One small feeder for eight hens means the dominant birds guard it and the lowest-ranked ones may not get adequate nutrition. Weak birds make easy targets.
 
 **Square footage.** The absolute minimum is 4 square feet per bird inside the coop and 10 square feet in the run. Those are minimums, not goals. Crowded birds are stressed birds, and stressed birds fight more. If your run is tight, the low-ranking birds have nowhere to escape, and that's when you start seeing real injuries.
 

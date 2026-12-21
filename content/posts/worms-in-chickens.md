@@ -14,9 +14,9 @@ faqs:
  - q: "Can humans get worms from chickens?"
    a: "The worms that infect chickens are generally not the same species that infect humans, and direct transmission is rare. That said, you should always wash your hands after handling birds or cleaning the coop, and don't walk barefoot in a chicken run. Salmonella and Campylobacter are a much more realistic concern than worm transmission, and good hygiene covers you for all of it."
  - q: "How often should I worm my chickens?"
-   a: "There's no universal right answer, and I'd push back on anyone who gives you a hard schedule without knowing your setup. Flocks on fixed bare-dirt runs in humid climates may need treatment twice a year. Flocks on well-managed rotational pasture may not need treatment at all in a given year. The honest answer is to monitor with fecal floats and treat when indicated rather than on a calendar."
+   a: "There's no universal right answer, and a hard schedule given without knowing the setup should be treated with caution. Flocks on fixed bare-dirt runs in humid climates may need treatment twice a year. Flocks on well-managed rotational pasture may not need treatment at all in a given year. The best approach is to monitor with fecal floats and treat when indicated rather than on a calendar."
  - q: "Are there natural or herbal wormers that actually work?"
-   a: "Some herbs like pumpkin seeds, black seed oil, and wormwood get mentioned frequently in chicken-keeping communities. The evidence for their effectiveness as standalone treatments in established infections is not convincing. Pumpkin seeds contain cucurbitacin, which has shown some anti-parasitic properties in studies, but not at levels that constitute reliable treatment. I wouldn't use them as a primary strategy if I knew my birds had a real infection. As a supportive addition to a clean management program? Probably harmless."
+   a: "Some herbs like pumpkin seeds, black seed oil, and wormwood get mentioned frequently in chicken-keeping communities. The evidence for their effectiveness as standalone treatments in established infections is not convincing. Pumpkin seeds contain cucurbitacin, which has shown some anti-parasitic properties in studies, but not at levels that constitute reliable treatment. They are not a sound primary strategy when a flock is known to have a real infection. As a supportive addition to a clean management program? Probably harmless."
  - q: "What's the egg withdrawal period for fenbendazole?"
    a: "There's no officially established FDA withdrawal period because fenbendazole isn't approved for laying hens in the US. The commonly observed informal standard among backyard keepers and many avian vets is 14 days after the last treatment dose. Some err on the side of 17 to 21 days to be safe. If you're selling eggs or giving them to people who don't know about the treatment, 14 to 17 days minimum. When in doubt, talk to the vet who prescribed the medication."
 author: "Chicken Keeper Guide Editorial Team"
@@ -63,17 +63,17 @@ The life cycles vary, but here's the short answer: mostly from the ground, and m
 
 Roundworms and cecal worms spread through a direct fecal-oral route. An infected bird passes eggs in her droppings. Those eggs contaminate the soil, feeder area, or bedding. Another bird pecks around, ingests eggs, and the cycle continues. Roundworm eggs can survive in soil for years under the right conditions. If you've ever had worms in your flock and haven't taken steps to break the cycle, you can assume the ground is still contaminated.
 
-Earthworms are an important transport host for several species, including cecal worms and gapeworms. Earthworms ingest the parasite eggs from the soil, and when your chickens eat the earthworms, they pick up the larvae. This is one of those genuinely uncomfortable trade-offs in chicken keeping. Foraging on pasture is good for your birds in a lot of ways, but it also exposes them to parasites at a rate that confined birds don't experience.
+Earthworms are an important transport host for several species, including cecal worms and gapeworms. Earthworms ingest the parasite eggs from the soil, and when your chickens eat the earthworms, they pick up the larvae. This is one of those uncomfortable trade-offs in chicken keeping. Foraging on pasture is good for your birds in a lot of ways, but it also exposes them to parasites at a rate that confined birds don't experience.
 
 Birds in constantly rotating fresh pasture have a natural advantage because they're not continually re-infecting themselves in the same contaminated ground. Birds on a fixed run, especially one with bare dirt, are in a different situation. The worm pressure in that kind of environment can be relentless.
 
-New birds are another major vector. I don't care how healthy a bird looks when you buy her. Quarantine new additions for a minimum of 30 days, and consider getting a fecal float done during that window. It costs around $25 to $40 at most vets and it tells you exactly what you're dealing with.
+New birds are another major vector. How healthy a bird looks at purchase does not matter. Quarantine new additions for a minimum of 30 days, and consider getting a fecal float done during that window. It costs around $25 to $40 at most vets and it tells you exactly what you're dealing with.
 
 ---
 
 ## Diagnosing Worms: What Actually Works
 
-Here's where I'll push back on the "treat everything routinely" approach that some keepers take. Routine worming without knowing what you're dealing with is better than ignoring the problem entirely, but it's not ideal. Different wormers target different parasites, and you're better off knowing what you have.
+Some keepers take a "treat everything routinely" approach, and there are good reasons to push back on it. Routine worming without knowing what you're dealing with is better than ignoring the problem entirely, but it's not ideal. Different wormers target different parasites, and you're better off knowing what you have.
 
 **Fecal flotation** is the gold standard for a backyard keeper. You collect fresh droppings from several birds, mix them in a flotation solution (zinc sulfate is common), and a technician examines the sample under a microscope. It will tell you whether eggs are present and what type. Many poultry vets, university extension offices, and even some online mail-in services offer this. [Merck Veterinary Manual](https://www.merckvetmanual.com) has a good overview of how fecal flotation works if you want to understand the process.
 
@@ -94,7 +94,7 @@ None of these symptoms are definitive on their own. A bird losing weight could h
 
 The research here is a little frustrating for backyard keepers in the United States. There are no FDA-approved anthelmintics (wormers) specifically licensed for laying hens in the US. That means any worming treatment used on a laying hen is technically an extra-label use, which legally requires a veterinarian's prescription and guidance.
 
-The practical reality is that many keepers use over-the-counter products. I'm not recommending you bypass your vet. What I am saying is that you should understand the landscape.
+The practical reality is that many keepers use over-the-counter products. This is not a recommendation to bypass a vet. The point is that it helps to understand the landscape.
 
 **Fenbendazole (Safeguard)** is probably the most widely used wormer in backyard flocks. Safeguard Goat Wormer at 10% concentration is the formulation most people use. The typical approach is 1 ml per 5 pounds of body weight given orally for 5 consecutive days. It's effective against roundworms, cecal worms, and some capillary worms. It does not treat tapeworms or gapeworms reliably.
 
@@ -142,7 +142,7 @@ Clean, dry conditions in the coop and run matter more than most people think. Wo
 
 Diatomaceous earth comes up constantly in chicken-keeping circles. The evidence for its effectiveness against internal parasites is not strong. It may have some benefit as a dust bath additive for external parasites, but don't rely on it for worms. The research here is mixed at best.
 
-Fermented feed has shown some interesting preliminary results in reducing parasite loads, possibly because of its effect on gut microbiome and pH. I'd call this promising but not proven at the scale that justifies treating it as a primary control strategy.
+Fermented feed has shown some interesting preliminary results in reducing parasite loads, possibly because of its effect on gut microbiome and pH. This is promising but not proven at the scale that justifies treating it as a primary control strategy.
 
 The best tool you have is your eyes and a relationship with a poultry vet. Know your birds individually well enough to spot the one that's not quite right. That early catch is the difference between a mild infection you treat and clear, and a serious infestation that has caused lasting damage.
 

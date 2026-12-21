@@ -10,7 +10,7 @@ slug: "how-big-should-a-chicken-coop-be"
 affiliate_disclosure: false
 faqs:
  - q: "Can I keep 6 chickens in a 4x4 coop?"
-   a: "Technically, 16 square feet for 6 birds works out to about 2.7 square feet per bird. That's too small for standard breeds in most climates. You might get away with it for bantams with extensive run access, but for standard hens I'd consider that a welfare problem waiting to happen. At minimum, a 6-bird standard flock needs a 4x6 or 5x6 coop. If you're in a cold climate, push to 6x6 or larger."
+   a: "Technically, 16 square feet for 6 birds works out to about 2.7 square feet per bird. That's too small for standard breeds in most climates. It might work for bantams with extensive run access, but for standard hens it is a welfare problem waiting to happen. At minimum, a 6-bird standard flock needs a 4x6 or 5x6 coop. In a cold climate, push to 6x6 or larger."
  - q: "Does coop size affect egg production?"
    a: "Yes, indirectly but meaningfully. Overcrowded hens experience chronic stress, which elevates cortisol levels and suppresses laying. The connection isn't always obvious, but it's real. If production drops during a stretch when birds are shut in more than usual, such as a cold snap, compare the floor space per bird to the guidelines for your breed and climate. If your birds are laying poorly for no obvious nutritional or health reason, look hard at their living conditions."
  - q: "How do I calculate coop size if I plan to expand my flock later?"
@@ -35,7 +35,7 @@ The 4 square feet rule isn't wrong exactly. It's just incomplete. It assumes you
 
 Chickens don't just sleep in the coop. They establish a social hierarchy inside it, they retreat there during storms, they spend days at a time in it during hard winters, and they lay eggs in it. All of that behavior requires space. Crowded birds get stressed. Stressed birds peck. Pecking escalates. Before long you've got bloody hens and a morale problem that's very hard to reverse.
 
-The minimum I recommend for birds that have reliable daily access to a run or free-range area is 4 square feet of floor space per bird. But if you're in a northern climate where birds spend weeks inside during cold snaps, push that to 6 to 8 square feet per bird, especially for heavier breeds like Brahmas or Jersey Giants that simply take up more room.
+The recommended minimum for birds that have reliable daily access to a run or free-range area is 4 square feet of floor space per bird. But in a northern climate where birds spend weeks inside during cold snaps, that should increase to 6 to 8 square feet per bird, especially for heavier breeds like Brahmas or Jersey Giants that simply take up more room.
 
 Take a flock of 16 birds in a 10x12 coop as an example. That's 120 square feet, or 7.5 square feet per bird. In a cold northern January, when birds may spend days inside, that extra room is worth every inch.
 
@@ -45,7 +45,7 @@ Most size guides focus exclusively on floor space, and that's a mistake. Chicken
 
 **Roost space:** Plan for at least 8 to 10 inches of linear roost space per bird. A 4-foot roost bar serves 4 to 6 birds comfortably. Roost bars should be at least 18 inches off the ground and, if you have multiple bars, stagger them in a staircase pattern rather than directly above each other. Directly stacked bars lead to the top birds pooping on the ones below, which sounds funny until you're cleaning a hen's eyes at midnight.
 
-**Ceiling height:** I recommend a minimum of 4 feet at the lowest point inside the coop, and 6 feet where you'll be doing daily chores. Standing hunched over while changing waterers or collecting eggs gets old within about a week. Build for your own comfort too, not just the birds'.
+**Ceiling height:** A minimum of 4 feet at the lowest point inside the coop is recommended, and 6 feet where daily chores will be done. Standing hunched over while changing waterers or collecting eggs gets old within about a week. Build for personal comfort too, not just the birds'.
 
 **Nesting boxes:** These don't usually count toward floor space since they're mounted on the wall, but they do affect the functional feel of the interior. One box for every 3 to 4 hens is the standard, and that standard actually holds up. Five boxes for 16 hens generally prevents crowding at nesting time. Size them at 12x12 inches for standard breeds, 14x14 for large breeds. Line them with something soft that holds shape. [Nesting box pads](https://www.amazon.com/s?k=chicken+nesting+box+pads) are easier to maintain than loose straw.
 
@@ -55,7 +55,7 @@ Not all chickens are built the same. A Serama bantam weighs about half a pound. 
 
 **For bantam breeds** (Silkies, Serama, Dutch Bantams): 2 to 3 square feet per bird works fine with good run access. These small birds use vertical space well and tend to be less aggressive about territory.
 
-**For standard light breeds** (Leghorns, Anconas, Campines): 4 square feet per bird is genuinely fine as long as they're outside most of the day. These are active, flight-oriented birds that don't handle confinement well anyway.
+**For standard light breeds** (Leghorns, Anconas, Campines): 4 square feet per bird is fine as long as they're outside most of the day. These are active, flight-oriented birds that don't handle confinement well anyway.
 
 **For standard heavy breeds** (Orpingtons, Plymouth Rocks, Wyandottes, Australorps): 4 to 5 square feet minimum, 6 preferred. These birds are calmer but they take up space and they produce more body heat, which matters for ventilation planning.
 
@@ -87,7 +87,7 @@ If you're building from scratch, [a solid resource like Storey's Guide to Raisin
 
 The coop size question can't be answered honestly without talking about the run. These two spaces are a system, not independent units.
 
-The generally accepted minimum for a run is 10 square feet per bird for standard breeds. In practice, 15 to 20 square feet per bird is where you start to see genuinely healthy, low-stress outdoor behavior. Birds scratch properly, establish a pecking order without constant fighting, and actually forage instead of just pacing.
+The generally accepted minimum for a run is 10 square feet per bird for standard breeds. In practice, 15 to 20 square feet per bird is where healthy, low-stress outdoor behavior starts to appear. Birds scratch properly, establish a pecking order without constant fighting, and actually forage instead of just pacing.
 
 If your run is generous and your birds use it daily, your coop can be closer to the minimums. If your run is small or your birds are confined there in bad weather, your coop needs to compensate with extra interior space.
 

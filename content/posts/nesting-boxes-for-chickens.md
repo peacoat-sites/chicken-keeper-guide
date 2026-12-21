@@ -31,7 +31,7 @@ A hen refusing her nesting box isn't being stubborn. She's telling you something
 
 The conventional wisdom says one box per four to five hens. That's a decent starting point, but reality is messier. Chickens are creatures of habit, and they're competitive about certain boxes. Even with eight boxes for eight birds, you'll watch six of them line up for the same two.
 
-Too few boxes creates actual problems though. Hens lay on the floor. They break eggs trying to squeeze together. Worse, they start eating eggs out of sheer frustration. For 12 hens, I'd recommend at least three boxes. Four or five gives you real breathing room.
+Too few boxes creates actual problems though. Hens lay on the floor. They break eggs trying to squeeze together. Worse, they start eating eggs out of sheer frustration. For 12 hens, at least three boxes is recommended. Four or five gives real breathing room.
 
 If you're planning your whole setup from scratch, the guide on [how many chickens should I get](/how-many-chickens-should-i-get/) helps you sort out flock size before you build anything.
 
@@ -56,7 +56,7 @@ Height placement gets overlooked by beginners constantly. Mount boxes 18 to 24 i
 
 Wood is the standard for DIY nesting boxes and works well when built right. Untreated pine or plywood does the job. Skip pressure-treated lumber, chemicals get absorbed by eggs over time. The problem with wood is it's porous and harbors mites, especially red mites that hide in cracks during the day and feed on hens at night.
 
-Metal and plastic boxes are cleaner, easier to maintain, and don't hide mites the same way. Roll-out nesting boxes let eggs gently slide to a collection tray after being laid. They cost more upfront but genuinely cut down on breakage and egg eating. Worth it if you're done hunting for eggs.
+Metal and plastic boxes are cleaner, easier to maintain, and don't hide mites the same way. Roll-out nesting boxes let eggs gently slide to a collection tray after being laid. They cost more upfront but cut down on breakage and egg eating. Worth it for keepers who are done hunting for eggs.
 
 Bedding options inside the boxes are solid across the board:
 
@@ -113,7 +113,7 @@ Broody hens camping in boxes is another headache. A broody hen sits in one box a
 
 Egg eating usually starts with broken eggs in packed boxes. Once a hen figures out eggs are food, the behavior spreads fast. Roll-out boxes fix this most reliably. You can also darken the boxes more, raise the front lip higher, and collect eggs twice a day instead of once.
 
-Dirty eggs come down to two things: soiled bedding and hens sleeping in boxes overnight. Change bedding weekly minimum, more often in wet weather. If hens are roosting in boxes, verify roost bars are genuinely higher and block box access after dusk until they learn to roost right.
+Dirty eggs come down to two things: soiled bedding and hens sleeping in boxes overnight. Change bedding weekly minimum, more often in wet weather. If hens are roosting in boxes, verify roost bars are higher and block box access after dusk until they learn to roost right.
 
 ---
 

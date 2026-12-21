@@ -10,7 +10,7 @@ slug: "how-many-chickens-can-i-have"
 affiliate_disclosure: false
 faqs:
  - q: "Can I keep just one or two chickens?"
-   a: "You can, but I'd really discourage it. Chickens are social animals and single birds show measurable signs of stress and loneliness. Two birds is better, but risky: if one dies or becomes ill, you're left with a lone hen overnight. Three is the practical minimum. Five or six is where flock dynamics actually stabilize."
+   a: "You can, but it is strongly discouraged. Chickens are social animals and single birds show measurable signs of stress and loneliness. Two birds is better, but risky: if one dies or becomes ill, you're left with a lone hen overnight. Three is the practical minimum. Five or six is where flock dynamics actually stabilize."
  - q: "Do roosters count toward my bird limit?"
    a: "In most ordinances, yes. A cap of six birds means six total, hens and roosters combined. And in most residential zones, roosters aren't permitted at all. If you want fertilized eggs or a rooster for flock protection, check your local code carefully before assuming."
  - q: "My HOA says no chickens. Is there any way around it?"
@@ -67,11 +67,11 @@ Nesting boxes are a separate calculation. The standard recommendation is one box
 
 Here's something almost nobody warns you about upfront: the number of chickens you have affects the social stability of your flock, not just your space or feed budget.
 
-Chickens establish a pecking order. That's real, not a figure of speech. In a flock that's too small, say two or three birds, one hen can be relentlessly targeted by another with no way to escape. The victim has nowhere to hide and no allies. Three birds is often cited as a minimum, but I think five to six is a more stable starting point. There are enough birds to distribute the social pressure and enough movement in the hierarchy that no single bird gets singled out continuously.
+Chickens establish a pecking order. That's real, not a figure of speech. In a flock that's too small, say two or three birds, one hen can be relentlessly targeted by another with no way to escape. The victim has nowhere to hide and no allies. Three birds is often cited as a minimum, but five to six is a more stable starting point. There are enough birds to distribute the social pressure and enough movement in the hierarchy that no single bird gets singled out continuously.
 
 On the upper end, very large backyard flocks over twenty birds in a contained run start to develop a different problem: the pecking order becomes unstable because the birds can't all know each other well enough. You get more aggression, more injuries, more stress. If you want a larger flock, a bigger and more complex space with multiple feeding stations helps significantly.
 
-You might be wondering what to do if you want to add birds later. Adding to an established flock is always disruptive. New birds should be quarantined for at least 30 days before introduction and then introduced slowly, ideally by placing them in a visible but separated area so the flocks can see each other without contact. Even then, expect a few weeks of reshuffling and some conflict. I always say: if you think you want six chickens, start with six, not three that you plan to add to later.
+You might be wondering what to do if you want to add birds later. Adding to an established flock is always disruptive. New birds should be quarantined for at least 30 days before introduction and then introduced slowly, ideally by placing them in a visible but separated area so the flocks can see each other without contact. Even then, expect a few weeks of reshuffling and some conflict. A good rule of thumb: if the goal is six chickens, start with six, not three that are planned to be added to later.
 
 ## How Many Chickens Do You Need for Eggs?
 
@@ -88,7 +88,7 @@ Here's a simple planning table:
 | 3 dozen | 9 | 11-12 |
 | Daily egg or two for one person | 2 | 3 |
 
-If you're choosing breeds specifically for production, Rhode Island Reds, Black Sex-Links, and Australorps are your best options. If you want good layers who are also pleasant to keep, I'd point you toward Buff Orpingtons or Barred Plymouth Rocks. For someone who wants consistent, high-volume production in a small flock, four to six Black Sex-Links is hard to beat. They're calm, they lay through conditions that slow down fancier breeds, and they're good foragers.
+If you're choosing breeds specifically for production, Rhode Island Reds, Black Sex-Links, and Australorps are your best options. If you want good layers who are also pleasant to keep, Buff Orpingtons or Barred Plymouth Rocks are a good fit. For someone who wants consistent, high-volume production in a small flock, four to six Black Sex-Links is hard to beat. They're calm, they lay through conditions that slow down fancier breeds, and they're good foragers.
 
 ## The Predator Math You Have to Build Around
 
@@ -98,7 +98,7 @@ Predator pressure is real everywhere: urban, suburban, and rural. Raccoons, opos
 
 Before you decide on flock size, decide on your coop and run construction. Hardware cloth, not chicken wire, is what keeps birds safe. Half-inch 19-gauge hardware cloth on the run, an apron buried 12 inches horizontally around the perimeter, and a secure latch that requires two motions to open are your baseline. Raccoons can open simple slide latches.
 
-A well-protected coop for eight birds costs more to build than a flimsy coop for twenty, but losing twelve birds in a single night to a raccoon is a cost, financial and emotional, that most people only experience once before they take security seriously. If you want a good starting reference for coop design and flock management, [Storey's Guide to Raising Chickens](https://www.amazon.com/s?k=storey%27s+guide+to+raising+chickens&tag=contentportfo-20) is one of the most practical books I know of. *(This site may earn a commission on qualifying purchases.)*
+A well-protected coop for eight birds costs more to build than a flimsy coop for twenty, but losing twelve birds in a single night to a raccoon is a cost, financial and emotional, that most people only experience once before they take security seriously. For a good starting reference on coop design and flock management, [Storey's Guide to Raising Chickens](https://www.amazon.com/s?k=storey%27s+guide+to+raising+chickens&tag=contentportfo-20) is widely regarded as one of the most practical books available. *(This site may earn a commission on qualifying purchases.)*
 
 ## A Step-by-Step Process for Landing on Your Number
 
@@ -106,7 +106,7 @@ A well-protected coop for eight birds costs more to build than a flimsy coop for
 
 - [Erik Karits](https://www.pexels.com/@erik-karits-2093459)
 
-If you're ready to make an actual decision, here's how I'd walk you through it:
+If you're ready to make an actual decision, here's a step-by-step way to work through it:
 
 **Step 1: Check your local regulations.** Search "[your city/county] chicken ordinance" and call to confirm. Get the specifics in writing if you can. Ask about permit requirements and setback distances specifically.
 

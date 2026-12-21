@@ -28,7 +28,7 @@ lastmod: 2026-07-08
 
 If you're reading this, there's a good chance your local chicken-keeping group just blew up with scary news, or your neighbor lost their flock, or you saw a headline and typed "avian flu backyard chickens" into Google at 11pm. That reaction is common, and the urge to go check the coop right away makes sense. You want to know if your birds are at risk, what you can actually do, and whether you should be worried.
 
-Here's the short version: avian influenza is genuinely serious, and a lot of the advice floating around online is either too vague to act on or written for commercial operations with biosecurity budgets bigger than most people's mortgages. This is for the person with six hens and a garden coop, or maybe twenty birds in a mixed flock. Real information for real setups.
+Here's the short version: avian influenza is serious, and a lot of the advice floating around online is either too vague to act on or written for commercial operations with biosecurity budgets bigger than most people's mortgages. This is for the person with six hens and a garden coop, or maybe twenty birds in a mixed flock. Real information for real setups.
 
 ## What You're Actually Dealing With
 
@@ -48,9 +48,9 @@ The single most effective thing you can do is prevent direct and indirect contac
 
 Keep a dedicated pair of coop shoes or boots, and actually use them. Leave them at the coop door. Don't wear them to the feed store, don't wear them to your car, and definitely don't lend them to a visitor. This sounds obsessive until you've watched someone's entire flock get depopulated, and then it sounds like a very small inconvenience.
 
-Water is the biggest overlooked vector. Open buckets and pans that wild birds can access are a real problem. Covered poultry nipple waterers like the horizontal nipple systems from manufacturer Rent A Coop or the horizontal nipple kits you can build yourself with a standard PVC pipe are genuinely better from a biosecurity standpoint, not just convenience. If you're using rubber tubs in an open run, you're offering wild birds a drink.
+Water is the biggest overlooked vector. Open buckets and pans that wild birds can access are a real problem. Covered poultry nipple waterers like the horizontal nipple systems from manufacturer Rent A Coop or the horizontal nipple kits that can be built with a standard PVC pipe are better from a biosecurity standpoint, not just convenience. Rubber tubs in an open run offer wild birds a drink.
 
-Visitors are a real risk. I'm not saying you can never show your chickens to your kids' friends, but anyone who has been around other poultry before coming to your place should change shoes, and ideally outerwear, before walking into your coop or run area. Commercial operations post biosecurity signs. You don't have to go that far, but a light hose-down of boots before entry isn't unreasonable.
+Visitors are a real risk. This does not mean chickens can never be shown to the kids' friends, but anyone who has been around other poultry before coming to the property should change shoes, and ideally outerwear, before walking into the coop or run area. Commercial operations post biosecurity signs. Backyard keepers don't have to go that far, but a light hose-down of boots before entry isn't unreasonable.
 
 ## How to Spot Trouble Early
 
@@ -58,7 +58,7 @@ There's a short window between when HPAI shows up in your flock and when there's
 
 Sudden death is the biggest red flag. If you lose more than one bird in a short period with no obvious injury or predator evidence, HPAI should be on your differential list immediately. Other signs include: severe neurological symptoms like head tilting, loss of coordination, circling; extreme respiratory distress; sudden and dramatic drop in egg production; swelling of the head, face, or wattles; and purple or blue discoloration of the comb and wattles.
 
-If you see any combination of these, especially in multiple birds at once, stop going into the coop, and contact your state veterinarian's office or the USDA APHIS emergency line right away. I know it feels extreme. Do it anyway. The reporting process exists to help you, not just to document losses.
+If you see any combination of these, especially in multiple birds at once, stop going into the coop, and contact your state veterinarian's office or the USDA APHIS emergency line right away. It may feel extreme. Do it anyway. The reporting process exists to help you, not just to document losses.
 
 You can find your state vet contact through the USDA APHIS website. Keep it saved somewhere you can find it in an actual emergency.
 
@@ -70,7 +70,7 @@ Here it is: if HPAI is confirmed in your flock, will the government come and eut
 
 Yes, almost certainly. Depopulation is the standard response for confirmed HPAI in any flock, commercial or backyard. The goal is to stop the spread before it reaches neighboring flocks or commercial operations. There is an indemnity program through USDA that compensates flock owners for birds lost to depopulation, though the process can take time and the paperwork is not simple. Keeping basic records of your flock size and approximate value of your birds is worth doing ahead of time, not something you want to figure out during the worst week of your chicken-keeping life.
 
-I know the idea of losing an entire flock, including birds you've raised from chicks and named and kept for years, is genuinely devastating. It's not a clinical thing. Backyard keepers form real bonds with their birds, and no one should pretend otherwise.
+The idea of losing an entire flock, including birds raised from chicks and named and kept for years, is devastating. It's not a clinical thing. Backyard keepers form real bonds with their birds, and no one should pretend otherwise.
 
 That's exactly why prevention is worth the effort.
 

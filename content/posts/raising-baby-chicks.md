@@ -51,7 +51,7 @@ For bedding, pine shavings work best. Not newspaper (too slippery, causes leg in
 | Horizontal nipple waterers | ~$10 | Pack of 10 | Inexpensive long-term water solution |
 | Heat lamp + infrared bulb | Variable | Ongoing | Requires secure clamp and bungee-cord backup |
 
-Get chick starter with 18-20% protein. Whether you want medicated or unmedicated has been debated in backyard chicken forums since the early 2000s. Here's my honest take: if your chicks came from a hatchery and were vaccinated for Marek's, don't use medicated feed (it can interfere with the vaccine response). If they weren't vaccinated, medicated starter adds amprolium, which helps protect against coccidiosis. If you don't know, ask. It's a simple question.
+Get chick starter with 18-20% protein. Whether you want medicated or unmedicated has been debated in backyard chicken forums since the early 2000s. The general guidance is this: if your chicks came from a hatchery and were vaccinated for Marek's, don't use medicated feed (it can interfere with the vaccine response). If they weren't vaccinated, medicated starter adds amprolium, which helps protect against coccidiosis. If you don't know, ask. It's a simple question.
 
 Purina Flock Raiser or Medicated Chick Starter are reliable choices. Reliable, available at Tractor Supply, and the nutrition profile is solid. Some people swear by organic or non-GMO feeds, and those are fine choices if you want them, but don't let anyone convince you that conventional chick starter is going to harm your birds. It won't.
 
@@ -73,7 +73,7 @@ Check for pasty butt twice daily for the first week. This is when poop dries and
 
 ## Brooder to Coop: Getting the Timing Right
 
-New keepers often ask when chicks can go outside, and the answer is genuinely "it depends." A good working rule: fully feathered (no more fluffy down showing, real feathers covering the body) and nighttime temps above 50°F consistently. For most breeds, that's around six to eight weeks. Cold-hardy breeds like Plymouth Rocks or Wyandottes transition more easily than Mediterranean breeds like Leghorns or Anconas, which handle cold less gracefully.
+New keepers often ask when chicks can go outside, and the answer is "it depends." A good working rule: fully feathered (no more fluffy down showing, real feathers covering the body) and nighttime temps above 50°F consistently. For most breeds, that's around six to eight weeks. Cold-hardy breeds like Plymouth Rocks or Wyandottes transition more easily than Mediterranean breeds like Leghorns or Anconas, which handle cold less gracefully.
 
 Don't just open the door and shove them out. Move the brooder or a heat source into the coop for a few days if temperatures are iffy. Let them get used to the space before they're expected to regulate their own temperature in it. And if you're integrating into a flock with existing adult hens, that's a whole separate conversation with its own set of landmines. Short version: wait until the chicks are close to adult size before direct contact, and expect pecking order drama for two to three weeks.
 

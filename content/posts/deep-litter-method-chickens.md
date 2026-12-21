@@ -85,12 +85,12 @@ A packed-earth floor can help avoid moisture problems.
 
 Most deep litter setups run a full cleanout once or twice a year. Spring is the natural time: you've got a full winter's worth of partially composted material, temperatures are rising (which accelerates the microbial activity in the pile's final weeks), and the garden needs amendments.
 
-The litter is ready to pull when it looks like dark, crumbly material with minimal recognizable manure or bedding structure. It will not smell like ammonia at this point; if anything, it smells like good compost. This stuff is genuinely good for the garden, too. High nitrogen, some phosphorus, decent organic matter. Pile it, let it hot-compost for another 4 to 6 weeks if you want to be safe with root vegetables, or use it directly on ornamentals and flower beds.
+The litter is ready to pull when it looks like dark, crumbly material with minimal recognizable manure or bedding structure. It will not smell like ammonia at this point; if anything, it smells like good compost. This stuff is good for the garden, too. High nitrogen, some phosphorus, decent organic matter. Pile it, let it hot-compost for another 4 to 6 weeks if you want to be safe with root vegetables, or use it directly on ornamentals and flower beds.
 
 After cleanout, leave a shovelful of the old material behind. It's inoculated with the microbes you've been cultivating, and it jump-starts the new litter faster than starting from scratch.
 
 ---
 
-The deep litter method genuinely works, and it genuinely reduces the labor of coop maintenance over the long run. But it rewards the keeper who pays attention, not the one who walks away and hopes for the best. Get your moisture situation solved before you start, keep a bag of shavings within arm's reach all winter, and trust your nose more than any schedule.
+The deep litter method works, and it reduces the labor of coop maintenance over the long run. But it rewards the keeper who pays attention, not the one who walks away and hopes for the best. Get your moisture situation solved before you start, keep a bag of shavings within arm's reach all winter, and trust your nose more than any schedule.
 
 *Photo: [Brenda Timmermans](https://www.pexels.com/@brenda-timmermans-11680) via Pexels*

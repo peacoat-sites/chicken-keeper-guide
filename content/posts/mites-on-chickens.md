@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-You go out to collect eggs one morning and notice your best layer, the big Barred Rock who gives you an egg almost every single day, is sitting hunched in the corner of the nesting box looking miserable. You pick her up and part the feathers near her vent. What you see stops you cold: a gray, writhing mass of tiny insects packed so densely around the base of her feathers that the skin underneath looks raw and angry. That's northern fowl mite. And if you're seeing it on one bird, I promise you it's already on more of them.
+You go out to collect eggs one morning and notice your best layer, the big Barred Rock who gives you an egg almost every single day, is sitting hunched in the corner of the nesting box looking miserable. You pick her up and part the feathers near her vent. What you see stops you cold: a gray, writhing mass of tiny insects packed so densely around the base of her feathers that the skin underneath looks raw and angry. That's northern fowl mite. And if the mites are visible on one bird, they have almost certainly spread to others in the flock.
 
 Mites are one of those problems that sneaks up on you fast, then punishes you hard for missing it. Northern fowl mites can cause anemia in under three weeks, while red mites may drain birds gradually enough that a keeper doesn't notice until egg production drops significantly and birds start dying. Mites aren't a minor nuisance. They're a genuine flock health threat, and the faster you understand what you're actually dealing with, the better your odds of coming out the other side without losing birds.
 
@@ -72,7 +72,7 @@ Do this inspection at least monthly. Weekly if you've had a recent infestation, 
 
 ## Treatment That Actually Works
 
-Let me save you some time here. A lot of people start with diatomaceous earth (DE). It's not a primary treatment for an active infestation. By the time you're seeing what you saw on that Barred Rock, DE won't work fast enough. You need something that kills mites quickly.
+To save time: a lot of people start with diatomaceous earth (DE). It's not a primary treatment for an active infestation. By the time mites are visible, as on that Barred Rock, DE won't work fast enough. Something that kills mites quickly is needed.
 
 **Permethrin-based poultry dust or spray** is the workhorse treatment for northern fowl mite. Products like [Durvet Permethrin 10%](https://www.amazon.com/s?k=permethrin+poultry+dust&tag=contentportfo-20) diluted per label directions, or ready-to-use poultry dusts containing permethrin, work well. Dust the bird thoroughly, focusing on the vent area, under the wings, and the neck. Get down to the skin. Repeat in 7-10 days to catch the eggs that hatched after the first treatment. Permethrin doesn't kill mite eggs, only live mites. That repeat treatment isn't optional.
 
@@ -90,7 +90,7 @@ Strip everything out of the coop. All bedding, all nesting material, all loose d
 
 Some practical additions that help going forward:
 
-- A **dust bath with wood ash and diatomaceous earth** is genuinely useful as ongoing prevention. Chickens that can dust-bathe regularly have significantly lower mite loads. Make sure the bath is large enough for multiple birds and covered so it stays dry.
+- A **dust bath with wood ash and diatomaceous earth** is useful as ongoing prevention. Chickens that can dust-bathe regularly have significantly lower mite loads. Make sure the bath is large enough for multiple birds and covered so it stays dry.
 - **Inspect new birds before adding them to your flock.** Quarantine for 30 days minimum. New birds are the single most common way mites enter an established flock.
 - **Wild birds** carry mites too. Sparrows and starlings can introduce red mite to your coop if they're getting inside. Cover any gaps or entry points they might be using.
 - Check your flock **more frequently in warm months**. Mite populations explode in summer heat. A small manageable problem in May can be a full-blown infestation by July.

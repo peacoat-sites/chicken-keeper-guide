@@ -18,7 +18,7 @@ faqs:
  - q: "Do ISA Browns go broody?"
    a: "Rarely. The broodiness instinct has been largely bred out of commercial hybrids like ISA Browns. If you want to hatch eggs or raise chicks naturally, you'll need a different breed, or you'll need to incubate artificially."
  - q: "Are ISA Browns good for beginners?"
-   a: "Yes, genuinely. They're forgiving, calm, easy to handle, and their egg production is immediately rewarding for new keepers. Just go in knowing about the lifespan trade-off so you're not blindsided later."
+   a: "Yes. They're forgiving, calm, easy to handle, and their egg production is immediately rewarding for new keepers. Just go in knowing about the lifespan trade-off so you're not blindsided later."
  - q: "Can ISA Browns free range?"
    a: "They can and often love it. They're not particularly flighty or escape-prone. Standard predator precautions apply, and like any free-ranging bird they'll need a secure, covered run or constant supervision in areas with aerial predator pressure."
  - q: "Do ISA Browns lay in winter?"
@@ -52,13 +52,13 @@ These hens routinely lay 300 to 320 eggs per year in their first laying cycle. T
 
 The eggs themselves are medium to large, with a warm brown shell. Nothing unusual there. But the consistency is what people don't expect. With most heritage breeds, you'll see noticeable drops in winter even with supplemental lighting. ISA Browns are more resilient to that, especially in their first year. Not immune to it, but more resilient.
 
-Here's my contrarian take, and I'll own it: for a suburban keeper who primarily wants eggs, ISA Browns beat almost every heritage breed on a pure production-per-bird basis, and anyone telling you otherwise is probably more attached to their Dominiques than to math.
+Here's a contrarian take: for a suburban keeper who primarily wants eggs, ISA Browns beat almost every heritage breed on a pure production-per-bird basis, and anyone claiming otherwise is probably more attached to their Dominiques than to math.
 
 ## The Lifespan Problem Nobody Warns You About
 
 This is the part that gets people.
 
-Commercial hybrids like ISA Browns are bred to produce at such an accelerated rate that it puts enormous strain on their reproductive systems. A heritage hen might lay 200 eggs a year for five or six years. An ISA Brown lays 300+ in year one, noticeably less in year two, and by year three, many keepers are dealing with serious health problems: internal laying, egg yolk peritonitis, reproductive tumors, prolapsed vents. These aren't rare edge cases. They're common enough that I'd call them expected outcomes for a significant percentage of ISA Brown hens.
+Commercial hybrids like ISA Browns are bred to produce at such an accelerated rate that it puts enormous strain on their reproductive systems. A heritage hen might lay 200 eggs a year for five or six years. An ISA Brown lays 300+ in year one, noticeably less in year two, and by year three, many keepers are dealing with serious health problems: internal laying, egg yolk peritonitis, reproductive tumors, prolapsed vents. These aren't rare edge cases. They're common enough to count as expected outcomes for a significant percentage of ISA Brown hens.
 
 Reproductive disease in ISA Browns often shows up late. A hen with egg yolk peritonitis or an ovarian tumor can look normal until the problem is advanced, so deaths before three years old are a realistic outcome. Watch for the quieter warning signs: a hen who stands upright like a penguin, a swollen or hanging abdomen, weight loss despite a full crop, pale comb, lethargy, or a sudden drop in laying. Handle each hen now and then and feel the abdomen and keel, because changes there can show up before behavior does. If a hen shows any of these signs, separate her and call a vet who treats poultry.
 
@@ -88,7 +88,7 @@ Fresh water, access to grit if they're free-ranging, and a coop with adequate ve
 
 - [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283)
 
-You'll find them at most major hatcheries: Cackle Hatchery, Meyer Hatchery, Hoover's Hatchery. Tractor Supply Co. stocks them seasonally as well. Quality is generally consistent across sources because the genetics are so standardized, though I'd still lean toward a hatchery that vaccinates for Marek's disease as a baseline. It's an easy thing to ask when you're ordering.
+You'll find them at most major hatcheries: Cackle Hatchery, Meyer Hatchery, Hoover's Hatchery. Tractor Supply Co. stocks them seasonally as well. Quality is generally consistent across sources because the genetics are so standardized, though a hatchery that vaccinates for Marek's disease is the better baseline choice. It's an easy thing to ask when ordering.
 
 ---
 

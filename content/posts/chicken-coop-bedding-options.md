@@ -64,7 +64,7 @@ For nesting boxes, straw is often a better pick than shavings. Chickens shape it
 | Construction Sand | High (600-800 lbs) | 6x8 ft @ 3-4" deep | Excellent | Poor | No | Active scooping systems |
 | Cedar Shavings | Varies | Varies | Good | Good | Yes | Nesting boxes only (mite deterrent) |
 
-Construction sand, specifically coarse builder's sand, has a real cult following among chicken keepers, and I get why. It drains beautifully, dries fast, and makes cleaning oddly satisfying because you can scoop droppings out like a giant litter box using a kitty litter scoop or a fine-tined rake.
+Construction sand, specifically coarse builder's sand, has a real cult following among chicken keepers, and the appeal is easy to understand. It drains beautifully, dries fast, and makes cleaning oddly satisfying because droppings can be scooped out like a giant litter box using a kitty litter scoop or a fine-tined rake.
 
 The downsides are real though. Sand is heavy. Filling a 6x8 coop floor 3 to 4 inches deep takes somewhere around 600 to 800 pounds of sand. You're not doing that by yourself with a wheelbarrow unless you're very motivated. Sand also gets extremely cold in winter and doesn't provide much insulation. In climates with hard freezes, bare sand can contribute to frostbite risk in roosting birds that drop down onto a frozen floor in the morning.
 
@@ -96,7 +96,7 @@ Your coop floor and your nesting boxes don't need the same bedding, and treating
 
 Nesting box bedding needs to keep eggs clean, cushion them from cracking, and stay dry and inviting enough that hens actually use the boxes and don't decide your coop floor looks better. It also needs to be easy to swap out, since nesting boxes get soiled faster than the floor.
 
-Straw and pine shavings both work well in nesting boxes. I personally like nesting box pads for keepers who want a low-fuss option. Products like [Nesting Box Pads on Amazon](https://www.amazon.com/s?k=chicken+nesting+box+pads&tag=contentportfo-20) are made from excelsior (fine aspen wood fibers) or similar materials, fit most standard boxes, and can be shaken out and replaced monthly. They don't require you to stuff and re-fluff a box full of straw every week. *(This site may earn a commission on purchases.)*
+Straw and pine shavings both work well in nesting boxes. Nesting box pads are a good option for keepers who want a low-fuss setup. Products like [Nesting Box Pads on Amazon](https://www.amazon.com/s?k=chicken+nesting+box+pads&tag=contentportfo-20) are made from excelsior (fine aspen wood fibers) or similar materials, fit most standard boxes, and can be shaken out and replaced monthly. They don't require you to stuff and re-fluff a box full of straw every week. *(This site may earn a commission on purchases.)*
 
 Dried herbs like lavender, mint, or rosemary scattered in nesting boxes aren't just chicken-keeper folklore. They have mild insect-repelling properties and keep the boxes smelling clean. Add a handful every couple of weeks when you refresh the bedding.
 

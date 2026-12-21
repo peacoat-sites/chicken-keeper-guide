@@ -14,11 +14,11 @@ faqs:
  - q: "What's the minimum number of chicks I can order?"
    a: "Most major hatcheries like Meyer Hatchery allow orders of 3 chicks with a heat pack included. Murray McMurray has also moved toward small minimums in recent years. Avoid ordering fewer than 3 during cold months unless the hatchery specifically guarantees it with thermal packaging."
  - q: "How do I know if a hatchery is reputable?"
-   a: "Check for NPIP certification first, which you can verify through the USDA APHIS website. Then look for clear refund or replacement policies for dead-on-arrival chicks. Reviews on BackyardChickens.com forums are genuinely useful here because people post real experiences, including the bad ones."
+   a: "Check for NPIP certification first, which can be verified through the USDA APHIS website. Then look for clear refund or replacement policies for dead-on-arrival chicks. Reviews on BackyardChickens.com forums are useful here because people post real experiences, including the bad ones."
  - q: "What do I do if chicks arrive dead or dying?"
    a: "Photograph everything before removing birds from the box. Contact the hatchery immediately, usually within 24 to 48 hours of arrival. Reputable hatcheries like Meyer, Murray McMurray, and Cackle will reship or refund losses. Most have specific claim windows, so don't wait."
  - q: "Can I order chicks year-round?"
-   a: "Technically yes, but I wouldn't order in the middle of winter unless you're in a mild climate. Cold transit conditions are brutal on shipped chicks. Late March through May and again in September are the sweet spots for most of the country. Plus, spring chicks raised through summer are laying before their first winter."
+   a: "Technically yes, but ordering in the middle of winter is not advisable unless the climate is mild. Cold transit conditions are brutal on shipped chicks. Late March through May and again in September are the sweet spots for most of the country. Plus, spring chicks raised through summer are laying before their first winter."
 author: "Chicken Keeper Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -40,7 +40,7 @@ Ordering chicks online can feel reckless the first time. You pay $6 to $12 per c
 
 Your local feed store in March has Buff Orpingtons, Rhode Island Reds, and maybe a straight-run bin of something ambiguous. That's it. Want Barnevelders, Speckled Sussex, Black Copper Marans, or literally any breed with personality beyond "generic brown egg layer"? You're going online or you're driving three hours to a specialty farm.
 
-The selection gap is brutal. Meyer Hatchery in Polk, Ohio stocks 60-plus breeds. Murray McMurray in Webster City, Iowa has even more. Cackle Hatchery out of Missouri carries heritage breeds you genuinely can't find anywhere locally. Greenfire Farms in Florida sells rare imports like Bielefelders and Olandsk Dwarf chickens that basically don't exist outside the catalog. For anyone who cares about breed options, local feed stores are just not competitive.
+The selection gap is brutal. Meyer Hatchery in Polk, Ohio stocks 60-plus breeds. Murray McMurray in Webster City, Iowa has even more. Cackle Hatchery out of Missouri carries heritage breeds that can't be found anywhere locally. Greenfire Farms in Florida sells rare imports like Bielefelders and Olandsk Dwarf chickens that basically don't exist outside the catalog. For anyone who cares about breed options, local feed stores are just not competitive.
 
 Then there's the sexing advantage. Most local stores sell straight run (unsexed) chicks, which means you're gambling that about half won't be roosters you can't keep. Hatcheries offer pullets (sexed females) with 90-95% accuracy. It's not perfect, and a surprise rooster can turn up in any hatchery's order, but it beats a bin of mystery chicks.
 
@@ -48,7 +48,7 @@ Then there's the sexing advantage. Most local stores sell straight run (unsexed)
 
 Not all hatcheries are the same, and this is where people make expensive mistakes.
 
-The big three that most people land on are Murray McMurray, Meyer Hatchery, and Cackle Hatchery. All three are NPIP-certified (National Poultry Improvement Plan), which means their flocks are tested for Pullorum-Typhoid and sometimes Avian Influenza. That certification actually matters. I wouldn't order from a hatchery that isn't NPIP-listed, and you can verify listings at the USDA APHIS website.
+The big three that most people land on are Murray McMurray, Meyer Hatchery, and Cackle Hatchery. All three are NPIP-certified (National Poultry Improvement Plan), which means their flocks are tested for Pullorum-Typhoid and sometimes Avian Influenza. That certification actually matters. Ordering from a hatchery that isn't NPIP-listed is not advisable, and listings can be verified at the USDA APHIS website.
 
 Minimum order policies affect the actual cost more than most people expect. Murray McMurray dropped their minimums and now does 3 or more chicks on certain breeds, with heat packs included. Meyer lets you order as few as 3 chicks on most breeds. Cackle still leans toward larger minimums on some stock. This changes everything if you're a backyard keeper who wants 4 or 6 birds, not 25.
 
@@ -66,7 +66,7 @@ USPS Priority Mail Express is the standard method, targeting 1-2 day delivery. B
 
 Shipments can go wrong. A box routed incorrectly through a distribution center can add a full day in transit, and during an April cold snap that can kill a large share of a small order. Say you order 10 chicks and 4 arrive dead. A reputable hatchery will reship or refund when you report it promptly, so check the live arrival guarantee before you order. It's also why you should photograph dead chicks immediately for documentation.
 
-Things that genuinely improve your odds:
+Things that improve your odds:
 
 - Order for spring or fall delivery when temperatures are moderate
 - Pick chicks up from the post office instead of waiting for delivery (call ahead and ask them to hold the box)

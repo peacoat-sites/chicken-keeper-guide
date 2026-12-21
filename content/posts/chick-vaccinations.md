@@ -36,11 +36,11 @@ If you only vaccinate for one thing, it's Marek's. Full stop.
 
 Marek's disease is caused by a highly contagious herpesvirus that spreads through feather dander. It can linger in contaminated soil or a coop for years. Infected birds develop tumors, paralysis, and immune suppression, and the mortality rate in unvaccinated flocks can hit 50 to 80 percent in a bad outbreak. It often operates quietly: you might lose a bird here and there over several months and chalk it up to "failure to thrive" before you realize what you're dealing with. If you lose more than one bird to unexplained wasting, lameness, or paralysis, especially young birds, ask a vet about necropsy testing rather than assuming bad luck.
 
-The vaccine doesn't prevent infection. It prevents the disease. That distinction matters because vaccinated birds can still carry and shed the virus, which is why introducing unvaccinated birds to a flock on previously contaminated ground is genuinely dangerous. You're not creating a sterile environment with this vaccine; you're preventing clinical illness and death.
+The vaccine doesn't prevent infection. It prevents the disease. That distinction matters because vaccinated birds can still carry and shed the virus, which is why introducing unvaccinated birds to a flock on previously contaminated ground is dangerous. You're not creating a sterile environment with this vaccine; you're preventing clinical illness and death.
 
 Most commercial hatcheries vaccinate day-old chicks automatically. If you're ordering from a reputable hatchery like Meyer, Murray McMurray, or Hoover's, Marek's vaccination is typically included or available for a small fee, usually $0.15 to $0.30 per chick. Worth every cent.
 
-If you're hatching your own eggs or buying locally from someone who doesn't vaccinate, you'll need to do it yourself. The vaccine (Rispens or HVT strain, sometimes a bivalent combination) has to be administered subcutaneously at hatch, ideally within 24 hours. You can order it through a poultry supply distributor like Jeffers Livestock or Valley Vet. The catch: it comes in 1,000-dose vials that require liquid nitrogen storage and a diluent, which makes it genuinely impractical for most small-flock keepers hatching a dozen birds at a time. This is the part nobody warns you about upfront.
+If you're hatching your own eggs or buying locally from someone who doesn't vaccinate, you'll need to do it yourself. The vaccine (Rispens or HVT strain, sometimes a bivalent combination) has to be administered subcutaneously at hatch, ideally within 24 hours. You can order it through a poultry supply distributor like Jeffers Livestock or Valley Vet. The catch: it comes in 1,000-dose vials that require liquid nitrogen storage and a diluent, which makes it impractical for most small-flock keepers hatching a dozen birds at a time. This is the part nobody warns you about upfront.
 
 ## Newcastle Disease and Infectious Bronchitis: The Respiratory Duo
 
@@ -48,7 +48,7 @@ These two diseases are often vaccinated against together, and in commercial oper
 
 Newcastle disease (technically Virulent Newcastle Disease, or vND) is a reportable illness that can devastate a flock within days. Respiratory distress, neurological symptoms, sudden death. There are live attenuated vaccines available (LaSota and B1 strains are the most common), typically administered via eye drop, drinking water, or spray. The drinking water method sounds convenient, but getting reliable coverage in a mixed flock is tricky. Eye drops tend to give more consistent individual coverage.
 
-Infectious Bronchitis (IB) is sneaky in a different way. It's caused by a coronavirus (not the human one, to answer the question I know you're thinking), and it mutates readily, meaning the vaccine strain doesn't always match the field strain circulating in your area. The research here is genuinely mixed on how protective IB vaccination is in backyard settings, and your local extension office is actually your best resource for knowing which strains are active in your region.
+Infectious Bronchitis (IB) is sneaky in a different way. It's caused by a coronavirus (not the human one, to answer the obvious question), and it mutates readily, meaning the vaccine strain doesn't always match the field strain circulating in your area. The research here is mixed on how protective IB vaccination is in backyard settings, and your local extension office is actually your best resource for knowing which strains are active in your region.
 
 For most backyard keepers in areas without a recent Newcastle outbreak and with no contact with live poultry markets or exhibitions, these vaccines are optional rather than required. If you're showing birds or your flock interacts with outside birds in any way, the calculus shifts toward vaccinating.
 
@@ -71,7 +71,7 @@ A sensible setup for a small flock looks like this: if you hatch some of your ow
 
 Routine coccidiosis vaccination is often unnecessary if you manage brooder moisture carefully and transition chicks to outdoor ground slowly. Check the brooder daily for damp bedding, and introduce outdoor time in short, gradual stages. Results still depend partly on what is already in your soil, so if chicks show bloody droppings or lethargy, or the ground has held chickens before, the vaccine becomes worth considering.
 
-What I'd tell someone starting out: get the Marek's done at the hatchery level, it's not worth skipping, and then make the rest of your decisions based on your specific situation, not a generic checklist.
+Advice for someone starting out: get the Marek's vaccination done at the hatchery level, since it's not worth skipping, and then make the rest of the decisions based on the specific situation, not a generic checklist.
 
 ---
 

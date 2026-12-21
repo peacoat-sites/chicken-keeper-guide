@@ -81,7 +81,7 @@ Speed is everything. If you're seeing symptoms and suspect coccidiosis, don't wa
 
 Make fresh medicated water daily and keep it out of direct sunlight. Make sure it's the only water source available. If you leave an unmedicated puddle in the run, birds will drink from it and your whole treatment goes sideways.
 
-Supportive care matters. Electrolytes, vitamins, and a nutrient-dense wet mash alongside the medicated water can actually determine whether a bird pulls through. I'm a fan of [Rooster Booster Poultry Cell](https://www.amazon.com/s?k=rooster+booster+poultry+cell&tag=contentportfo-20) for this. It's a liquid vitamin and mineral supplement you can give directly by dropper to birds too sick to eat well. *(This site may earn a commission on Amazon purchases.)*
+Supportive care matters. Electrolytes, vitamins, and a nutrient-dense wet mash alongside the medicated water can actually determine whether a bird pulls through. [Rooster Booster Poultry Cell](https://www.amazon.com/s?k=rooster+booster+poultry+cell&tag=contentportfo-20) is a popular option for this. It's a liquid vitamin and mineral supplement you can give directly by dropper to birds too sick to eat well. *(This site may earn a commission on Amazon purchases.)*
 
 Severely affected birds should come inside if possible. Keep them warm (around 80 to 85°F for chicks) and give extra care individually. A bird that's cold and wet on top of being sick is losing the fight faster.
 

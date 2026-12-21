@@ -29,11 +29,11 @@ Most new chicken keepers walk into the feed store, grab whatever bag has a chick
 
 ## The Foundation: Commercial Layer Feed and Why It's Non-Negotiable
 
-Start here. A quality commercial layer feed should make up 85 to 90 percent of what your birds eat. Not because I'm beholden to the feed industry, but because a good layer feed hits very specific nutritional targets that are genuinely hard to replicate any other way.
+Start here. A quality commercial layer feed should make up 85 to 90 percent of what your birds eat. This is not because of any loyalty to the feed industry, but because a good layer feed hits very specific nutritional targets that are hard to replicate any other way.
 
 A standard layer feed contains 16 to 18 percent protein, which supports consistent egg production in most breeds. It also delivers calcium at around 3.5 to 4 percent, which is what your hens need to produce eggs with strong shells day after day. Without adequate calcium, a hen pulls it directly from her own bones. Do that long enough and you've got a bird with serious skeletal problems.
 
-Three main forms exist: crumble, pellet, and mash. Pellets are my go-to. They produce less waste, are harder for birds to fling out of the feeder, and hold up better in a covered feeder like the [RentACoop Automatic Chicken Feeder](https://www.amazon.com/s?k=rentacoop+automatic+chicken+feeder) (affiliate link). Mash gets wet and disgusting fast. Crumble works fine for younger birds or smaller bantam breeds but tends to crumble into powder at the bottom of the bag, which birds waste enthusiastically.
+Three main forms exist: crumble, pellet, and mash. Pellets are a common top choice. They produce less waste, are harder for birds to fling out of the feeder, and hold up better in a covered feeder like the [RentACoop Automatic Chicken Feeder](https://www.amazon.com/s?k=rentacoop+automatic+chicken+feeder) (affiliate link). Mash gets wet and disgusting fast. Crumble works fine for younger birds or smaller bantam breeds but tends to crumble into powder at the bottom of the bag, which birds waste enthusiastically.
 
 One thing people miss: layer feed is specifically for laying hens. Don't feed it to chicks under 18 weeks. The calcium levels are too high for developing kidneys. And don't feed it to roosters long-term if you can avoid it. Same reason. More on that in a minute.
 
@@ -55,7 +55,7 @@ Around 8 to 10 weeks, transition to a grower feed, which steps the protein back 
 
 Here's where chicken keeping gets fun, and where people accidentally cause problems. Chickens will eat almost anything you put in front of them. That doesn't mean everything is a good idea.
 
-Safe and genuinely beneficial treats include:
+Safe and beneficial treats include:
 
 - **Leafy greens:** Kale, spinach, Swiss chard, lettuce. Chickens love these and they provide vitamins A and K.
 - **Cooked eggs:** Yes, feed them eggs. Scrambled eggs are one of the highest-quality protein sources you can give during molt or stress recovery.
@@ -66,10 +66,10 @@ Safe and genuinely beneficial treats include:
 Things to avoid:
 
 - **Avocado:** Persin in the skin and pit is toxic to chickens.
-- **Raw dried beans:** Contain hemagglutinin, which is genuinely dangerous.
+- **Raw dried beans:** Contain hemagglutinin, which is dangerous.
 - **Onions and garlic in large amounts:** Small amounts are fine, but a lot of alliums can cause Heinz body anemia.
 - **Chocolate or anything with caffeine:** No.
-- **Anything moldy:** I know it seems obvious, but some people think chickens have iron guts. They don't.
+- **Anything moldy:** It may seem obvious, but some people think chickens have iron guts. They don't.
 
 The 10 percent rule is real. Treats and scraps should not exceed 10 percent of your birds' total daily intake. Every bite of treat is a bite they're not taking of balanced feed. That math catches up with you over time, especially in egg production and feather quality.
 
@@ -89,7 +89,7 @@ Probiotics and electrolytes are worth having in your supply cabinet for times of
 
 Chickens' nutritional needs shift with the seasons, and most guides gloss right over this.
 
-In winter, laying hens need more energy to stay warm. You can bump this by offering a small amount of cracked corn or black oil sunflower seeds in the late afternoon. These are higher in fat and carbohydrates, and the digestive process generates heat overnight, which genuinely helps birds in cold climates. Don't go heavy on it; a small handful per bird is plenty. Think of it as a warm blanket, not a meal.
+In winter, laying hens need more energy to stay warm. You can bump this by offering a small amount of cracked corn or black oil sunflower seeds in the late afternoon. These are higher in fat and carbohydrates, and the digestive process generates heat overnight, which helps birds in cold climates. Don't go heavy on it; a small handful per bird is plenty. Think of it as a warm blanket, not a meal.
 
 In summer, feed consumption often drops because birds are hot and not inclined to eat as much. Their protein needs stay the same, but intake goes down. This is when fermented feed can help. Fermenting your layer pellets in water for 48 to 72 hours increases digestibility, makes nutrients more bioavailable, and the slightly sour smell actually encourages eating in heat.
 
@@ -111,6 +111,6 @@ For most backyard flocks, free-choice feeding works fine. Fill the feeder, keep 
 
 ---
 
-Feeding chickens well doesn't require a nutrition degree or an expensive setup. It mostly requires paying attention: to your feed quality, to what your birds actually look like and how they're laying, and to the season. A flock that's eating right shows it in their feathers, their activity level, and the eggs they produce. Get the basics right and they'll reward you for it in ways that make the whole endeavor genuinely worth doing.
+Feeding chickens well doesn't require a nutrition degree or an expensive setup. It mostly requires paying attention: to your feed quality, to what your birds actually look like and how they're laying, and to the season. A flock that's eating right shows it in their feathers, their activity level, and the eggs they produce. Get the basics right and they'll reward you for it in ways that make the whole endeavor worth doing.
 
 *Photo: [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283) via Pexels*

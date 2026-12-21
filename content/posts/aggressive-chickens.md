@@ -50,7 +50,7 @@ The most common causes break down roughly like this:
 
 **Boredom and low stimulation.** A flock stuck in a bare run with nothing to do will invent drama. Chickens are smarter than most people think, and they need things to peck at, scratch through, and investigate.
 
-**Introducing new birds.** Even one new hen can temporarily destabilize a previously calm flock. The hierarchy has to reset, and that involves some chasing and feather-pulling that's genuinely alarming to watch but usually not dangerous if you've set things up right.
+**Introducing new birds.** Even one new hen can temporarily destabilize a previously calm flock. The hierarchy has to reset, and that involves some chasing and feather-pulling that's alarming to watch but usually not dangerous if things have been set up right.
 
 **Pain or illness.** A normally docile bird that suddenly becomes snappy is sometimes a bird that's hurting somewhere. Egg binding is one example: a hen with an egg stuck inside her may act irritable, stand upright like a penguin, strain, or sit fluffed up and reluctant to move. If a calm bird turns aggressive with no change in her surroundings, pick her up and check her over before you treat it as a behavior problem. Feel the vent area for swelling, look for a hunched posture, and watch whether she is eating, drinking, and passing droppings normally.
 
@@ -62,11 +62,11 @@ You'll read "never show fear" and "stare him down" and "carry him around to esta
 
 Here's what actually changes behavior:
 
-Stop running or flinching. I know it's instinctive. But when you step back fast and yelp, you've confirmed his read that you're prey or a threat. Slow, steady movement does more than all the staring-down in the world.
+Stop running or flinching. It's instinctive, but when you step back fast and yelp, you've confirmed his read that you're prey or a threat. Slow, steady movement does more than all the staring-down in the world.
 
 Don't let him do it once and get away with it. The first time a rooster spurs or rushes you and you just walk away, you've taught him it works. You need to respond immediately, calmly, and consistently. Pick him up and carry him (not as punishment, but to interrupt the behavior and assert yourself without matching his aggression). Some people press him gently but firmly to the ground for thirty seconds. Both work. The key is consistency every single time, not occasional corrections.
 
-Feed him from your hand. This sounds counterintuitive when you're dealing with a bird who's been coming at you. But a rooster who associates your presence with food stops seeing you as a competitor. Say you have a young rooster who is genuinely dangerous at seven months. With daily hand-feeding and calm handling, many of these birds settle into tolerating you well before they reach a year old. He may keep his strut, but the goal is that he stops going for your ankles. Track progress by the week: if he rushes you less often each week, keep going. If nothing changes after a couple of months, consider rehoming.
+Feed him from your hand. This sounds counterintuitive when you're dealing with a bird who's been coming at you. But a rooster who associates your presence with food stops seeing you as a competitor. Say you have a young rooster who is dangerous at seven months. With daily hand-feeding and calm handling, many of these birds settle into tolerating you well before they reach a year old. He may keep his strut, but the goal is that he stops going for your ankles. Track progress by the week: if he rushes you less often each week, keep going. If nothing changes after a couple of months, consider rehoming.
 
 Some roosters have deeply ingrained aggressive behavior that doesn't respond to management. A bird allowed to attack from a young age may have hardwired that response. In these cases, rehoming to a situation without human interaction is often the best outcome for the bird.
 
@@ -100,8 +100,8 @@ Beyond space, boredom-busting matters more than most people realize. A flock wit
 
 Protein levels matter too. Feather-pecking especially can intensify when birds are deficient. Standard layer feed is usually fine, but if you're in a heavy molt or your birds have been through stress, bumping up protein temporarily with a flock raiser feed (18-20% protein) or supplementing with scrambled eggs or dried mealworms can noticeably calm things down within a week or two.
 
-One thing I want to say clearly: if your flock has been aggressive for a long time and you've been managing it rather than solving it, ask yourself honestly whether the root conditions have been addressed. Treating symptoms is exhausting and doesn't end. Space, protein, enrichment, and appropriate flock composition are where this actually gets solved.
+One point worth stating clearly: if a flock has been aggressive for a long time and the problem has been managed rather than solved, it is worth asking honestly whether the root conditions have been addressed. Treating symptoms is exhausting and doesn't end. Space, protein, enrichment, and appropriate flock composition are where this actually gets solved.
 
-None of this is easy when you're in the middle of it. A rooster who spurred you this morning doesn't feel like a training project. He feels like a problem. But most of these situations are genuinely workable if you understand what's driving them. The flock that's calm enough to enjoy is worth the effort of figuring that out.
+None of this is easy when you're in the middle of it. A rooster who spurred you this morning doesn't feel like a training project. He feels like a problem. But most of these situations are workable if you understand what's driving them. The flock that's calm enough to enjoy is worth the effort of figuring that out.
 
 *Photo: [Justiniano Adriano](https://www.pexels.com/@justinianoadriano) via Pexels*

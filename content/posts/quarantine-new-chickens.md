@@ -78,7 +78,7 @@ Quarantine isn't passive. You're not just warehousing birds until a timer goes o
 
 **Behavioral flags**: a bird that isolates itself, stands puffed up, or stops eating is telling you something. Chickens hide illness until they can't. By the time a hen looks obviously sick, she's been sick for a while.
 
-Run a fecal float if you can. Some farm vets and university extension offices offer low-cost fecal testing. Knowing your birds' parasite load before integration is genuinely useful information.
+Run a fecal float if possible. Some farm vets and university extension offices offer low-cost fecal testing. Knowing the birds' parasite load before integration is useful information.
 
 ## Step-by-Step Integration After Quarantine
 

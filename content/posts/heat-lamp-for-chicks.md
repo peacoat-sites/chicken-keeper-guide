@@ -51,9 +51,9 @@ Red bulbs are the traditional choice. The red tint is supposedly meant to reduce
 
 White clear bulbs and red heat bulbs of the same wattage should produce similar thermal output, though white bulbs may feel hotter to the touch. The difference might just be what you feel.
 
-Ceramic heat emitters are what I'd reach for if I were starting over. No light at all, just infrared heat. Chicks can sleep on a normal day/night cycle instead of sitting under a perpetual noon sun. The [Zoo Med Ceramic Heat Emitter](https://www.amazon.com/dp/B0002AQCLO?tag=contentportfo-20) in 100 or 150 watts works well, but you need a porcelain socket fixture rated for high wattage, not a cheap plastic one. This is non-negotiable. Plastic fixtures and ceramic emitters together equals fire risk.
+Ceramic heat emitters are the better choice for anyone starting over. No light at all, just infrared heat. Chicks can sleep on a normal day/night cycle instead of sitting under a perpetual noon sun. The [Zoo Med Ceramic Heat Emitter](https://www.amazon.com/dp/B0002AQCLO?tag=contentportfo-20) in 100 or 150 watts works well, but a porcelain socket fixture rated for high wattage is required, not a cheap plastic one. This is non-negotiable. Plastic fixtures and ceramic emitters together equals fire risk.
 
-On wattage: 250 watts is often overkill for a small indoor brooder. In a warm house, 150 watts might be plenty. In a cold barn in March, 250 watts might barely do the job. The only way to know is a thermometer on the brooder floor, which brings me to the part most beginner guides skip over.
+On wattage: 250 watts is often overkill for a small indoor brooder. In a warm house, 150 watts might be plenty. In a cold barn in March, 250 watts might barely do the job. The only way to know is a thermometer on the brooder floor, which leads to the part most beginner guides skip over.
 
 ## Temperature Management Is the Whole Job
 

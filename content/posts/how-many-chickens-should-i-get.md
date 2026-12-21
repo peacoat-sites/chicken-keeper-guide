@@ -14,7 +14,7 @@ faqs:
  - q: "Do roosters count toward my flock number?"
    a: "Yes, in terms of space and resources, a rooster counts as a bird. But roosters don't lay eggs, so they don't contribute to your production math. Most suburban and urban ordinances also prohibit them. If you're in a rural area and want a rooster for flock protection and natural breeding, figure him into your space calculations and be aware that the recommended ratio is one rooster to every eight to twelve hens to avoid over-mating stress on your girls."
  - q: "How many chickens fit in a 4x8 coop?"
-   a: "A 4x8 coop is 32 square feet. At 4 square feet per bird, that's 8 birds on paper. In practice, if those birds have a covered run and can't free range much, I'd cap it at 6 to keep conditions comfortable and reduce disease risk. If they're out free ranging most of the day, 8 is workable."
+   a: "A 4x8 coop is 32 square feet. At 4 square feet per bird, that's 8 birds on paper. In practice, if those birds have a covered run and can't free range much, a cap of 6 keeps conditions comfortable and reduces disease risk. If they're out free ranging most of the day, 8 is workable."
  - q: "What if I want meat birds too?"
    a: "Meat birds like Cornish Cross are usually kept separately from laying hens. They grow fast and are typically processed at 8 to 10 weeks, so they're a timed project rather than a permanent addition to your flock. Count their space and feed needs separately from your layers. Starting with 10 to 25 meat birds is a manageable first batch for a backyard operation."
  - q: "Is it better to start small and add more, or start with the right number from the beginning?"
@@ -37,7 +37,7 @@ Here's what really matters though: three standard-size laying hens in their prim
 
 ## The Real Factors That Should Drive Your Number
 
-Before you count birds, count resources. There are four things that genuinely determine how many chickens you should get:
+Before counting birds, count resources. There are four things that determine how many chickens to get:
 
 **Space.** The standard recommendation is 4 square feet of indoor coop space per bird and 10 square feet of outdoor run space per bird. These aren't arbitrary numbers. Crowding is one of the biggest causes of pecking, bullying, disease spread, and general misery in a [backyard flock](/backyard-chickens-for-beginners/). If your coop is 32 square feet, that's a maximum of 8 birds by the book. In practice, if your birds free range for most of the day, you can push those numbers slightly. If they're confined most of the time, stick to the guidelines or go bigger.
 
@@ -105,6 +105,6 @@ Have everything dialed in before day one. It makes a real difference.
 
 ---
 
-You'll hear people joke that the right number of chickens is "always more than you have," and there's some truth to it. This hobby has a way of expanding. But starting with a thoughtful number, one that matches your space, your time, your budget, and your actual egg needs, sets you up for a flock that's genuinely enjoyable rather than overwhelming. Get that foundation right, and adding more birds down the road becomes a pleasure instead of a problem.
+You'll hear people joke that the right number of chickens is "always more than you have," and there's some truth to it. This hobby has a way of expanding. But starting with a thoughtful number, one that matches your space, your time, your budget, and your actual egg needs, sets you up for a flock that's enjoyable rather than overwhelming. Get that foundation right, and adding more birds down the road becomes a pleasure instead of a problem.
 
 *Photo: [Enrique](https://www.pexels.com/@enrique72) via Pexels*

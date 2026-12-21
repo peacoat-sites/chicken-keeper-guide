@@ -22,7 +22,7 @@ It's absolutely possible. The benefits are real. But the timing and the manageme
 
 ## The Real Benefits (And What People Exaggerate)
 
-Chickens genuinely do improve garden soil over time. Their manure is high in nitrogen, and their scratching breaks up compacted ground and works organic material into the top few inches. The texture of raised beds tends to improve noticeably in sections where chickens have been rotated through in the off-season.
+Chickens do improve garden soil over time. Their manure is high in nitrogen, and their scratching breaks up compacted ground and works organic material into the top few inches. The texture of raised beds tends to improve noticeably in sections where chickens have been rotated through in the off-season.
 
 The pest control angle is real too, but more selective than people suggest. Chickens are excellent at catching grasshoppers, beetles, earwigs, and grubs. They'll clean up squash bugs given the chance. Some keepers report that chickens have helped control Japanese beetle populations. What they won't do is act like a precision tool. A chicken foraging in your tomato bed will absolutely eat tomato hornworm larvae, and will also eat your tomatoes and your basil and your pepper transplants. Same bird, same foraging session, total chaos.
 
@@ -51,7 +51,7 @@ You've got a few real options here, and the right one depends on your garden lay
 
 A simple temporary electric netting fence like the Premier 1 PoultryNet Plus (48 inches, roughly $165 for a 100-foot roll) is effective for garden use. It's movable, keeps birds where you want them, and predators respect it. You can zone your garden into sections and rotate birds through on whatever schedule fits your planting calendar.
 
-For smaller setups, hardware cloth panels or a cattle panel hoop structure over your beds buys you protection without rewiring your whole garden. A low-cost option that genuinely works: cut 4-foot-wide strips of hardware cloth and bend them into simple cloches over individual rows. Chickens can work the surrounding paths while your plants stay protected under the wire.
+For smaller setups, hardware cloth panels or a cattle panel hoop structure over your beds buys you protection without rewiring your whole garden. A low-cost option that works: cut 4-foot-wide strips of hardware cloth and bend them into simple cloches over individual rows. Chickens can work the surrounding paths while your plants stay protected under the wire.
 
 The "chicken tunnel" or "chunnel" concept has gotten trendy online, and honestly it works well for people with garden beds arranged in rows with defined paths. You build a low wire tunnel down the path between your beds, chickens patrol for pests right along the edges without being able to get into the beds themselves. Setups made from cattle panels and chicken wire can cost under $80 total and work well for years.
 
@@ -69,7 +69,7 @@ Heavy-laying breeds like Leghorns and Production Reds scratch more aggressively 
 
 One thing to plan for: a flock of six chickens can deposit a significant amount of manure in a concentrated space in a short time. That's a benefit, until it's not. If you're using your garden as supplemental ranging space over the growing season (near the beds but not in them), watch for nitrogen burn on plants near their favorite hangout spots.
 
-If you want to be more precise about it, chicken manure averages around 1.1% nitrogen by weight in fresh form. Composted, it's one of the best soil amendments you can use. The [USDA's guide to using poultry manure in gardens](https://www.amazon.com/s?k=chicken+manure+compost+garden) offers more detail than I can fit here, and there are good books like *The Regenerative Garden* by Stephanie Rose that cover the fertility piece well (Amazon affiliate link, site earns a small commission).
+If you want to be more precise about it, chicken manure averages around 1.1% nitrogen by weight in fresh form. Composted, it's one of the best soil amendments you can use. The [USDA's guide to using poultry manure in gardens](https://www.amazon.com/s?k=chicken+manure+compost+garden) offers more detail than can fit here, and there are good books like *The Regenerative Garden* by Stephanie Rose that cover the fertility piece well (Amazon affiliate link, site earns a small commission).
 
 ### FAQ
 
@@ -79,7 +79,7 @@ If you want to be more precise about it, chicken manure averages around 1.1% nit
 
 #### Can chickens eat vegetable garden scraps and trimmings?
 
-Yes, and most kitchen scraps from your garden are great for them: melon rinds, corn husks, tomato tops, carrot peels, leafy greens. Skip anything in the nightshade family in large quantities, raw potatoes, and onion skins in excess. Chickens are less delicate about food than the internet suggests, but a few things genuinely can cause problems.
+Yes, and most kitchen scraps from your garden are great for them: melon rinds, corn husks, tomato tops, carrot peels, leafy greens. Skip anything in the nightshade family in large quantities, raw potatoes, and onion skins in excess. Chickens are less delicate about food than the internet suggests, but a few things can cause problems.
 
 #### Will chickens eat the bugs off my plants without damaging the plants themselves?
 
@@ -87,7 +87,7 @@ Not reliably. They'll eat bugs they can reach, but they'll also peck at ripening
 
 #### How long should I wait after chickens have been in a bed before planting vegetables?
 
-At least three weeks if you want a reasonable safety buffer for both nitrogen burn and any potential pathogen concerns. For root vegetables going directly into soil where chickens have been, I'd push that to four to six weeks, especially if food safety matters more to you than a fast turnaround.
+At least three weeks if you want a reasonable safety buffer for both nitrogen burn and any potential pathogen concerns. For root vegetables going directly into soil where chickens have been, that is best pushed to four to six weeks, especially if food safety matters more than a fast turnaround.
 
 #### Do chickens spread disease to vegetable gardens humans will eat from?
 
@@ -99,6 +99,6 @@ Heavier, calmer breeds scratch less destructively and are easier to work around:
 
 ---
 
-Give it one full season with deliberate timing and even basic fencing, and most people find the relationship genuinely works. The trick isn't keeping chickens out of the garden forever. It's controlling when they're in it.
+Give it one full season with deliberate timing and even basic fencing, and most people find the relationship works. The trick isn't keeping chickens out of the garden forever. It's controlling when they're in it.
 
 *Photo: [Friede Dia](https://www.pexels.com/@friededia) via Pexels*

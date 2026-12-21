@@ -12,7 +12,7 @@ faqs:
  - q: "Are roosters of friendly breeds also friendly?"
    a: "Generally, yes, but with more variability than hens. A Buff Orpington rooster, for example, tends to be calmer and less aggressive than a Leghorn rooster. But even within friendly breeds, individual roosters vary a lot. Roosters also go through a hormonal surge between 5-9 months that can temporarily turn a friendly cockerel pushy or even aggressive. Many settle back down. Some don't. If you're keeping a rooster around children, choose your breed carefully and stay alert during that adolescent phase."
  - q: "Can I make an unfriendly breed friendlier with lots of handling?"
-   a: "You can improve temperament with consistent, positive handling from a young age, but you can't completely override genetics. A Leghorn that's been handled daily will be less flighty than a Leghorn that wasn't, but she's still going to be more skittish than a Buff Orpington raised the same way. If friendliness is genuinely important to you, start with the right breed."
+   a: "You can improve temperament with consistent, positive handling from a young age, but you can't completely override genetics. A Leghorn that's been handled daily will be less flighty than a Leghorn that wasn't, but she's still going to be more skittish than a Buff Orpington raised the same way. If friendliness is important to you, start with the right breed."
  - q: "What age should I buy chicks versus pullets if I want friendly birds?"
    a: "Day-old chicks give you the best opportunity to shape temperament through handling. Pullets purchased at 16-20 weeks are past the most critical socialization window, though they can still warm up to you over time if you're patient and consistent with treats and gentle handling. Avoid buying adult hens from flocks that weren't well-handled: it's an uphill battle."
  - q: "Do friendly breeds get along with other backyard animals like dogs and cats?"
@@ -39,11 +39,11 @@ There's also a selfish reason to care: friendly breeds are easier to catch, easi
 
 **Buff Orpington**
 
-Buff Orpingtons are the golden retrievers of the chicken world. Big, fluffy, calm, and genuinely interested in people. They're consistently ranked as one of the top family-friendly breeds, and that reputation holds up. They go broody fairly often, which slows egg production, but a broody Buff is also one of the most patient, dedicated mothers you'll see. They lay about 200-280 light brown eggs per year and are cold-hardy, which matters if you're anywhere north of Georgia.
+Buff Orpingtons are the golden retrievers of the chicken world. Big, fluffy, calm, and interested in people. They're consistently ranked as one of the top family-friendly breeds, and that reputation holds up. They go broody fairly often, which slows egg production, but a broody Buff is also one of the most patient, dedicated mothers you'll see. They lay about 200-280 light brown eggs per year and are cold-hardy, which matters if you're anywhere north of Georgia.
 
 **Speckled Sussex**
 
-Speckled Sussex are curious birds. I mean that literally: they will investigate everything. New object in the yard? They're on it. New person visiting? They'll check out their shoes. That curiosity makes them wonderfully interactive without being pushy or aggressive. They're a dual-purpose heritage breed, laying around 250 eggs per year, and they're strikingly beautiful with their mahogany-and-white speckled plumage.
+Speckled Sussex are curious birds. That is meant literally: they will investigate everything. New object in the yard? They're on it. New person visiting? They'll check out their shoes. That curiosity makes them wonderfully interactive without being pushy or aggressive. They're a dual-purpose heritage breed, laying around 250 eggs per year, and they're strikingly beautiful with their mahogany-and-white speckled plumage.
 
 **Salmon Faverolle**
 
@@ -117,6 +117,6 @@ Watch the pecking order closely during the first two weeks after integration. So
 
 ---
 
-There's something genuinely good about a flock of chickens that trusts you. It makes the whole experience more rewarding, the daily chores more enjoyable, and the hard parts, like treating a sick bird or culling a suffering one, just a little more manageable when you've built a real relationship with your animals. Start with a friendly breed, handle them early and consistently, feed them well, and give them space to thrive. You might end up with a hen on your knee before you know it.
+There's something good about a flock of chickens that trusts you. It makes the whole experience more rewarding, the daily chores more enjoyable, and the hard parts, like treating a sick bird or culling a suffering one, just a little more manageable when you've built a real relationship with your animals. Start with a friendly breed, handle them early and consistently, feed them well, and give them space to thrive. You might end up with a hen on your knee before you know it.
 
 *Photo: [TIVASEE .](https://www.pexels.com/@tivasee-17374727) via Pexels*

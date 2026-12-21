@@ -69,7 +69,7 @@ Pullets typically start laying around 19 to 24 weeks of age. That's later than h
 
 ## Care, Housing, and Feeding Requirements
 
-Orpingtons don't need a fancy setup, but they do need enough space. Because of their size and their calm, non-active temperament, they can become overweight easily. I'd recommend a minimum of 4 square feet per bird inside the coop and 10 square feet per bird in the run, and honestly, more is always better. A sedentary, overweight hen is a health problem waiting to happen.
+Orpingtons don't need a fancy setup, but they do need enough space. Because of their size and their calm, non-active temperament, they can become overweight easily. A minimum of 4 square feet per bird inside the coop and 10 square feet per bird in the run is recommended, and more is always better. A sedentary, overweight hen is a health problem waiting to happen.
 
 Nesting boxes should be sized appropriately. Standard 12x12 inch boxes are fine for most chickens, but Orpingtons are big birds. A 14x14 inch box gives them room to turn around comfortably and encourages clean laying habits. Washable nesting box pads help keep things tidy and reduce the chance of dirty eggs. [These nesting box pads on Amazon](https://www.amazon.com/s?k=chicken+nesting+box+pads) make cleanup fast, and your nest stays dry between full cleanings. (This site may earn a commission on qualifying purchases.)
 
@@ -117,7 +117,7 @@ Weigh your hens a few times a year. A Buff Orpington hen creeping above 9 pounds
 | Beginner friendly | Excellent | Excellent | Excellent | Good |
 | Dual-purpose | Yes | Yes | Lean | Yes |
 
-The Australorp deserves a second look. It's basically what you get if you want Orpington-adjacent temperament with significantly better egg production. Australorps were developed in Australia using Orpington stock, and the world record for hen-day egg production, 364 eggs in 365 days, belongs to an Australorp. If someone tells me they love everything about Orpingtons but wish for more eggs, I point them toward Australorps.
+The Australorp deserves a second look. It's basically what you get if you want Orpington-adjacent temperament with significantly better egg production. Australorps were developed in Australia using Orpington stock, and the world record for hen-day egg production, 364 eggs in 365 days, belongs to an Australorp. For someone who loves everything about Orpingtons but wishes for more eggs, Australorps are the natural breed to consider.
 
 ---
 

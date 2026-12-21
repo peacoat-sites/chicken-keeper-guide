@@ -22,7 +22,7 @@ faqs:
  - q: "Do roosters develop differently if they're a sex-link breed?"
    a: "Sex-link hybrids like Black Sex-Links or Red Sex-Links are color-sorted at hatch, so you'd typically never receive a male if you ordered pullets of those breeds, since hatcheries can sort them with near-perfect accuracy. The color difference is genetic and visible from day one."
  - q: "Is it worth paying for DNA sexing on backyard chicks?"
-   a: "For most people adding a few standard hens, no. But if you've hatched a rare breed chick you're already attached to, or you're in a strict no-rooster zone with HOA consequences, or you're working with Silkies or other notoriously hard-to-sex breeds, the $20-25 per bird is genuinely worth it for the certainty."
+   a: "For most people adding a few standard hens, no. But if you've hatched a rare breed chick you're already attached to, or you're in a strict no-rooster zone with HOA consequences, or you're working with Silkies or other notoriously hard-to-sex breeds, the $20-25 per bird is worth it for the certainty."
 lastmod: 2026-12-14T16:00:00Z
 ---
 
@@ -45,7 +45,7 @@ What most people don't realize is that "pullet" on a hatchery order form typical
 | Color sexing | ~100% | Very fast | Sex-link hybrid breeds | Black/Red Sex-Links, reliability-focused keepers |
 | DNA sexing | 100% | 3-5 days | Lab processing ($19-25/bird) | Rare breeds, valuable birds, definitive answers |
 
-**Vent sexing** is what hatcheries use. A trained specialist gently everts the chick's cloaca and looks for a tiny bump that indicates a male. This takes years of training to do accurately without injuring the chick, and even experienced sexers work at accuracy rates in the 90-95% range. You are not going to learn this from a YouTube video. I mean that. The technique requires a specific feel that takes thousands of repetitions to develop, and a botched attempt can kill a chick. Don't try it at home on your backyard flock.
+**Vent sexing** is what hatcheries use. A trained specialist gently everts the chick's cloaca and looks for a tiny bump that indicates a male. This takes years of training to do accurately without injuring the chick, and even experienced sexers work at accuracy rates in the 90-95% range. You are not going to learn this from a YouTube video. That is not an exaggeration. The technique requires a specific feel that takes thousands of repetitions to develop, and a botched attempt can kill a chick. Don't try it at home on your backyard flock.
 
 **Feather sexing** is faster and, when it applies, more accurate, sometimes hitting 98-99%. It works only on breeds that have been specifically developed for it through a sex-linked feathering gene. You're looking at the primary wing feathers at hatch: pullets have alternating long and short feathers, cockerels have feathers that are roughly even in length. The catch is that this only works on purpose-bred feather-sexable strains. Most heritage breeds don't carry the gene. If your hatchery doesn't specifically note that a breed is feather-sexable, this method is useless on them.
 
@@ -57,7 +57,7 @@ What most people don't realize is that "pullet" on a hatchery order form typical
 
 Hanging a needle over the chick. Egg shape predicting sex before hatch. Holding the egg up to a light. The way a chick holds its head. None of these work. They perform at chance level. People who swear by the needle method may get it right sometimes, but that's what happens with any guess repeated enough times.
 
-I'd push back on one popular belief specifically: that you can predict sex by behavior in young chicks. The idea is that cockerels are bolder, more upright, more confrontational even at a few days old. There's a grain of truth in it for some individuals, but it is wildly unreliable as a method. A bold, chest-forward chick in the brooder could grow into a pullet just as easily as a cockerel. Behavior gives you a hunch. It does not give you an answer.
+One popular belief deserves specific pushback: that sex can be predicted by behavior in young chicks. The idea is that cockerels are bolder, more upright, more confrontational even at a few days old. There's a grain of truth in it for some individuals, but it is wildly unreliable as a method. A bold, chest-forward chick in the brooder could grow into a pullet just as easily as a cockerel. Behavior gives a hunch. It does not give an answer.
 
 ## What Actually Helps When You're Watching Chicks Grow
 
@@ -67,7 +67,7 @@ I'd push back on one popular belief specifically: that you can predict sex by be
 
 If you're hatching your own eggs or [buying straight-run chicks](/buying-chicks-online/), you're waiting for secondary sex characteristics to develop. By 3-4 weeks, cockerels in most breeds will start showing slightly thicker legs, a more upright posture, and early comb development that's pinker and larger than the pullets'. By 6-8 weeks it becomes fairly obvious in most dual-purpose breeds like Rhode Island Reds, Plymouth Rocks, and Wyandottes.
 
-Silkies and a few other breeds are genuinely difficult even at 12 weeks. Even experienced keepers can get Silkie sexes wrong at 3 months. If you want Silkie hens and can't tolerate any roosters, buy DNA-sexed birds or sex-link hybrids. The Silkie situation is its own special chaos.
+Silkies and a few other breeds are difficult to sex even at 12 weeks. Even experienced keepers can get Silkie sexes wrong at 3 months. Anyone who wants Silkie hens and can't tolerate any roosters should buy DNA-sexed birds or sex-link hybrids. The Silkie situation is its own special chaos.
 
 One useful trick: photograph your chicks weekly and compare the comb and wattle development side by side. What looks subtle in the moment becomes obvious when you line up week 3 next to week 6. This also guards against wishful thinking. Say you are sure you have five pullets, but the week 6 photos show three birds with larger, pinker combs than the rest. The photos make those signs hard to ignore, so you can plan for cockerels before they start crowing.
 

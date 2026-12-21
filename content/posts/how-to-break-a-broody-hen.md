@@ -70,7 +70,7 @@ One more thing to check: broody hens typically only leave the nest once a day to
 
 Before jumping straight to breaking broodiness, it's worth spending two minutes deciding what you actually want to do, because you have real options here.
 
-**Let her hatch eggs.** If you have a rooster and fertilized eggs, a broody hen is a free incubator and mother hen. This is genuinely one of the more rewarding things you can experience in backyard chicken keeping. She'll do almost all the work. The tradeoff is 21 days of a non-laying hen and the reality of potentially hatching cockerels you'll need to rehome or process.
+**Let her hatch eggs.** If you have a rooster and fertilized eggs, a broody hen is a free incubator and mother hen. This is one of the more rewarding things that can happen in backyard chicken keeping. She'll do almost all the work. The tradeoff is 21 days of a non-laying hen and the reality of potentially hatching cockerels you'll need to rehome or process.
 
 **Give her fertile eggs from elsewhere.** If you don't have a rooster, some hatcheries and local breeders sell fertilized hatching eggs. You can slip them under her within the first day or two of broodiness and let her do her thing.
 

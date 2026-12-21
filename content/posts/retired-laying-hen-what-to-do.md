@@ -51,7 +51,7 @@ There's no rule that says you have to process a hen who isn't laying enough. Ple
 
 ## Processing for Meat: What to Expect
 
-This is where a lot of guides get soft. A two- or three-year-old laying hen is not a broiler. She will be tough if you roast her like one. The meat is darker, more flavorful, and genuinely good, but it needs moisture and time.
+This is where a lot of guides get soft. A two- or three-year-old laying hen is not a broiler. She will be tough if roasted like one. The meat is darker, more flavorful, and good, but it needs moisture and time.
 
 | Method | Minimum Cook Time | Best Results |
 |---|---|---|

@@ -16,7 +16,7 @@ faqs:
  - q: "What's the best bedding for keeping a coop clean longer?"
    a: "Large-flake pine shavings are the most practical choice for most backyard keepers. They absorb moisture well, are easy to spot clean, and compost readily. Some keepers swear by the deep litter method, where you layer shavings and let beneficial microbes break down the waste over months. It works, but it requires active management: turning regularly and adding fresh material. Wet or smelly deep litter that isn't managed properly is worse than no deep litter at all."
  - q: "How do I clean a coop after a sick or deceased bird?"
-   a: "More aggressively than normal. Remove all litter and bag it rather than compost it. Scrub every surface with soap, rinse, then apply disinfectant at a stronger concentration per label directions. For confirmed cases of Marek's disease or other highly contagious conditions, consult your vet about whether fumigation or lime treatment is warranted. The Chicken Health Handbook by Gail Damerow is the best single resource I know for guiding disease-response protocols."
+   a: "More aggressively than normal. Remove all litter and bag it rather than compost it. Scrub every surface with soap, rinse, then apply disinfectant at a stronger concentration per label directions. For confirmed cases of Marek's disease or other highly contagious conditions, consult your vet about whether fumigation or lime treatment is warranted. The Chicken Health Handbook by Gail Damerow is a widely recommended single resource for guiding disease-response protocols."
  - q: "Do I need to clean the coop in winter?"
    a: "Yes, but with adjustments. Ventilation in winter is crucial because moisture and ammonia accumulate faster in a closed coop. You may not be able to do a full wet wash in freezing temperatures since the coop won't dry properly. A thorough dry clean, removing all litter and adding a heavy fresh layer, along with a light diatomaceous earth treatment, gets you through until conditions allow a proper wet deep clean. Don't let winter be an excuse to let months go by without addressing litter buildup."
 author: "Chicken Keeper Guide Editorial Team"
@@ -63,7 +63,7 @@ Getting set up before you open that coop door makes the whole job faster and les
 - Food-grade diatomaceous earth (optional but useful for mite prevention)
 - Fresh nesting box material, like these [Precision Pet nesting pads](https://www.amazon.com/s?k=chicken+nesting+box+pads) that are easy to swap out
 
-Coops with wooden floors can't always handle a full wet wash, which I'll cover below. Know your coop construction before you commit to a method.
+Coops with wooden floors can't always handle a full wet wash, which is covered below. Know your coop construction before you commit to a method.
 
 ## How to Clean a Chicken Coop: Step by Step
 
@@ -137,7 +137,7 @@ These three things get overlooked in a lot of coop-cleaning guides, and they abs
 
 **Using bleach improperly.** Bleach isn't a good first-choice disinfectant for coops. It's corrosive to wood, extremely hard on respiratory tracts if residue remains, and it breaks down quickly in the presence of organic material, meaning it's largely ineffective if you haven't already scrubbed clean. Dilute to 1:30 if you use it, apply to pre-cleaned surfaces, and rinse thoroughly. Or skip it and use Oxine instead.
 
-**Putting birds back in before the coop is dry.** I know it feels fine. It isn't. Wet litter is coccidiosis waiting to happen.
+**Putting birds back in before the coop is dry.** It may feel fine. It isn't. Wet litter is coccidiosis waiting to happen.
 
 **Skipping the roost bar.** The underside of the roost bar is the single dirtiest surface in most coops. If you're only cleaning one thing, clean that.
 

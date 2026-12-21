@@ -37,7 +37,7 @@ Your climate should drive your pick. In a region with cold, wet winters and shor
 
 ## The Top Egg Laying Breeds Worth Your Time
 
-Here are breeds that genuinely deliver on egg production.
+Here are breeds that deliver on egg production.
 
 **ISA Brown (and other Production Red Sex-Links)**
 
@@ -113,6 +113,6 @@ Staggering hatches is an effective strategy. Get chicks in early spring, then ad
 
 A mixed-breed flock also gives you a buffer. Your ISA Browns carry production in years one and two while your Barred Rocks and Australorps warm up. By year three, when the ISA Browns are slowing down, the dual-purpose breeds are in their reliable middle-production years.
 
-For a family needing a dozen eggs a day, I'd suggest six to eight hens minimum, with some variation in breed and age. Factor in that not every hen lays every day even at peak, and you'll rarely have 100 percent of your flock laying simultaneously.
+For a family needing a dozen eggs a day, six to eight hens is the recommended minimum, with some variation in breed and age. Factor in that not every hen lays every day even at peak, and rarely will 100 percent of a flock be laying simultaneously.
 
 *Photo: [cottonbro studio](https://www.pexels.com/@cottonbro) via Pexels*

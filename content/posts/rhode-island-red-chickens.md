@@ -46,7 +46,7 @@ Here's why that history matters in practice: this breed was created by farmers w
 | Temperament | More driven for production | Calmer, longer-lived |
 | Breeding focus | Maximum egg output | Original Standard traits |
 
-A Production Red pullet in her first year will typically hit 5 to 6 eggs per week. That's roughly 260 to 300 eggs annually. Heritage birds run closer to 4 to 5 per week. Either way, you're getting genuinely excellent production of large to extra-large brown eggs.
+A Production Red pullet in her first year will typically hit 5 to 6 eggs per week. That's roughly 260 to 300 eggs annually. Heritage birds run closer to 4 to 5 per week. Either way, the result is excellent production of large to extra-large brown eggs.
 
 Production peaks in the first two years. By year three, most hens drop to about 70 to 80 percent of their peak. Year four? Significantly fewer eggs. That doesn't mean you cull every bird at three years old. Production Reds can lay adequately at four years, and heritage birds may still contribute at five. But if production is your main goal, plan for flock rotation.
 
@@ -60,11 +60,11 @@ A few real things that cut into your egg count:
 
 ## Temperament: Friendly, But Not a Lap Bird
 
-I need to be straight with you here because the marketing around RIR temperament is misleading. They're not [Buff Orpingtons](/orpington-chickens/). They won't squat down and let your six-year-old scoop them up without complaint. They're confident, sometimes bossy, and they tend to land near the top of the pecking order when mixed with gentler breeds.
+The marketing around RIR temperament is misleading. They're not [Buff Orpingtons](/orpington-chickens/). They won't squat down and let a six-year-old scoop them up without complaint. They're confident, sometimes bossy, and they tend to land near the top of the pecking order when mixed with gentler breeds.
 
-But they're not aggressive toward people. The hens, anyway. RIR hens handled frequently from chick age tend to become genuinely friendly birds. They'll follow you around the yard, they're curious and alert, and they don't spook easily. That makes routine health checks much easier than with flightier breeds like Leghorns.
+But they're not aggressive toward people. The hens, anyway. RIR hens handled frequently from chick age tend to become friendly birds. They'll follow a person around the yard, they're curious and alert, and they don't spook easily. That makes routine health checks much easier than with flightier breeds like Leghorns.
 
-RIR roosters are another thing entirely. RIR cockerels can range from genuinely sweet to quite aggressive. If you're keeping a rooster, watch carefully during the first year. An RIR rooster that decides to challenge humans can be relentless and will draw blood. Never turn your back on one you don't fully trust.
+RIR roosters are another thing entirely. RIR cockerels can range from sweet to quite aggressive. If you're keeping a rooster, watch carefully during the first year. An RIR rooster that decides to challenge humans can be relentless and will draw blood. Never turn your back on one you don't fully trust.
 
 In a mixed flock, pair RIRs with breeds of similar assertiveness. Plymouth Rocks, Wyandottes, and Easter Eggers hold their own reasonably well. Avoid mixing them with Silkies, Polish, or other docile breeds unless your coop has enough space for the lower-ranked birds to escape harassment.
 

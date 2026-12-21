@@ -45,7 +45,7 @@ Layer feed also typically includes vitamin D3 to help with calcium absorption, a
 
 ## Why Feeding the Wrong Feed Is a Real Problem
 
-This is where it gets serious. The high calcium in layer feed is appropriate for an adult laying hen, but it's genuinely harmful to young chicks and pullets whose kidneys aren't equipped to handle that mineral load. Excess calcium in birds under 18 weeks has been linked to kidney damage and gout. Backyard chicken keepers have lost young birds to renal failure after feeding layer pellets too early. These aren't theoretical risks.
+This is where it gets serious. The high calcium in layer feed is appropriate for an adult laying hen, but it's harmful to young chicks and pullets whose kidneys aren't equipped to handle that mineral load. Excess calcium in birds under 18 weeks has been linked to kidney damage and gout. Backyard chicken keepers have lost young birds to renal failure after feeding layer pellets too early. These aren't theoretical risks.
 
 Going the other direction has its own problems. If you're feeding starter to a laying hen, she's getting almost no dietary calcium. You might crack open eggs and find paper-thin shells, or she'll start laying shell-less eggs. Internally, she's depleting her own skeletal calcium, which leads to egg binding as her muscles weaken and to long-term bone fragility.
 
@@ -83,7 +83,7 @@ Not all feeds are created equal. Here are things to actually look at on the labe
 
 **Calcium-to-phosphorus ratio:** You want roughly a 2:1 ratio in layer feed. Too much phosphorus relative to calcium can interfere with absorption.
 
-**Additives:** Some feeds include probiotics, prebiotics, or marigold extract for yolk color. These aren't gimmicks. Marigold meal genuinely deepens yolk color, and probiotics can support gut health especially after stress or antibiotic treatment.
+**Additives:** Some feeds include probiotics, prebiotics, or marigold extract for yolk color. These aren't gimmicks. Marigold meal deepens yolk color, and probiotics can support gut health especially after stress or antibiotic treatment.
 
 [Purina Layena Plus Omega-3](https://www.amazon.com/s?k=Purina+Layena+Plus+Omega3+Layer+Pellets&tag=contentportfo-20) consistently gets solid reviews for shell quality and yolk color. For starter, [Purina Chick Start & Grow Medicated](https://www.amazon.com/s?k=Purina+Chick+Start+Grow+Medicated&tag=contentportfo-20) is reliable and most farm stores carry it. (As an Amazon Associate, this site may earn from qualifying purchases.)
 

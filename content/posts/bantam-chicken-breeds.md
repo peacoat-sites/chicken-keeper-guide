@@ -18,16 +18,14 @@ faqs:
   - q: "Are bantam roosters really more aggressive than large fowl roosters?"
     a: "Yes, noticeably so in certain breeds. Old English Game bantam roosters in particular have a reputation for aggression that's fully earned. Seramas and d'Uccles tend to be much calmer. Breed matters enormously here, more than size does."
   - q: "Can bantams handle cold winters?"
-    a: "Most heritage bantam breeds handle cold reasonably well as long as they have a dry, draft-free coop. Seramas are the main exception and genuinely need supplemental heat below about 40°F. Feather-footed breeds need their foot feathering checked regularly in ice and snow because balls of ice can form between their toes and cause serious injury."
+    a: "Most heritage bantam breeds handle cold reasonably well as long as they have a dry, draft-free coop. Seramas are the main exception and need supplemental heat below about 40°F. Feather-footed breeds need their foot feathering checked regularly in ice and snow because balls of ice can form between their toes and cause serious injury."
   - q: "Do bantam hens go broody more than standard hens?"
     a: "Many bantam breeds have much stronger broody tendencies than modern production breeds. Silkies, Cochins, and d'Uccles are notorious for it. If you want to hatch eggs without an incubator, this is actually a feature. If you want consistent egg production, it's a management challenge you'll deal with repeatedly."
   - q: "Where can I buy quality bantam chicks?"
     a: "Hatcheries like Meyer Hatchery and Cackle Hatchery carry a decent bantam selection and ship small orders. For rarer true bantams like Rosecombs or Dutch Bantams, breeders found through the American Bantam Association or local poultry clubs will get you far better stock than a hatchery will. Quality matters more with bantams than people realize, especially for breeds where type (physical conformation) affects things like crest visibility and feathered-foot soundness."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most people assume bantams are just miniature chickens for kids and small backyards, cute but not particularly useful. That assumption misses a lot. A few of these breeds can outperform full-size hens in practical ways, and some of them are genuinely difficult birds that nobody warns you about until your rooster has already drawn blood.
-
-Let me give you the real picture.
+Most people assume bantams are just miniature chickens for kids and small backyards, cute but not particularly useful. That assumption misses a lot. A few of these breeds can outperform full-size hens in practical ways, and some of them are difficult birds that nobody warns you about until your rooster has already drawn blood.
 
 ## What "Bantam" Actually Means (and Why It Matters)
 
@@ -58,9 +56,9 @@ Not all bantams are worth your time, and the popular ones aren't always the best
 
 **Seramas** are the newest mainstream bantam breed in the U.S., having only gained APA recognition fairly recently. They originated in Malaysia and they're small enough that even experienced keepers are caught off guard by how tiny they are. They can be fragile in cold weather (below 40°F gets risky without supplemental heat), which is a real limitation in northern climates. But they're friendly, they don't need much space at all, and the roosters are hilarious to watch with their upright, proud posture.
 
-**Dutch Bantams** are criminally underrated. Good layers for their size, active, not overly broody, and easier to source than they used to be. If you want a true bantam that actually contributes eggs to your kitchen, this is where I'd start.
+**Dutch Bantams** are criminally underrated. Good layers for their size, active, not overly broody, and easier to source than they used to be. For a true bantam that actually contributes eggs to the kitchen, this is a good place to start.
 
-**Cochin Bantams** are the fluffy round ones that look like feather dusters. Extremely docile, very broody, mediocre layers. People love them. I find them impractical for a working flock but perfect if you just want something calm and easy to handle.
+**Cochin Bantams** are the fluffy round ones that look like feather dusters. Extremely docile, very broody, mediocre layers. People love them. They are impractical for a working flock but perfect for anyone who just wants something calm and easy to handle.
 
 ## Eggs, Productivity, and Managing Expectations
 

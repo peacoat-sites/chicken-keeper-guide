@@ -63,7 +63,7 @@ Poor nutrition doesn't cause lice, but it makes infestations worse. A hen alread
 | Ivermectin | Ivermectin | Not approved for layers (US) | N/A | Use at own risk; no egg withdrawal established |
 | Diatomaceous earth | DE | N/A | Mild | Preventive only, not for active infestations |
 
-This is where confusion explodes. The internet is full of advice ranging from good to genuinely useless, and people waste time and money on things that don't work.
+This is where confusion explodes. The internet is full of advice ranging from good to useless, and people waste time and money on things that don't work.
 
 **Permethrin dust and sprays** are the workhorses. A 0.25% permethrin poultry dust applied directly to the bird, focusing on the vent area, under the wings, the neck, and the back, works well. You can get reliable permethrin poultry dust on Amazon (our site may earn a commission on purchases). Pyrethrin-based products also work but have shorter residual activity.
 
@@ -100,7 +100,7 @@ Because lice spend their lives on birds rather than in the environment, coop tre
 
 Lice can survive 24 to 48 hours off a host, and eggs on feather debris in the coop can hatch and reinfest birds quickly. When you clean the coop during treatment, remove and dispose of all bedding. Don't compost it and put it directly back in the run. Spraying the coop interior walls, roost bars, and nesting boxes with a diluted permethrin solution after cleaning adds protection.
 
-Nesting box pads are worth replacing at treatment time. Fresh pads reduce the debris lice can hide in. I like [liner-style nesting pads on Amazon](https://www.amazon.com) that can be swapped out easily (our site may earn a commission).
+Nesting box pads are worth replacing at treatment time. Fresh pads reduce the debris lice can hide in. [Liner-style nesting pads on Amazon](https://www.amazon.com) can be swapped out easily (our site may earn a commission).
 
 A good dustbathing area is your best long-term prevention. A box or pit filled with dry dirt or a mixture of sand and wood ash gives hens what they need to keep parasite populations down naturally. Some people add food-grade diatomaceous earth to the dustbath mix as a maintenance measure.
 

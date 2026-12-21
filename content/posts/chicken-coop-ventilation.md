@@ -18,7 +18,7 @@ faqs:
  - q: "Is hardware cloth really necessary for vents, or can I use chicken wire?"
    a: "Use hardware cloth. Chicken wire keeps chickens in, but it doesn't keep much out. Raccoons can reach through the 2-inch hexagonal openings and grab birds roosting near a vent. Weasels and rats can squeeze through. Hardware cloth with 1/2-inch openings is the right material for any exterior vent or window that birds could access or that a predator could reach through."
  - q: "My coop smells fine to me. Do I still need to worry about ventilation?"
-   a: "Yes, and here's why: your nose acclimates to smells quickly. If you walk in every day, you'll stop noticing low-level ammonia that a first-time visitor would detect immediately. Also, ammonia concentrations are highest at bird level, not at human nose height when you're standing upright. Do the crouch test I described earlier. And remember that 'fine' to you isn't the same as acceptable for birds who are sleeping and breathing in that air for 10-plus hours every night."
+   a: "Yes, and here's why: your nose acclimates to smells quickly. If you walk in every day, you'll stop noticing low-level ammonia that a first-time visitor would detect immediately. Also, ammonia concentrations are highest at bird level, not at human nose height when you're standing upright. Do the crouch test described earlier. And remember that 'fine' to you isn't the same as acceptable for birds who are sleeping and breathing in that air for 10-plus hours every night."
 author: "Chicken Keeper Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"

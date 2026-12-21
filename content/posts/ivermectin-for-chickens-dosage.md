@@ -14,7 +14,7 @@ slug: "ivermectin-for-chickens-dosage"
 affiliate_disclosure: false
 faqs:
  - q: "Is ivermectin safe for all chicken breeds?"
-   a: "Generally yes, though there's less data on ornamental breeds with unusual genetics. Silkies, Polish, and other crested breeds don't seem to have documented sensitivity issues, but I always recommend starting with the lowest effective dose when you're treating a breed you haven't treated before."
+   a: "Generally yes, though there's less data on ornamental breeds with unusual genetics. Silkies, Polish, and other crested breeds don't seem to have documented sensitivity issues, but starting with the lowest effective dose is always recommended when treating a breed that hasn't been treated before."
  - q: "Can I use Ivomec 1% injectable solution without actually injecting it?"
    a: "Yes, this is exactly how most keepers use it. You apply it topically to the skin, usually at the base of the neck. Despite the word 'injectable' on the label, the solution absorbs well through skin and this is standard off-label practice in backyard poultry keeping."
  - q: "How do I know if the treatment actually worked?"
@@ -33,7 +33,7 @@ Here's the short version for anyone new to this: ivermectin works, it's widely u
 
 Ivermectin covers a lot of ground in chickens. It's effective against external parasites like northern fowl mites (*Ornithogaster sylviarum*), scaly leg mites (*Knemidocoptes mutans*), and lice. It also handles internal roundworms and some capillary worms. What it does not reliably treat: tapeworms. If you're seeing flat, segmented worms in droppings, you need a different drug entirely (praziquantel, typically).
 
-I mention this because a lot of keepers throw ivermectin at every worm situation and then wonder why the problem keeps coming back. Knowing what you're treating affects which formulation makes sense, the frequency, and whether you're even solving the right problem.
+This matters because a lot of keepers throw ivermectin at every worm situation and then wonder why the problem keeps coming back. Knowing what you're treating affects which formulation makes sense, the frequency, and whether you're even solving the right problem.
 
 For mite infestations, which are honestly what most backyard keepers are dealing with, ivermectin is one of the best tools available.
 
@@ -47,13 +47,13 @@ There's no FDA-approved ivermectin product for chickens in the United States. Fu
 
 **Ivermectin paste** (the horse wormer, usually 1.87% paste in a syringe). Oral dosing.
 
-Each of these has a different concentration, which is where dosing mistakes happen. I'd recommend picking one formulation and sticking with it rather than switching around.
+Each of these has a different concentration, which is where dosing mistakes happen. It is best to pick one formulation and stick with it rather than switching around.
 
 ## Dosing: The Actual Numbers
 
 | Formulation | Concentration | Topical Dose (0.2 mg/kg) | Volume for 2 kg Hen | Application |\n| --- | --- | --- | --- | --- |\n| Injectable solution | 1% | 0.2 mg/kg | 0.04 mL | Skin (back of neck) |\n| Pour-on | 0.5% | 0.2 mg/kg | 0.08 mL | Bare skin |\n| Paste (oral) | 1.87% | 0.1 mg/kg | ~0.01 mL | Orally |
 
-Here's where I want to be specific, because vague advice is useless.
+Specifics matter here, because vague advice is useless.
 
 **Ivermectin 1% injectable solution, used topically:** The standard dose is 0.2 mg per kilogram of body weight. For a 2 kg hen (about 4.5 lbs), that's 0.4 mg, which works out to 0.04 mL of the 1% solution. Applied directly to the skin, usually on the back of the neck where they can't preen it off. This is the method most often suggested to new keepers because the dosing math is cleaner.
 
@@ -67,7 +67,7 @@ A practical note: most people eyeball a small drop on the skin for standard-size
 
 ## The Egg Withdrawal Question
 
-Nobody tells you this upfront, and it frustrates me that it's buried in forum threads instead of front and center.
+Nobody tells new keepers this upfront, and it is frustrating that it's buried in forum threads instead of front and center.
 
 Ivermectin is detectable in eggs after treatment. Residue has been detected in eggs for anywhere from 7 to 28 days depending on the formulation and dose. The USDA has no established tolerance for ivermectin residue in poultry eggs because it's not an approved drug for laying hens, which means there's also no official withdrawal period.
 
@@ -81,7 +81,7 @@ If you're selling eggs or giving them to people who are immune-compromised or pr
 
 - [Thành Đỗ](https://www.pexels.com/@dothanhyb)
 
-A lot of online guides push ivermectin as the first-line treatment for every flock health problem involving crawling things. I'd push back on that. If you're seeing [lice specifically](/chicken-lice-treatment/) (flat, yellowish, fast-moving), permethrin-based dust or spray is actually more targeted and doesn't require an egg withdrawal of the same magnitude. Permethrin isn't absorbed systemically in the same way.
+A lot of online guides push ivermectin as the first-line treatment for every flock health problem involving crawling things. That approach deserves some pushback. If you're seeing [lice specifically](/chicken-lice-treatment/) (flat, yellowish, fast-moving), permethrin-based dust or spray is actually more targeted and doesn't require an egg withdrawal of the same magnitude. Permethrin isn't absorbed systemically in the same way.
 
 Ivermectin earns its place when you're dealing with mites (which live partly on the bird's blood and benefit from a systemic treatment), scaly leg mites in particular (where topical treatments alone often fail), or confirmed internal parasites. Using it for every lice case is like swatting flies with a sledgehammer. It works, but you're running unnecessary egg withdrawal periods.
 

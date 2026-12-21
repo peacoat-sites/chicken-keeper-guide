@@ -20,13 +20,13 @@ faqs:
  - q: "What do I do if the broody hen abandons the nest partway through incubation?"
    a: "Act fast. You've got roughly 20 to 30 minutes before eggs cool to a point that causes damage. Move the eggs to an incubator if you have one. If you don't, a Styrofoam incubator like the HovaBator Genesis 1588 (around $90 to $110) can save the hatch. Whether you can get her back on the nest depends entirely on why she quit. Predator scare, heat stress, and harassment from other hens are recoverable causes."
  - q: "Will the mama hen protect the chicks from the rest of the flock?"
-   a: "A determined broody hen is genuinely scary when she's defending chicks. Most hens will back off. That said, keep the broody and chicks separated from the main flock for at least the first two weeks, because even a well-intentioned hen can accidentally step on a chick, and roosters can be rough. Reintegration is easier than a chick funeral."
+   a: "A determined broody hen is scary when she's defending chicks. Most hens will back off. That said, keep the broody and chicks separated from the main flock for at least the first two weeks, because even a well-intentioned hen can accidentally step on a chick, and roosters can be rough. Reintegration is easier than a chick funeral."
  - q: "Should I candle the eggs under a broody?"
-   a: "You don't have to, but I recommend at least one candling at day 7 to pull clear eggs. Infertile or very early-quit eggs that stay in the nest can eventually rot and crack, contaminating the rest of the clutch. It takes five minutes and can save the entire hatch."
+   a: "You don't have to, but at least one candling at day 7 is recommended to pull clear eggs. Infertile or very early-quit eggs that stay in the nest can eventually rot and crack, contaminating the rest of the clutch. It takes five minutes and can save the entire hatch."
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-You've probably got a hen sitting tight in a nesting box right now, puffed up like a volleyball, glaring at you every time you reach under her. Maybe she's been there three days, maybe a week, and you're trying to figure out whether to let this play out or break her. Here's the rule of thumb for that exact moment: if she's genuinely broody and you want more chicks, let her work. A good broody hen is one of the most reliable, low-intervention ways to hatch eggs that exists. She'll do things no Brinsea incubator can replicate.
+You've probably got a hen sitting tight in a nesting box right now, puffed up like a volleyball, glaring at you every time you reach under her. Maybe she's been there three days, maybe a week, and you're trying to figure out whether to let this play out or break her. Here's the rule of thumb for that exact moment: if she's broody and you want more chicks, let her work. A good broody hen is one of the most reliable, low-intervention ways to hatch eggs that exists. She'll do things no Brinsea incubator can replicate.
 
 But there's real technique involved, and a few things that will quietly wreck your hatch if you don't know about them ahead of time.
 
@@ -71,7 +71,7 @@ Fertility in your own flock depends on your rooster-to-hen ratio. One rooster to
 
 Leave her alone. That's most of it.
 
-Check on her once a day. Make sure she's eating and drinking. A good broody will take one break per day, usually in the morning, for 15 to 30 minutes. She'll eat, drink, poop (broody hen poop is genuinely spectacular in size and odor), and get back on the nest. If she's not getting up at all in three or four days, lift her off yourself once a day and set her in front of food and water until she eats.
+Check on her once a day. Make sure she's eating and drinking. A good broody will take one break per day, usually in the morning, for 15 to 30 minutes. She'll eat, drink, poop (broody hen poop is spectacular in size and odor), and get back on the nest. If she's not getting up at all in three or four days, lift her off once a day and set her in front of food and water until she eats.
 
 Candling is optional under a broody, but it's worth doing once at day 7 to pull clear (infertile) eggs and once at day 14 to remove any that have quit. Use a small LED flashlight in a dark space. Fertile, developing eggs will show a distinct spiderweb of blood vessels by day 7. Infertile eggs look clear. Quitters will show a dark ring or a scrambled mess. Rotting eggs can explode if they're left too long, and the contamination can kill viable embryos nearby.
 
@@ -85,7 +85,7 @@ Around day 18, she'll go into "lockdown" mode on her own. She'll barely leave th
 
 Day 21 is the target, but don't panic if nothing happens until day 23. Cooler ambient temps slow development. Eggs set at slightly different times can stagger the hatch by a day or two.
 
-Resist the urge to help chicks out of the shell. I know how hard that is to watch. But intervening in a hatch almost always causes more harm than letting a struggling chick take its time. The only exception is a chick that has been "pipped" (broken through the shell) for more than 24 hours with zero progress. That's worth a careful, very slow assist.
+Resist the urge to help chicks out of the shell. It is hard to watch. But intervening in a hatch almost always causes more harm than letting a struggling chick take its time. The only exception is a chick that has been "pipped" (broken through the shell) for more than 24 hours with zero progress. That's worth a careful, very slow assist.
 
 The hen will typically keep sitting for 24 to 48 hours after the first chick hatches to give the rest time to emerge. Once she finally stands up and starts clucking at the chicks, hatch is done. Remove any unhatched eggs at that point.
 

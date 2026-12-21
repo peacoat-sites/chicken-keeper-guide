@@ -46,7 +46,7 @@ She didn't decide to do this. It's not a mood. It's physiology.
 
 The trigger is usually lengthening daylight, warm weather, and eggs in the nest. Some hens will go broody over a single golf ball. Some will go broody over nothing at all, sitting on bare wood with absolute conviction. Genetics determines how prone a hen is to this state, which is why the hatchery industry spent decades selectively breeding it out of production breeds.
 
-She'll leave the nest once a day, usually late morning, for what's known as a broody poop. These are legendary: enormous, foul-smelling, genuinely shocking the first time you encounter one. She'll eat and drink a little, then return to the nest within 15 to 30 minutes. If she's not doing even that, she needs intervention.
+She'll leave the nest once a day, usually late morning, for what's known as a broody poop. These are legendary: enormous, foul-smelling, shocking the first time you encounter one. She'll eat and drink a little, then return to the nest within 15 to 30 minutes. If she's not doing even that, she needs intervention.
 
 ## Which Breeds Go Broody (And Which Won't)
 

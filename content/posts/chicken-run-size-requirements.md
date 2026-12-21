@@ -16,7 +16,7 @@ faqs:
  - q: "How do I know if my current run is too small?"
    a: "Watch your flock. Chronic feather pecking, bare back patches, birds spending time pressed against the fence line, a dominant hen who terrorizes the others constantly, persistent respiratory issues, recurring bumblefoot: these are signals. Also look at the ground. If it's completely stripped of vegetation and heavily compacted within two weeks of a new flock moving in, the density is too high for that space."
  - q: "Does coop size count toward run space requirements?"
-   a: "In some guidelines, yes, and the birds do use the coop floor during the day to a small degree. But in practical terms, I count them separately. Coop space is for sleeping and laying. Run space is for living, foraging, and movement. Don't try to stretch your run numbers by including the coop floor."
+   a: "In some guidelines, yes, and the birds do use the coop floor during the day to a small degree. But in practical terms, the two are best counted separately. Coop space is for sleeping and laying. Run space is for living, foraging, and movement. Don't try to stretch your run numbers by including the coop floor."
  - q: "What's the biggest run I've seen backyard keepers wish they'd built?"
    a: "Most keepers who stay with chickens for a few years end up wanting more room, and running out of space is one of the most common reasons people rebuild. Extra space is rarely regretted, while too little forces costly expansions. Build as big as your yard and budget allow on day one, and size the run and coop for the flock you expect to have in two years. Future you will be grateful."
 author: "Chicken Keeper Guide Editorial Team"
@@ -73,7 +73,7 @@ Active foraging breeds show you what they need through behavior alone. Leghorns 
 
 ## How to Size a Run Step by Step
 
-Build from scratch or retrofit? Here's how I'd actually do it.
+Build from scratch or retrofit? Here's how it is best approached.
 
 **Step 1: Count your current birds, then add a buffer.**
 Most people add birds over time. Build for the flock you expect in two years, not just today. If you have four now and want eight eventually, build for eight. Construction is far cheaper than deconstruction and expansion later.

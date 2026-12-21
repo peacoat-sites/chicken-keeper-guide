@@ -10,7 +10,7 @@ slug: "chicken-feed-types-explained"
 affiliate_disclosure: false
 faqs:
  - q: "Can I feed layer pellets to roosters?"
-   a: "Yes, but with some caveats. The extra calcium in layer feed isn't ideal for roosters long-term and can strain their kidneys over time. If you're running a mixed flock with a rooster, the easiest solution is to switch everyone to an all-flock or flock raiser feed and offer oyster shell free-choice. Hens will take what they need; roosters will typically ignore it. This is genuinely one of the cleaner solutions in chicken keeping."
+   a: "Yes, but with some caveats. The extra calcium in layer feed isn't ideal for roosters long-term and can strain their kidneys over time. If you're running a mixed flock with a rooster, the easiest solution is to switch everyone to an all-flock or flock raiser feed and offer oyster shell free-choice. Hens will take what they need; roosters will typically ignore it. This is one of the cleaner solutions in chicken keeping."
  - q: "When should I switch from chick starter to layer feed?"
    a: "Switch when your pullets start laying, not at a specific age. Most production breeds begin laying around 18-20 weeks, but heritage breeds can take 24-28 weeks. Watch for the physical signs: red, fully developed combs and wattles, squatting behavior when you reach down (the submissive mating crouch), and nesting box exploration. Those signals are more reliable than a calendar date."
  - q: "Why are my hens eating less feed in summer?"
@@ -55,7 +55,7 @@ This is where most people get lost.
 
 **Flock Raiser or All-Flock Feed:** 20% protein with moderate calcium, usually around 1%. It's designed to feed mixed flocks: roosters, hens of various ages, meat birds, ducks, turkeys all in one go. Use flock raiser with laying hens, and you'll need to offer oyster shell separately in a free-choice container so they self-regulate calcium. This system is more flexible and less stressful than juggling multiple feed types, because one feed and one side dish of oyster shell covers chicks, roosters, and laying hens alike.
 
-**Meat Bird Feed / Broiler Finisher:** High protein, high calories, for Cornish Cross or similar fast-growing breeds. Protein often hits 22-24% in starter and stays high throughout. The goal is maximum weight gain in 8-10 weeks, so the nutritional profile looks nothing like laying bird feed. Don't use this on backyard layers unless you want some genuinely round chickens.
+**Meat Bird Feed / Broiler Finisher:** High protein, high calories, for Cornish Cross or similar fast-growing breeds. Protein often hits 22-24% in starter and stays high throughout. The goal is maximum weight gain in 8-10 weeks, so the nutritional profile looks nothing like laying bird feed. Don't use this on backyard layers unless the goal is some very round chickens.
 
 ## Organic, Non-GMO, and Specialty Feed Options
 
@@ -71,7 +71,7 @@ Oyster shell and grit confuse people constantly. Oyster shell is calcium. Laying
 
 Scratch grains are worth flagging. It's mostly cracked corn and grains, basically chicken candy. Low protein, low nutrients, high carbs. Treats, scratch included, should stay under 10% of a chicken's daily diet. Overfeeding scratch is one of the fastest ways to tank your flock's nutrition and watch egg production crater.
 
-Avoid completely: raw beans (contain hemagglutinin, which is toxic), avocado (persin is toxic to birds), very salty foods, moldy feed, and green potato skins (solanine). Citrus and onions show up on a lot of "no" lists, but the evidence is sketchy. I'd skip them to be safe.
+Avoid completely: raw beans (contain hemagglutinin, which is toxic), avocado (persin is toxic to birds), very salty foods, moldy feed, and green potato skins (solanine). Citrus and onions show up on a lot of "no" lists, but the evidence is sketchy. Skipping them is the safer choice.
 
 ## Feed Storage and Quality Control
 

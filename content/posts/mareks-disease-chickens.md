@@ -137,6 +137,6 @@ If you're building a backyard flock from scratch and want something reasonably h
 
 ---
 
-Marek's disease is genuinely hard. It's one of the few chicken health problems where doing everything right still doesn't guarantee you won't lose birds. What you can control is the vaccine status of your chicks, the sources you buy from, your quarantine discipline, and how quickly you respond when something looks wrong. That's not nothing. Most bad outcomes stem from skipping one of those four things, usually more than one, often early on when the risk isn't yet clear. You do now.
+Marek's disease is hard. It's one of the few chicken health problems where doing everything right still doesn't guarantee you won't lose birds. What you can control is the vaccine status of your chicks, the sources you buy from, your quarantine discipline, and how quickly you respond when something looks wrong. That's not nothing. Most bad outcomes stem from skipping one of those four things, usually more than one, often early on when the risk isn't yet clear. You do now.
 
 *Photo: [Quang Nguyen Vinh](https://www.pexels.com/@quang-nguyen-vinh-222549) via Pexels*

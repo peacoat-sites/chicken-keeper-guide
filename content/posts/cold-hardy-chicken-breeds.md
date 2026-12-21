@@ -16,7 +16,7 @@ faqs:
  - q: "What's the biggest mistake people make with cold hardy breeds in winter?"
    a: "Sealing the coop too tight is one of the most common winter mistakes. Someone tries to insulate and weatherproof every gap, traps moisture from bird respiration and droppings, and ends up with frostbitten combs and respiratory issues by January despite having frost-resistant breeds. Your coop needs airflow up high, away from roosting birds, year-round. If the windows fog up or the litter feels damp, the coop needs more ventilation."
  - q: "Can I mix cold hardy and non-cold hardy breeds in the same flock?"
-   a: "You can, but you'll end up managing to the needs of your most sensitive birds. A Leghorn in a flock of Wyandottes still needs comb care in hard freezes. If you're in a genuinely cold climate and want low-maintenance winters, sticking to cold hardy breeds simplifies your life considerably."
+   a: "You can, but you'll end up managing to the needs of your most sensitive birds. A Leghorn in a flock of Wyandottes still needs comb care in hard freezes. If you're in a cold climate and want low-maintenance winters, sticking to cold hardy breeds simplifies your life considerably."
  - q: "How young can chicks of cold hardy breeds handle cold temperatures?"
    a: "Chicks of any breed need a heat source down to around 95 degrees Fahrenheit in week one, dropping 5 degrees per week until they're fully feathered, usually around 6 to 8 weeks. Cold hardiness only becomes relevant once birds are mature and fully feathered. Don't let the breed's reputation lead you to shortcut brooding temperatures with young chicks."
 author: "Chicken Keeper Guide Editorial Team"
@@ -47,7 +47,7 @@ The breeds below are well-suited to cold climates based on their body structure 
 
 **[Rhode Island Red](/rhode-island-red-chickens/):** A classic for good reason. These are tough, heat-tolerant and cold-tolerant, productive birds with genuine work ethic. Expect 250 to 300 eggs per year from a quality hen. The single comb can be an issue in extreme cold, but in a dry, well-ventilated coop the usual result is minor comb tip reddening rather than serious damage. Check combs on the coldest mornings, since darkened or pale, waxy tips are the first sign of frostbite.
 
-**Wyandotte:** This is where I'd direct anyone experiencing genuinely brutal winters. Wyandottes have a rose comb (low frostbite risk), compact round bodies, and tight feathering. Silver Laced and Gold Laced varieties are particularly popular. You'll get 180 to 220 eggs per year, which isn't the highest number on this list, but their winter resilience and self-sufficient personality make up for it. They're not cuddly birds, but they're solid.
+**Wyandotte:** This is the breed to direct anyone experiencing brutal winters toward. Wyandottes have a rose comb (low frostbite risk), compact round bodies, and tight feathering. Silver Laced and Gold Laced varieties are particularly popular. You'll get 180 to 220 eggs per year, which isn't the highest number on this list, but their winter resilience and self-sufficient personality make up for it. They're not cuddly birds, but they're solid.
 
 **Black Australorp:** These hold the world record for egg production, with one hen laying 364 eggs in 365 days under test conditions. The backyard average is more like 250 to 300 per year, still impressive. They handle cold very well due to their size and feathering, though again, a single comb requires monitoring in hard winters.
 

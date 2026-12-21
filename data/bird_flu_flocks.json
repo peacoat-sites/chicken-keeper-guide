@@ -1,12 +1,12 @@
 {
- "title": "Bird Flu in Backyard and Commercial Flocks by State, through Dec 11, 2026",
- "as_of": "USDA APHIS confirmed detections through Dec 11, 2026, retrieved 2026-12-15",
+ "title": "Bird Flu in Backyard and Commercial Flocks by State, through Dec 18, 2026",
+ "as_of": "USDA APHIS confirmed detections through Dec 18, 2026, retrieved 2026-12-21",
  "source": "USDA APHIS, Confirmations of Highly Pathogenic Avian Influenza in Commercial and Backyard Flocks",
  "source_url": "https://www.aphis.usda.gov/livestock-poultry-disease/avian/avian-influenza/hpai-detections/commercial-backyard-flocks",
  "findings": [
-  "Since February 2022, USDA has confirmed highly pathogenic avian influenza in 2,339 U.S. flocks in all 50 states and Puerto Rico: 1,187 backyard flocks and 1,069 commercial farms, with 214.4 million birds affected.",
-  "In the 30 days through Dec 11, 2026, 32 flocks were confirmed, 22 of them backyard flocks, led by Washington (4), Oregon (3), Florida (3).",
-  "Backyard cases follow bird migration: 82% of backyard detections were confirmed between October and April, and the busiest months have been November, December, October.",
+  "Since February 2022, USDA has confirmed highly pathogenic avian influenza in 2,352 U.S. flocks in all 50 states and Puerto Rico: 1,192 backyard flocks and 1,074 commercial farms, with 214.6 million birds affected.",
+  "In the 30 days through Dec 18, 2026, 36 flocks were confirmed, 22 of them backyard flocks, led by Oregon (3), Washington (3), Florida (3).",
+  "Backyard cases follow bird migration: 82% of backyard detections were confirmed between October and April, and the busiest months have been December, November, October.",
   "Small flocks are not spared: the median backyard flock with a confirmed case had 50 birds.",
   "Most backyard detections since 2022: Washington (74), Idaho (74), Indiana (70)."
  ],
@@ -70,8 +70,8 @@
    },
    {
     "label": "Dec",
-    "value": 183,
-    "display": "183"
+    "value": 188,
+    "display": "188"
    }
   ]
  },
@@ -112,7 +112,7 @@
   {
    "state": "Washington",
    "backyard": "74",
-   "by12": "13",
+   "by12": "11",
    "lastb": "Nov 30, 2026",
    "commercial": "5",
    "total": "79",
@@ -130,7 +130,7 @@
   {
    "state": "Indiana",
    "backyard": "70",
-   "by12": "23",
+   "by12": "21",
    "lastb": "Jun 18, 2026",
    "commercial": "129",
    "total": "199",
@@ -143,12 +143,12 @@
    "lastb": "Dec 11, 2026",
    "commercial": "60",
    "total": "136",
-   "birds": "15,993,120"
+   "birds": "15,992,820"
   },
   {
    "state": "Oregon",
    "backyard": "61",
-   "by12": "7",
+   "by12": "5",
    "lastb": "Dec 3, 2026",
    "commercial": "4",
    "total": "65",
@@ -157,29 +157,38 @@
   {
    "state": "Minnesota",
    "backyard": "55",
-   "by12": "6",
+   "by12": "5",
    "lastb": "Oct 7, 2026",
    "commercial": "183",
    "total": "238",
-   "birds": "10,979,148"
+   "birds": "10,981,548"
   },
   {
    "state": "California",
    "backyard": "52",
-   "by12": "12",
+   "by12": "11",
    "lastb": "Dec 3, 2026",
    "commercial": "111",
-   "total": "168",
-   "birds": "25,590,962"
+   "total": "171",
+   "birds": "25,591,382"
   },
   {
    "state": "Montana",
-   "backyard": "46",
-   "by12": "8",
-   "lastb": "Dec 2, 2026",
+   "backyard": "47",
+   "by12": "9",
+   "lastb": "Dec 18, 2026",
    "commercial": "0",
-   "total": "46",
-   "birds": "248,063"
+   "total": "47",
+   "birds": "248,071"
+  },
+  {
+   "state": "Kansas",
+   "backyard": "45",
+   "by12": "12",
+   "lastb": "Dec 14, 2026",
+   "commercial": "20",
+   "total": "65",
+   "birds": "2,376,989"
   },
   {
    "state": "Florida",
@@ -191,13 +200,13 @@
    "birds": "1,843,086"
   },
   {
-   "state": "Kansas",
-   "backyard": "44",
-   "by12": "12",
-   "lastb": "Dec 10, 2026",
-   "commercial": "20",
-   "total": "64",
-   "birds": "2,376,869"
+   "state": "North Dakota",
+   "backyard": "43",
+   "by12": "7",
+   "lastb": "Dec 16, 2026",
+   "commercial": "16",
+   "total": "59",
+   "birds": "715,226"
   },
   {
    "state": "Colorado",
@@ -209,15 +218,6 @@
    "birds": "11,068,832"
   },
   {
-   "state": "North Dakota",
-   "backyard": "41",
-   "by12": "6",
-   "lastb": "Dec 11, 2026",
-   "commercial": "16",
-   "total": "57",
-   "birds": "715,136"
-  },
-  {
    "state": "Michigan",
    "backyard": "40",
    "by12": "1",
@@ -225,6 +225,15 @@
    "commercial": "26",
    "total": "66",
    "birds": "7,700,827"
+  },
+  {
+   "state": "South Dakota",
+   "backyard": "32",
+   "by12": "4",
+   "lastb": "Dec 17, 2026",
+   "commercial": "158",
+   "total": "190",
+   "birds": "8,667,520"
   },
   {
    "state": "New York",
@@ -245,18 +254,9 @@
    "birds": "30,793,984"
   },
   {
-   "state": "South Dakota",
-   "backyard": "31",
-   "by12": "4",
-   "lastb": "Aug 20, 2026",
-   "commercial": "153",
-   "total": "184",
-   "birds": "8,470,170"
-  },
-  {
    "state": "Nebraska",
    "backyard": "28",
-   "by12": "7",
+   "by12": "6",
    "lastb": "Oct 22, 2026",
    "commercial": "11",
    "total": "39",
@@ -301,7 +301,7 @@
   {
    "state": "Illinois",
    "backyard": "19",
-   "by12": "5",
+   "by12": "4",
    "lastb": "Feb 24, 2026",
    "commercial": "9",
    "total": "28",
@@ -310,7 +310,7 @@
   {
    "state": "Texas",
    "backyard": "19",
-   "by12": "4",
+   "by12": "3",
    "lastb": "Nov 20, 2026",
    "commercial": "3",
    "total": "22",
@@ -350,7 +350,7 @@
    "lastb": "Nov 12, 2026",
    "commercial": "32",
    "total": "48",
-   "birds": "5,941,157"
+   "birds": "5,941,057"
   },
   {
    "state": "North Carolina",
@@ -436,7 +436,7 @@
   {
    "state": "Kentucky",
    "backyard": "6",
-   "by12": "4",
+   "by12": "3",
    "lastb": "Oct 7, 2026",
    "commercial": "2",
    "total": "8",

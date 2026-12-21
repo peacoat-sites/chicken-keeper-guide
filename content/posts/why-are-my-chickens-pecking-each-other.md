@@ -63,7 +63,7 @@ I'll be honest, I dismissed this one for years. I thought "boredom enrichment" w
 
 A flock with nothing to do, especially in a bare run with short grass or no grass at all, will create stimulation by pecking at each other. Vent pecking in particular tends to show up in flocks with nothing to peck at environmentally. Scatter feeding (throw scratch or BSFL into the run instead of using a feeder for part of their daily intake), hanging a cabbage head from a hook, adding a flock block, building a simple dust bath if they don't have access to loose dirt. These aren't luxury items. They're functional.
 
-The thing only someone who's actually done this would tell you: hang the cabbage high enough that they have to jump a little to reach it. That extra effort is the whole point. It buys you 20-30 extra minutes of occupied behavior [per day](/how-much-to-feed-chickens-per-day/) per bird, which adds up.
+The thing only someone who's actually done this would tell you: hang the cabbage high enough that they have to jump a little to reach it. That extra effort is the whole point. It buys you 20-30 extra minutes of occupied behavior per day per bird, which adds up.
 
 ## Introducing New Birds the Wrong Way
 

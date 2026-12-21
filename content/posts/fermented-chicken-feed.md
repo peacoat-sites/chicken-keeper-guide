@@ -34,7 +34,7 @@ Temperature matters. Fermentation happens fastest around 70-75°F. In cooler con
 
 ## The Numbers: Cost, Consumption, and What to Expect
 
-I'll be honest: the cost savings aren't enormous on a small flock, but they're real and they compound. My six Australorps were going through about 1.75 lbs of layer pellets [per day](/how-much-to-feed-chickens-per-day/) collective. On fermented feed, that dropped to around 1.4 lbs. At current prices (as of July 2026, a 50 lb bag of Purina Layena runs about $23-$26 depending on your supplier), that's roughly $4-5 saved per month on feed alone for six birds. Not life-changing, but over a year, you're looking at $50-$60, and the health benefits are harder to price.
+I'll be honest: the cost savings aren't enormous on a small flock, but they're real and they compound. My six Australorps were going through about 1.75 lbs of layer pellets per day collective. On fermented feed, that dropped to around 1.4 lbs. At current prices (as of July 2026, a 50 lb bag of Purina Layena runs about $23-$26 depending on your supplier), that's roughly $4-5 saved per month on feed alone for six birds. Not life-changing, but over a year, you're looking at $50-$60, and the health benefits are harder to price.
 
 Here's a comparison of fermented vs. dry feed across the metrics that actually matter to backyard keepers:
 

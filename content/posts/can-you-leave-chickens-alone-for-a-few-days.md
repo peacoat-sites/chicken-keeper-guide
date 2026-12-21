@@ -45,7 +45,7 @@ Feed is the least dramatic problem. An adult hen eats roughly a quarter pound of
 
 Use a feeder big enough to hold the full stretch you'll be gone, but don't fill it to the brim if it's open to rain or rodents. Feed that gets wet or moldy is worse than running out. Also keep the feed in a sealed container in the coop, not in the bag by the door, where rats and mice will find it.
 
-Scratch grains and [kitchen scraps](/kitchen-scraps-for-chickens/) are treats. If the sitter gives the flock scratch as a meal, the birds can fill up on it and skip their layer feed, which is a slow nutritional problem that shows up in egg quality weeks later. Tell the sitter to top up layer feed and to skip the scratch.
+Scratch grains and kitchen scraps are treats. If the sitter gives the flock scratch as a meal, the birds can fill up on it and skip their layer feed, which is a slow nutritional problem that shows up in egg quality weeks later. Tell the sitter to top up layer feed and to skip the scratch.
 
 Here's a practical window for a healthy adult flock, assuming the coop is secure and the water system works.
 

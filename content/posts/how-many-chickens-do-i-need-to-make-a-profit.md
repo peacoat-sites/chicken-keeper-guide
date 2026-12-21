@@ -33,7 +33,7 @@ Short answer: a flock of about three hens can cover the cost of a basic coop at 
 
 Most people asking this question mean "will my eggs pay for my chickens?" That's a reasonable question, but it hides three different costs. Some are money you spend every month, some are money you spend once, and some are your time. Profit only shows up when the eggs bring in more than the first two, and your time is a separate line you have to decide about.
 
-Monthly costs are mostly feed, plus bedding, grit, [oyster shell](/oyster-shell-for-chickens/), and the occasional vet visit or medication. One-time costs are the coop, run, feeders, waterers, and the birds themselves. Those one-time costs are usually the part people leave out, and they matter more than you'd think, because a coop is a multi-year asset you have to spread across its life.
+Monthly costs are mostly feed, plus bedding, grit, oyster shell, and the occasional vet visit or medication. One-time costs are the coop, run, feeders, waterers, and the birds themselves. Those one-time costs are usually the part people leave out, and they matter more than you'd think, because a coop is a multi-year asset you have to spread across its life.
 
 Labor is the cost nobody puts on a spreadsheet. Daily care, weekly cleaning, and predator checks add up. More on that below.
 
@@ -41,7 +41,7 @@ Labor is the cost nobody puts on a spreadsheet. Daily care, weekly cleaning, and
 
 A few facts drive everything else, so it's worth knowing them before you run any math.
 
-A laying hen eats roughly a quarter pound of feed [per day](/how-much-to-feed-chickens-per-day/), a bit more in cold weather and a bit less in hot weather. Feed is the biggest single expense, and it scales directly with the number of birds, not with how many eggs they lay.
+A laying hen eats roughly a quarter pound of feed per day, a bit more in cold weather and a bit less in hot weather. Feed is the biggest single expense, and it scales directly with the number of birds, not with how many eggs they lay.
 
 Production depends heavily on breed and age. Commercial-style hybrids such as ISA Browns, Golden Comets, and Cinnamon Queens are bred for high laying and often lay well over 200 eggs a year in their first full laying year. Many heritage breeds, like Orpingtons, Brahmas, and Dorkings, lay noticeably fewer eggs, and some lay in clusters or only in spring and summer. If you want profit, a high-production breed is the default choice. If you want a flock for the pleasure of keeping them, that's a different goal, and that's fine too. The [Breed Comparison](/chicken-breed-comparison/) tool lays out egg counts and temperament side by side if you're still choosing.
 

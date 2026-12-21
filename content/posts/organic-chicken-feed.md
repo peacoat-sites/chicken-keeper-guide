@@ -42,7 +42,7 @@ But there are real reasons to care about that distinction. If you're selling egg
 
 ## What to Actually Look for in a Feed Label (Organic or Not)
 
-Before I care about the organic certification, I want to see the protein percentage and the ingredient list. [Laying hens need 16-18% protein](/how-much-to-feed-chickens-per-day/). Some feeds go higher, but anything above 18% for a standard laying hen is honestly overkill and probably a waste of money. Below 16% and you'll see it in your shells, which get thin and fragile, and in overall egg production.
+Before I care about the organic certification, I want to see the protein percentage and the ingredient list. [Laying hens need 16-18% protein](/chicken-feed-types-explained/). Some feeds go higher, but anything above 18% for a standard laying hen is honestly overkill and probably a waste of money. Below 16% and you'll see it in your shells, which get thin and fragile, and in overall egg production.
 
 The ingredient list should lead with a whole grain or grain meal. Corn, wheat, peas, soybean meal, and fish meal are all normal and fine. What I don't want to see is the first three ingredients being byproduct fractions or filler grains with the actual protein source buried halfway down the list.
 

@@ -72,7 +72,7 @@ One underappreciated detail: your hygrometer needs calibration just like your th
 
 ## Turning: More Consistent Than You Think It Needs to Be
 
-Manual turning at least 3 times [per day](/how-much-to-feed-chickens-per-day/). Automatic turners doing it every 1-2 hours. Either works, but the key with manual turning is odd numbers: you want the egg to end up on alternating sides each night so it's never in the same resting position for 8 hours straight. Mark one side with a pencil "X" so you can track which way it's sitting.
+Manual turning at least 3 times per day. Automatic turners doing it every 1-2 hours. Either works, but the key with manual turning is odd numbers: you want the egg to end up on alternating sides each night so it's never in the same resting position for 8 hours straight. Mark one side with a pencil "X" so you can track which way it's sitting.
 
 Stop turning at day 18 for chickens (day 25 for ducks, day 25 for turkeys). This is lockdown. The chick needs to orient itself into hatch position during the last few days, and if you're still rotating the egg, you can knock it off course.
 

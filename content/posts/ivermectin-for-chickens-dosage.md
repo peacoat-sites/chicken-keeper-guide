@@ -51,13 +51,17 @@ Each of these has a different concentration, which is where dosing mistakes happ
 
 ## Dosing: The Actual Numbers
 
-| Formulation | Concentration | Topical Dose (0.2 mg/kg) | Volume for 2 kg Hen | Application |\n| --- | --- | --- | --- | --- |\n| Injectable solution | 1% | 0.2 mg/kg | 0.04 mL | Skin (back of neck) |\n| Pour-on | 0.5% | 0.2 mg/kg | 0.08 mL | Bare skin |\n| Paste (oral) | 1.87% | 0.1 mg/kg | ~0.01 mL | Orally |
+| Formulation | Concentration | Dose | Volume for 2 kg Hen | Application |
+| --- | --- | --- | --- | --- |
+| Injectable solution | 1% | 0.2 mg/kg | 0.04 mL | Skin (back of neck) |
+| Pour-on | 0.5% | 0.2 mg/kg | 0.08 mL | Bare skin |
+| Paste (oral) | 1.87% | 0.1 mg/kg | ~0.01 mL | Orally |
 
 Specifics matter here, because vague advice is useless.
 
 **Ivermectin 1% injectable solution, used topically:** The standard dose is 0.2 mg per kilogram of body weight. For a 2 kg hen (about 4.5 lbs), that's 0.4 mg, which works out to 0.04 mL of the 1% solution. Applied directly to the skin, usually on the back of the neck where they can't preen it off. This is the method most often suggested to new keepers because the dosing math is cleaner.
 
-A practical note: most people eyeball a small drop on the skin for standard-sized hens and a tiny drop for bantams. "A drop" is not a precise measurement, but honestly, for a 5 lb hen using a 1% solution, the therapeutic window is generous enough that you're not going to overdose a healthy bird with a normal drop. That said, use a 1 mL syringe with 0.01 mL markings if you want precision. They're cheap.
+A practical note: "a drop" is not a precise measurement, and drop size varies by bottle and dropper. Weigh the bird and use a 1 mL syringe with 0.01 mL markings so the dose matches the calculation, and confirm the dose with a veterinarian, since ivermectin is not approved for chickens.
 
 **Ivermectin pour-on (0.5% solution):** Dose is the same 0.2 mg/kg, but because the concentration is half that of the injectable, you're using twice the volume. For that same 2 kg hen, you'd apply 0.08 mL. Apply to bare skin, same location.
 

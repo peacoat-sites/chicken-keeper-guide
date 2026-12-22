@@ -2,7 +2,7 @@
 title: "Chicken Ordinances by City: What Local Laws Say"
 date: 2026-06-02T12:52:23.082202+00:00
 draft: false
-description: "Find out if backyard chickens are allowed in your city. Explore local chicken ordinances, zoning laws, and flock size limits to stay compliant with your municip"
+description: "Hen limits, rooster bans and permit rules for four big US cities from their own codes, plus how to find the exact chicken ordinance for your address."
 image: "/img/heroes/18474429.jpg"
 categories: ["legal"]
 tags: ["local laws", "flock size"]
@@ -18,7 +18,7 @@ faqs:
  - q: "If I have 4 legal hens but want to add more, can I just do it and see?"
    a: "You can, but you're accepting real risk. The more common approach is to quietly keep a flock slightly over the limit and maintain good neighbor relations. This works until it doesn't. A formal complaint triggers formal enforcement. If you want to push for a higher limit legitimately, attend a city council meeting and make the case. Bring data on municipal programs in comparable cities. Several cities have raised their limits this way, and it doesn't take a massive organizing effort."
  - q: "Do chicken ordinances apply to bantam breeds the same as standard breeds?"
-   a: "In virtually all cases, yes. Ordinances regulate chickens as a category. A Serama bantam that weighs 10 ounces counts the same as a Jersey Giant that weighs 13 pounds. No known municipality distinguishes between bantam and standard breeds in its hen count. A few ordinances have language about 'miniature poultry' but these are exceptions. Don't assume a bantam breed gives you extra birds. Getting chickens right means getting the paperwork right first. That's not a fun sentence to read, but the alternative is building a coop you have to tear down or reho"
+   a: "In virtually all cases, yes. Ordinances regulate chickens as a category. A Serama bantam that weighs 10 ounces counts the same as a Jersey Giant that weighs 13 pounds. Unless your code says otherwise, assume a bantam uses up one of your allowed birds. Ask the zoning office before you count on extra small birds."
 author: "Chicken Keeper Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -49,18 +49,9 @@ Try this:
 
 That last step matters more than people realize. If a code officer ever shows up, you want documentation that you asked the question and received an official answer. "Someone on the phone told me" protects absolutely nobody.
 
-A few cities worth knowing as reference points: Los Angeles allows up to 10 hens per residential lot with no permit required and a 35-foot setback from neighboring dwellings. Seattle allows up to 8 hens, no roosters, no permit needed. Denver allows up to 8 hens with a $25 annual permit. New York City allows hens (no number cap specified) but prohibits roosters under its health code. Austin allows unlimited hens on lots over 10,000 square feet, with restrictions on smaller lots. Chicago allows up to 50 hens with a permit in residential zones.
+The table near the end of this page shows how four large cities handle it.
 
 ## The Variables That Actually Matter in Your Ordinance
-
-| City | Hen Limit | Roosters | Permit Required | Setback |
-| --- | --- | --- | --- | --- |
-| Los Angeles | 10 | No | No | 35 feet |
-| Seattle | 8 | No | No | Not specified |
-| Denver | 8 | Not specified | Yes ($25/year) | Not specified |
-| New York City | No cap | No | Not specified | Not specified |
-| Austin | Unlimited (10k+ sq ft lots) | Not specified | Not specified | Varies by lot size |
-| Chicago | 50 | Not specified | Yes | Not specified |
 
 When you pull up your municipal code, here's what you're actually looking for. Not all ordinances address every item, and gaps can work in your favor or create ambiguity that gets resolved against you.
 
@@ -89,22 +80,22 @@ If you're already out of compliance, here's what you can actually do:
 - **Rehome birds to reach the legal number.** Painful but straightforward. Rehoming layers to other chicken keepers or small farms takes a few days on Facebook Poultry groups or your local Craigslist.
 - **Relocate the coop** to meet setback requirements. Possible if your lot has room and you didn't pour a concrete pad.
 - **Apply for a variance.** Low success rate for something as specific as a coop setback, but worth trying in municipalities with a formal variance process. Some cities have granted them when neighbors sign a letter of non-objection.
-- **Petition to change the ordinance.** Longer game, but cities do revise chicken ordinances when organized residents push for it. Austin, Portland, and several Denver suburbs all have more permissive rules now than they did in 2010 because residents showed up to city council meetings.
+- **Petition to change the ordinance.** Longer game, but cities do revise chicken ordinances when organized residents push for it. Denver is an example: its council [voted in 2011](https://confluence-denver.com/features/denver_chickens_030216.aspx) to let residents keep up to eight chickens.
 
-## City-by-City Comparison: What to Expect by Municipality Type
+## Chicken Rules in Four Large Cities
 
-This isn't a comprehensive database, but it gives you a realistic framework for what to expect based on where you live.
+These come from each city's own pages or code, checked December 2026. Rules change, so open the link before you buy birds.
 
-| Municipality Type | Typical Hen Limit | Roosters | Permit Required | Notes |
+| City | Hen limit | Roosters | Permit | Distance rules |
 |---|---|---|---|---|
-| Dense urban core (NYC, Chicago, SF) | 4-8 | No | Sometimes | Setbacks often physically impossible on small lots |
-| Mid-size city (Denver, Austin, Nashville) | 6-8 | No | Usually $15-50/yr | Ordinances relatively modern and workable |
-| Suburban municipality | 4-6 | No | Varies | Most likely to have strict setbacks (25-50 ft) |
-| Small town | 4-10+ | Occasionally | Rarely | Code may be outdated or unenforced |
-| Rural township | Often unlimited | Often yes | Rarely | May fall under county rather than city jurisdiction |
-| HOA-governed community | 0 (HOA ban common) | No | N/A | Municipal rules are irrelevant if HOA prohibits |
+| [Denver](https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter/Animal-Protection/Animal-Ordinances-and-Legislation) | 8 hens or ducks combined | No | Yes, $25 once per property | Not stated on the page |
+| [San Diego](https://www.sandiego.gov/urban-farming/bees-and-livestock/chickens) | 5, 15 or 25, depending on where the coop sits | No | Not stated on the page | 15 feet from property lines for up to 15 birds; 50 feet from homes for up to 25 |
+| [Seattle](https://www.seattle.gov/sdci/codes/common-code-questions/animal-codes) | 8, more on lots over 10,000 square feet used as a community garden or urban farm | No | Check with the city | Coop at least 10 feet from homes |
+| [New York City](https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article161.pdf) | None stated in Health Code 161.19 | No | Check with the city | None stated for backyard hens |
 
-One consistent pattern: cities that updated their ordinances after 2010 tend to be more reasonable than cities running on codes written in the 1970s or 1980s. If your city's ordinance looks like it was written when Carter was president, there's often both a regulatory gap and an opportunity to advocate for modernization.
+New York's rule also covers ducks, geese and turkeys, so hens are the only common backyard bird it leaves out. Guides to Chicago, Los Angeles and Austin disagree with each other on limits and distances, so they are not listed here. Read those codes directly.
+
+San Diego shows why a single "hen limit" can mislead. The same yard can hold 5 birds or 15 depending on whether the coop sits 15 feet off the property lines. Measure your lot before you settle on a flock size.
 
 ---
 

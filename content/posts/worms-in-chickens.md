@@ -18,14 +18,14 @@ faqs:
  - q: "Are there natural or herbal wormers that actually work?"
    a: "Some herbs like pumpkin seeds, black seed oil, and wormwood get mentioned frequently in chicken-keeping communities. The evidence for their effectiveness as standalone treatments in established infections is not convincing. Pumpkin seeds contain cucurbitacin, which has shown some anti-parasitic properties in studies, but not at levels that constitute reliable treatment. They are not a sound primary strategy when a flock is known to have a real infection. As a supportive addition to a clean management program? Probably harmless."
  - q: "What's the egg withdrawal period for fenbendazole?"
-   a: "There's no officially established FDA withdrawal period because fenbendazole isn't approved for laying hens in the US. The commonly observed informal standard among backyard keepers and many avian vets is 14 days after the last treatment dose. Some err on the side of 17 to 21 days to be safe. If you're selling eggs or giving them to people who don't know about the treatment, 14 to 17 days minimum. When in doubt, talk to the vet who prescribed the medication."
+   a: "Check the label. The version of fenbendazole made for chicken drinking water is listed for laying hens in federal rules, and that listing gives no egg waiting time. Products made for goats, cattle or horses are a different matter: using one on hens has to go through a vet, who sets how long to hold back the eggs."
 author: "Chicken Keeper Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
-**Yes, laying hens can carry worms without looking sick, and a fecal float is the most reliable way to confirm it.** Roundworms are the most common type in backyard flocks, and signs such as gradual weight loss, a pale comb and falling egg production are not definitive on their own. In the US, no wormer is FDA-approved for laying hens, so treatment is extra-label and calls for a vet's guidance and an egg withdrawal period.
+**Yes, laying hens can carry worms without looking sick, and a fecal float is the most reliable way to confirm it.** Roundworms are the most common type in backyard flocks, and signs such as gradual weight loss, a pale comb and falling egg production are not definitive on their own. Fenbendazole in drinking water is one of the few wormers listed for laying hens in the US, so ask a vet or feed store for a product labeled for chickens.
 
 The rest of the article covers the main worm types, how chickens get infected, how to diagnose them, treatment options, a step-by-step plan for a flock, and prevention such as pasture rotation and dry conditions.
 
@@ -94,17 +94,17 @@ None of these symptoms are definitive on their own. A bird losing weight could h
 
 ## Treatment Options: The Practical Reality
 
-The research here is a little frustrating for backyard keepers in the United States. There are no FDA-approved anthelmintics (wormers) specifically licensed for laying hens in the US. That means any worming treatment used on a laying hen is technically an extra-label use, which legally requires a veterinarian's prescription and guidance.
+Very few wormers are approved for laying hens in the United States. If a product's label doesn't name chickens, using it on a hen is extra-label use, which legally requires a veterinarian's direction.
 
-The practical reality is that many keepers use over-the-counter products. This is not a recommendation to bypass a vet. The point is that it helps to understand the landscape.
+Start with a fecal test, so you treat the worm you have, then look for a product labeled for it.
 
-**Fenbendazole (Safeguard)** is probably the most widely used wormer in backyard flocks. Safeguard Goat Wormer at 10% concentration is the formulation most people use. The typical approach is 1 ml per 5 pounds of body weight given orally for 5 consecutive days. It's effective against roundworms, cecal worms, and some capillary worms. It does not treat tapeworms or gapeworms reliably.
+**Fenbendazole** is the first one to ask about. [Federal rules](https://www.law.cornell.edu/cfr/text/21/520.905a) list fenbendazole in drinking water for laying hens, at 1 mg per kg of body weight a day for five days, against adult large roundworms and cecal worms. It does not treat tapeworms. Buy the product labeled for chickens and follow that label. Goat, cattle and horse versions come in other strengths, and using them on hens has to go through a vet.
 
 **Albendazole** is broader spectrum and more effective against capillary worms, but it carries teratogenic risks if given to laying hens (it can cause defects in developing embryos). Most vets recommend not using it on laying hens or at least advising an extended egg withdrawal period.
 
-**Ivermectin** is sometimes used but has variable efficacy against the worms that matter most in chickens. It's also extra-label and has a withdrawal period you need to respect.
+**Ivermectin** is sometimes used but has variable efficacy against the worms that matter most in chickens. It is also [not approved for chickens](/ivermectin-for-chickens-dosage/), so it should only be used under a vet's direction.
 
-Egg withdrawal periods matter. Fenbendazole has an unofficial withdrawal period most keepers observe at 14 days, meaning eggs laid during treatment and for two weeks after shouldn't be sold or given away. Longer if you're being cautious. Discard or compost them during that window.
+Egg withdrawal periods matter. Follow the one on the label for a product made for chickens. If a vet prescribes something that isn't labeled for hens, ask for the number of days in writing, and don't eat, sell or give away eggs until that date.
 
 A visit to a poultry-knowledgeable vet before you treat is worth the cost. Not every large animal vet understands poultry, so ask specifically if they see chickens before you book.
 

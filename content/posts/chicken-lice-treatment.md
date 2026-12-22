@@ -62,7 +62,7 @@ Poor nutrition doesn't cause lice, but it makes infestations worse. A hen alread
 | Permethrin dust/spray | Permethrin 0.25% | Approved | Good | Primary treatment choice |
 | Pyrethrin products | Pyrethrin | Approved | Shorter | Alternative to permethrin |
 | Spinosad | Spinosad | Organic-approved | Good | Organic flocks, contact + ingestion |
-| Ivermectin | Ivermectin | Not approved for layers (US) | N/A | Use at own risk; no egg withdrawal established |
+| Ivermectin | Ivermectin | Not approved for layers (US) | N/A | Only through a vet; no egg withdrawal established |
 | Diatomaceous earth | DE | N/A | Mild | Preventive only, not for active infestations |
 
 This is where confusion explodes. The internet is full of advice ranging from good to useless, and people waste time and money on things that don't work.
@@ -71,7 +71,7 @@ This is where confusion explodes. The internet is full of advice ranging from go
 
 **Spinosad** is another excellent option, especially if you want something with organic approval. It's available in liquid form and some premixed sprays, works through contact and ingestion, and has a good safety profile for birds.
 
-**Ivermectin** is controversial for layers because it's not approved for use in laying hens in the United States, and there's no established withdrawal period for eggs. You'll see it recommended constantly online. Use it if you want, but understand the regulatory situation.
+**Ivermectin** is controversial for layers because it's not approved for use in laying hens in the United States, and there's no established withdrawal period for eggs. You'll see it recommended often online, but using it on hens legally has to go through a vet. See [why there is no approved dose](/ivermectin-for-chickens-dosage/).
 
 **Diatomaceous earth** is not reliable for active lice infestations. It works as a mild deterrent in dustbathing areas and can help reduce populations over time, but if you have confirmed lice, DE alone will leave your birds suffering for months.
 

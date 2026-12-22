@@ -80,7 +80,7 @@ To save time: a lot of people start with diatomaceous earth (DE). It's not a pri
 
 **Scaly leg mite** gets a different approach. Smother therapy is the standard: coat the legs with petroleum jelly, coconut oil, or a dedicated product like [Scalex Mite & Lice Spray](https://www.amazon.com/s?k=scalex+poultry+mite+spray&tag=contentportfo-20) every few days for several weeks. The idea is to suffocate the mites under the scales. Don't try to peel the scales off. They'll come clean on their own as new healthy scale grows in beneath. This takes months.
 
-**[Ivermectin](/ivermectin-for-chickens-dosage/)** is another option some keepers use, applied as drops on the skin or given orally. It's not labeled specifically for poultry in the US, so you're using it off-label, and there's a withdrawal period to consider if you're eating the eggs. If you're dealing with a severe infestation that's not responding to topical permethrin, talk to an avian vet about ivermectin.
+**[Ivermectin](/ivermectin-for-chickens-dosage/)** is not approved for poultry in the US, so only a vet can legally direct its use, and the vet has to set how long you hold back eggs. If you're dealing with a severe infestation that's not responding to topical permethrin, talk to an avian vet about ivermectin.
 
 ## Cleaning and Preventing Re-Infestation
 

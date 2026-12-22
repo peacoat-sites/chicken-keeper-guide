@@ -3,7 +3,7 @@ title: "How to Collect Chicken Eggs: A Daily Routine Guide"
 date: 2026-12-21T13:00:31.877628+00:00
 draft: false
 description: "Learn the best practices for collecting fresh eggs from your backyard chickens, including timing, handling, and storage tips."
-image: ""
+image: "/img/heroes/35589673.jpg"
 categories: ["eggs"]
 tags: ["egg laying", "egg quality", "flock management"]
 author: "Chicken Keeper Guide Editorial Team"

@@ -3,7 +3,7 @@ title: "Why Is My Chicken Panting? Common Causes and Solutions"
 date: 2026-12-18T11:13:14.321639+00:00
 draft: false
 description: "Learn what causes chicken panting, from heat stress to illness. Discover how to help your bird breathe easier and stay healthy."
-image: ""
+image: "/img/heroes/7202659.jpg"
 categories: ["health"]
 tags: ["heat care", "chicken health"]
 author: "Chicken Keeper Guide Editorial Team"

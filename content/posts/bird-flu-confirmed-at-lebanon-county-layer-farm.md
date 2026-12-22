@@ -3,7 +3,7 @@ title: "Bird Flu Confirmed at Lebanon County Layer Farm"
 date: 2026-12-16T15:59:38.111301+00:00
 draft: false
 description: "Bird Flu Confirmed at Lebanon County Layer Farm - Learn about the H5N1 outbreak affecting poultry operations, containment measures, and impacts on egg supply."
-image: ""
+image: "/img/heroes/11350102.jpg"
 categories: ["trending"]
 tags: ["avian influenza", "disease prevention"]
 author: "Chicken Keeper Guide Editorial Team"

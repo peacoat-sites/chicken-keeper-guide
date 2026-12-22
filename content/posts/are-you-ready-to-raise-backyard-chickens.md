@@ -10,6 +10,7 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-07
+image: "/img/heroes/7782056.jpg"
 ---
 Thinking about tossing some hens in your backyard? Fresh eggs straight from the nest, actual personalities, and something to do besides scroll through your phone, it's appealing. But here's the thing: chickens are living animals that need real care, not a weekend hobby project you'll abandon in July. A quick reality check before you hammer together a coop saves months of frustration and a lot of regret.
 

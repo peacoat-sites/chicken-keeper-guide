@@ -45,7 +45,7 @@ I thought thin wood was just a cosmetic issue the first time I bought a prefab. 
 
 ## The Real Numbers: Space, Predators, and Ventilation
 
-Space math on most product listings is fictional. The industry standard, supported by the University of Kentucky Cooperative Extension Service and most state ag guidelines, is 4 square feet of interior space per standard-size hen, plus 10 square feet of outdoor run per bird. A coop marketed as "holds 6-8 chickens" that has 12 square feet of interior floor space holds 3 hens comfortably. The other three will be crowded, stressed, [pecking each other](/why-are-my-chickens-pecking-each-other/), and running up your vet bills.
+Space math on most product listings is fictional. The industry standard, supported by the University of Kentucky Cooperative Extension Service and most state ag guidelines, is 4 square feet of interior space per standard-size hen, plus 10 square feet of outdoor run per bird. A coop marketed as "holds 6-8 chickens" that has 12 square feet of interior floor space holds 3 hens comfortably. The other three will be crowded, stressed, [pecking each other](/chicken-pecking-order/), and running up your vet bills.
 
 Ventilation is the issue nobody talks about because it's harder to photograph than a cute nesting box. The Merck Veterinary Manual recommends a minimum of 1 square foot of ventilation per bird, positioned near the roofline to allow ammonia and moisture to escape without creating a direct draft on roosting hens. Run your finger around the top of every prefab coop you're considering: if there aren't vent openings near the peak, you're buying a box that will give your birds chronic respiratory disease over a wet winter.
 

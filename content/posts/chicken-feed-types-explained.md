@@ -93,10 +93,6 @@ Most backyard keepers use free-choice feeders, keeping them filled. This works f
 
 ## Comparison Table: Feed Types at a Glance
 
-## Sources
-
-- [cottonbro studio](https://www.pexels.com/@cottonbro)
-
 | Feed Type | Age/Use | Protein % | Calcium % | Notes |
 |---|---|---|---|---|
 | Chick Starter (Medicated) | 0-8 weeks | 18-22% | < 1% | Contains amprolium; skip if vaccinated |
@@ -110,5 +106,7 @@ Most backyard keepers use free-choice feeders, keeping them filled. This works f
 ---
 
 Get the life-stage match right. Keep your feed fresh. Don't overdo the scratch. You're already ahead of most people. Pair solid feed management with good [coop ventilation](/chicken-coop-ventilation/) and a smart setup from the start, and your birds will show it. Better feathers, more energy, better egg production. Feed is probably the most controllable variable you have.
+
+---
 
 *Photo: [cottonbro studio](https://www.pexels.com/@cottonbro) via Pexels*

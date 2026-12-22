@@ -93,10 +93,6 @@ Getting hens to use the nesting boxes rather than random corners of the coop or 
 
 ## Breed-by-Breed Comparison: Expected Laying Age
 
-## Sources
-
-- [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283)
-
 | Breed | Expected First Egg | Annual Egg Production |
 |---|---|---|
 | Leghorn | 16 to 18 weeks | 280 to 320 eggs |
@@ -115,5 +111,7 @@ If you're choosing breeds specifically for egg production and want something tha
 ---
 
 The wait for that first egg is genuinely one of the more exciting parts of keeping chickens, even if the timeline feels endless when you're in the middle of it. Understanding what's happening biologically, knowing what signals to watch for, and setting up your coop properly will put you ahead of most first-time keepers. Get the light right, get the nesting boxes right, and give your birds quality feed. The eggs will come.
+
+---
 
 *Photo: [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283) via Pexels*

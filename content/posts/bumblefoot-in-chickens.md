@@ -114,10 +114,6 @@ Oral antibiotics for bumblefoot typically run 7 to 14 days. The vet may culture 
 
 ## Preventing Bumblefoot Before It Starts
 
-## Sources
-
-- [vet finder tool](https://www.aav.org/search/custom.asp?id=1803)
-
 Prevention is easier than treatment, and most of it comes down to coop management that's good for your flock across the board.
 
 **Roost design:** Use 2x4 lumber laid flat, with the 4-inch side up. This lets the chicken's toes wrap around naturally while their foot pads rest flat. Sand the roost smooth. Set roost height at 18 to 24 inches for heavy breeds, up to 36 inches for lighter ones. Provide ramps or steps if needed.
@@ -133,3 +129,7 @@ Prevention is easier than treatment, and most of it comes down to coop managemen
 ---
 
 Bumblefoot is one of the more treatable conditions you'll encounter in keeping a flock, but it has a way of humbling you fast if you get complacent. Check your birds' feet regularly. Fix roost and flooring problems before they cause injuries. And if you're ever in doubt about severity, call a vet. Your hen's foot is worth more than the cost of a farm call, and a bird who loses a toe or worse because of a treatable infection is a hard thing to shake. You've already got the right instincts. You noticed the limp.
+
+## Sources
+
+- [vet finder tool](https://www.aav.org/search/custom.asp?id=1803)

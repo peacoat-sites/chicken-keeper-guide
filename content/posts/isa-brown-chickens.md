@@ -86,14 +86,12 @@ Fresh water, access to grit if they're free-ranging, and a coop with adequate ve
 
 ## Sourcing ISA Browns
 
-## Sources
-
-- [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283)
-
 You'll find them at most major hatcheries: Cackle Hatchery, Meyer Hatchery, Hoover's Hatchery. Tractor Supply Co. stocks them seasonally as well. Quality is generally consistent across sources because the genetics are so standardized, though a hatchery that vaccinates for Marek's disease is the better baseline choice. It's an easy thing to ask when ordering.
 
 ---
 
 If you want eggs and you want them reliably, ISA Browns are one of the most honest answers backyard chicken keeping has to offer. Go in with clear expectations, give them good care, and they'll outperform almost anything else you could put in that coop.
+
+---
 
 *Photo: [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283) via Pexels*

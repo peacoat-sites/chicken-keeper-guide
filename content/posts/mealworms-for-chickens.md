@@ -68,14 +68,12 @@ I ran a colony for about 18 months. Honestly? It was worth it for the experience
 
 ## The Calcium Problem Nobody Mentions
 
-## Sources
-
-- [RDNE Stock project](https://www.pexels.com/@rdne)
-
 Mealworms have a terrible calcium-to-phosphorus ratio. We're talking roughly 1:18, phosphorus dominant, which is basically the opposite of what a laying hen needs. This doesn't mean you can't feed them, but it does mean that if you're already skimping on oyster shell access, mealworms aren't helping.
 
 Keep a separate oyster shell feeder available free-choice at all times. I use a basic wall-mounted feeder from my local farm store for about $8. Hens will self-regulate their calcium intake pretty well when given the option, but they can't compensate if it's not available.
 
 After ten years, mealworms are still one of my favorite tools for bonding with new birds and getting reluctant hens to eat something medicated they'd otherwise refuse. The trick is keeping them exactly where they belong: a small, deliberate part of the routine, not the main event.
+
+---
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*

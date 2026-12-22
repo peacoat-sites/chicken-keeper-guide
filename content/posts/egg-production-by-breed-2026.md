@@ -47,5 +47,3 @@ These breeds [won't shut down in winter](/adding-light-for-winter-egg-production
 ---
 
 **Bottom line:** Leghorns win on volume. Orpingtons win on temperament. Silkies win on broodiness. Choose based on your actual goal, not what looks pretty in pictures.
-
----

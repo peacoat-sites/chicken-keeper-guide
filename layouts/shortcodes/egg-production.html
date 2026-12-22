@@ -79,7 +79,7 @@ function epCalc(){
   if(ageMult===0){
     document.getElementById('ep-callout').innerHTML='Your chicks are not laying yet. Most hens begin laying at 18-22 weeks (4.5-5.5 months) depending on breed.';
   } else {
-    document.getElementById('ep-callout').innerHTML='Estimated annual total: <strong>'+Math.round(annualPerHen/365*hens*365)+' eggs</strong> from your flock of <strong>'+hens+' hens</strong>. <em>Tip: supplemental lighting (14-16 hrs/day) can significantly boost winter production.</em>';
+    document.getElementById('ep-callout').innerHTML='Over a full year with all four seasons, a flock of <strong>'+hens+' hens</strong> like this lays about <strong>'+Math.round(breedRate*ageMult*hens)+' eggs</strong>. The daily, weekly and monthly numbers above are for the season you picked.';
   }
   document.getElementById('ep-results').style.display='block';
 }

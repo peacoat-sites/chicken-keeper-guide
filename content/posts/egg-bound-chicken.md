@@ -112,15 +112,11 @@ Get a vet immediately if:
 - The egg broke inside her (sudden decline after a brief improvement is a warning sign)
 - She has a prolapsed vent along with the binding
 
-[Avian vets](/vet-care-for-chickens/) can inject oxytocin or calcium, which works way faster than anything you give by mouth in a crisis situation. They can also remove a stuck or broken egg safely.
+[Avian vets](/types-of-chicken-parasites/) can inject oxytocin or calcium, which works way faster than anything you give by mouth in a crisis situation. They can also remove a stuck or broken egg safely.
 
 No avian vet nearby? Call ahead anyway. Many regular vets treat poultry emergencies if you explain it clearly. A general practice vet with small animal experience beats no vet at all.
 
 ## Prevention: What to Do Before It Happens Again
-
-## Sources
-
-- [Black Australorps](https://www.mypetchicken.com/chicken-breeds/Black-Australorp)
 
 If she makes it, or if you want to protect your other hens, prevention is simple but has to be specific.
 
@@ -133,3 +129,7 @@ If she makes it, or if you want to protect your other hens, prevention is simple
 ---
 
 Egg binding comes down to recognition and speed. The hens that live are the ones whose keepers spotted it fast and acted without hesitation. Stock liquid calcium in your kit, learn how to do a warm soak, and don't wait for morning. That's the difference.
+
+## Sources
+
+- [Black Australorps](https://www.mypetchicken.com/chicken-breeds/Black-Australorp)

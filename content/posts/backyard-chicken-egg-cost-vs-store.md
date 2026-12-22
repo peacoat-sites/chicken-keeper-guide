@@ -128,9 +128,3 @@ Don't keep unproductive birds out of pure sentiment forever. A hen in her third 
 The honest version is this: backyard chickens are a hobby that produces food, not a food production system that happens to be enjoyable. Once you accept that framing, the math stops being depressing and starts being irrelevant. You're paying extra for better eggs, a closer connection to your food, and, if you're like me, the small daily pleasure of watching six hens argue over a tomato hornworm. Some things don't need to pencil out.
 
 *Photo: [ZhiCheng Zhang](https://www.pexels.com/@zhicheng-zhang-312594413) via Pexels*
-
----
-
-## Sources
-
-- [ZhiCheng Zhang](https://www.pexels.com/@zhicheng-zhang-312594413)

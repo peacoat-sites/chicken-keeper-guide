@@ -83,5 +83,3 @@ That said, the concern about shortened productive lifespan has some merit. A hen
 ---
 
 *Photo: [Pongpoonat Rungrueng](https://www.pexels.com/@14saill) via Pexels*
-
----

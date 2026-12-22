@@ -90,10 +90,6 @@ This category blindsides people the most because it often hits your best layers.
 
 ## A Practical Step-by-Step Sick Bird Assessment
 
-## Sources
-
-- [Weder Soares Dos Santos](https://www.pexels.com/@weder-soares-dos-santos-202980724)
-
 When you find a bird that's "off," don't panic. Work through this systematically before you reach for a treatment or call a vet.
 
 **Step 1: Isolate her.** Separate the sick bird from the flock immediately. This protects other birds and lets you observe her without competition stress.
@@ -111,5 +107,7 @@ When you find a bird that's "off," don't panic. Work through this systematically
 ---
 
 The birds that thrive in backyard flocks usually have one thing in common: an observant keeper. You don't need a veterinary degree. You just need to look at your chickens every day with real attention, know what's normal for them, and move fast when something changes. Most of these conditions are manageable if you catch them early. It's the waiting and hoping that costs birds their lives.
+
+---
 
 *Photo: [Weder Soares Dos Santos](https://www.pexels.com/@weder-soares-dos-santos-202980724) via Pexels*

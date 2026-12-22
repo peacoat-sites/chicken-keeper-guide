@@ -127,6 +127,8 @@ Learn more about flock health and waterer hygiene in [Gail Damerow's Chicken Hea
 
 ---
 
+The waterer you'll actually use consistently beats the optimal system you'll keep meaning to set up properly. Start with a nipple bucket, get the height right, and sort out winter heating before the first hard freeze. The rest is refinement.
+
 ## Sources
 
 - Gail Damerow, *The Chicken Health Handbook*, 2nd edition (Storey Publishing): Comprehensive reference on poultry health, water quality, and disease prevention for small flocks.
@@ -136,7 +138,5 @@ Learn more about flock health and waterer hygiene in [Gail Damerow's Chicken Hea
 - USDA National Poultry Improvement Plan (NPIP) guidelines on small-flock biosecurity, specifically sections on water sanitation and disease vector control.
 
 ---
-
-The waterer you'll actually use consistently beats the optimal system you'll keep meaning to set up properly. Start with a nipple bucket, get the height right, and sort out winter heating before the first hard freeze. The rest is refinement.
 
 *Photo: [Ruslan Alekso](https://www.pexels.com/@oskelaq) via Pexels*

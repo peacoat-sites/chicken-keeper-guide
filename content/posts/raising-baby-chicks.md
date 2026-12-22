@@ -81,10 +81,6 @@ One thing almost nobody mentions: the coop air quality matters more during the t
 
 ## The Breed Question (and Why It Matters Earlier Than You Think)
 
-## Sources
-
-- [Duygu](https://www.pexels.com/@duygugungor)
-
 You can't raise chicks well without knowing something about what they're going to become, because breeds differ in surprising ways even at the chick stage.
 
 Buff Orpingtons are calm, grow fast, and make excellent first-time birds. Rhode Island Reds are curious and vigorous but can be bullies in a mixed flock from very early on. Easter Eggers are flighty and will absolutely roost on top of your brooder lamp fixture by week two if you give them the chance. Cornish Cross meat chicks need a completely different management approach: lower protein after week three, limited access to feed for 12 hours a day to prevent leg and heart problems, and a tighter processing window. Don't mix Cornish Cross with laying breeds in the same brooder unless you enjoy chaos.
@@ -96,5 +92,7 @@ If you're sourcing from a hatchery, Murray McMurray and Hoover's are both reliab
 Chicks are usually lost because of what a keeper didn't know to check, not because of a lack of care. Many resources are written for idealized conditions rather than real ones. A drafty garage in March doesn't behave like the diagrams suggest, so measure the temperature where the chicks actually are. Real chicks don't read temperature charts. Watch how they behave instead.
 
 What they do respond to: consistency, warmth in the right amount, clean water they can actually reach, and someone checking on them twice a day with their eyes open. Get those four things right and your odds go up dramatically. The rest you'll learn as you go.
+
+---
 
 *Photo: [Duygu](https://www.pexels.com/@duygugungor) via Pexels*

@@ -72,16 +72,6 @@ Reproductive infections, egg yolk peritonitis, lice, mites, and internal parasit
 
 ## Breed Makes a Bigger Difference Than Most People Realize
 
-| Breed | Year 1 Avg (eggs/yr) | Year 3 Avg (eggs/yr) | Productive Years |
-|---|---|---|---|
-| Leghorn | 280-300 | 160-190 | 3-4 years |
-| ISA Brown / Golden Comet | 300-320 | 120-150 | 2-3 years |
-| Rhode Island Red | 250-270 | 160-180 | 4-5 years |
-| Plymouth Rock | 200-220 | 140-160 | 5-6 years |
-| Australorp | 240-260 | 150-170 | 4-5 years |
-| Sussex | 180-220 | 130-150 | 5-6 years |
-| Silkie | 80-120 | 60-90 | 4-5 years |
-
 Not all hens are built the same. Production breeds like Leghorns, Golden Comets, and ISA Browns are engineered for maximum output and will outlay almost any heritage breed in years one and two. But that intensity comes at a cost: they tend to age out of productive laying faster.
 
 Heritage breeds, dual-purpose birds, and some of the calmer docile breeds lay fewer eggs per year but distribute that output over more years. A Plymouth Rock, for example, might average 200 eggs per year but hold around 150 eggs per year through age five. Compared to a production hybrid that gave you 300 in year one and 80 in year four, the Rock's consistency has real value.

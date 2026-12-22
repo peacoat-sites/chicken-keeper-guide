@@ -99,12 +99,6 @@ You can check freshness with a float test. Fill a bowl with cool water and lower
 
 {{< ib "decide" />}}
 
-## Sources
-
-- [Shell Eggs from Farm to Table (USDA FSIS)](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table): The "Shell Eggs from Farm to Table" consumer guidance, covering refrigeration, cleaning, and egg storage.
-- [CDC Salmonella Outbreaks Linked to Backyard Poultry](https://www.cdc.gov/salmonella/outbreaks/saintpaul-04-26/index.html): The "Backyard Poultry" guidance on handling birds and eggs safely and washing hands after contact.
-- [Penn State Extension](https://extension.psu.edu/): Poultry publications on backyard flock management, including egg production and nesting.
-
 ### Do I need to wash eggs from my backyard chickens?
 
 Only if they're visibly dirty, and only right before you use them. If you do wash, use water warmer than the egg, then refrigerate it. Lightly soiled eggs can usually be dry-cleaned with a brush or dry cloth instead.
@@ -124,3 +118,9 @@ Usually because the nest boxes are too few, too dark, too crowded, or not where 
 ### Is it safe to eat a cracked egg from my flock?
 
 Don't eat cracked eggs. A cracked shell lets bacteria in, and the egg can't be sealed off from contamination once it's broken. Use cracked eggs for feed or compost only if you're comfortable with that, or discard them.
+
+## Sources
+
+- [Shell Eggs from Farm to Table (USDA FSIS)](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table): The "Shell Eggs from Farm to Table" consumer guidance, covering refrigeration, cleaning, and egg storage.
+- [CDC Salmonella Outbreaks Linked to Backyard Poultry](https://www.cdc.gov/salmonella/outbreaks/saintpaul-04-26/index.html): The "Backyard Poultry" guidance on handling birds and eggs safely and washing hands after contact.
+- [Penn State Extension](https://extension.psu.edu/): Poultry publications on backyard flock management, including egg production and nesting.

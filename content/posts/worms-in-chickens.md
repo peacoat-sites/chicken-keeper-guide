@@ -132,10 +132,6 @@ If you suspect or confirm a worm issue, here's the approach to follow.
 
 ## Prevention: What Actually Moves the Needle
 
-## Sources
-
-- [Merck Veterinary Manual](https://www.merckvetmanual.com)
-
 You can't fully prevent worms if your birds have access to soil. What you can do is reduce the burden and catch problems early.
 
 Pasture rotation is the single most effective tool, and it's free if you have the space. Giving a pasture area a 3 to 6 month rest dramatically reduces the infective egg population in the soil. Even rotating between two sections helps.
@@ -151,3 +147,7 @@ The best tool you have is your eyes and a relationship with a poultry vet. Know 
 ---
 
 Worms are invisible until they aren't, and by the time the signs are obvious, you've usually got a bird that's been struggling for weeks. Routine fecal floats catch parasites early, before visible symptoms appear. Know what's normal for each of your birds, get a fecal float done if something seems off, find a vet who actually knows poultry, and don't let the lack of FDA-approved products make you feel like your options are zero. They're not.
+
+## Sources
+
+- [Merck Veterinary Manual](https://www.merckvetmanual.com)

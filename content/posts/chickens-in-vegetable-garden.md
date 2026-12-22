@@ -73,10 +73,6 @@ If you want to be more precise about it, chicken manure averages around 1.1% nit
 
 ### FAQ
 
-## Sources
-
-- [Friede Dia](https://www.pexels.com/@friededia)
-
 #### Can chickens eat vegetable garden scraps and trimmings?
 
 Yes, and most kitchen scraps from your garden are great for them: melon rinds, corn husks, tomato tops, carrot peels, leafy greens. Skip anything in the nightshade family in large quantities, raw potatoes, and onion skins in excess. Chickens are less delicate about food than the internet suggests, but a few things can cause problems.
@@ -100,5 +96,7 @@ Heavier, calmer breeds scratch less destructively and are easier to work around:
 ---
 
 Give it one full season with deliberate timing and even basic fencing, and most people find the relationship works. The trick isn't keeping chickens out of the garden forever. It's controlling when they're in it.
+
+---
 
 *Photo: [Friede Dia](https://www.pexels.com/@friededia) via Pexels*

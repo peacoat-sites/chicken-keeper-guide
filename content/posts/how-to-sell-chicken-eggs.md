@@ -114,13 +114,6 @@ Avoid claims you can't back up. "Organic," "free range," "pasture raised," and "
 
 Finally, don't skip the basics because the operation is small. Clean nest boxes, daily collection, cold storage, and honest labels are what separate a seller people return to from one they quietly stop buying from.
 
-## Sources
-
-- [USDA AMS US Standards, Grades, and Weight Classes for Shell Eggs](https://www.ams.usda.gov/sites/default/files/media/Shell_Egg_Standard[1].pdf): Egg grading standards and the Egg Grading Manual, including the weight classes used for size labeling.
-- [FDA Prevention of Salmonella Enteritidis in Shell Eggs (Egg Safety Rule)](https://www.fda.gov/media/86276/download): The Egg Safety Rule (21 CFR Part 118 and related egg handling requirements) and its scope for producers with 3,000 or more laying hens.
-- [APHIS National Poultry Improvement Plan](https://www.aphis.usda.gov/news/program-update/usda-finalizes-updates-national-poultry-improvement-plan-regulations): The National Poultry Improvement Plan, which covers voluntary flock testing programs that some buyers ask about.
-- [FSIS Shell Eggs from Farm to Table](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table): Consumer guidance on egg safety, storage, and handling, useful for writing your carton and sign instructions.
-
 ### Do I need a license to sell eggs from my backyard flock?
 
 It depends on your state and sometimes your flock size. Many states exempt very small producers from licensing for direct sales to consumers, but others require a registration or permit once you pass a set number of birds or sell to a store or restaurant. Call your state department of agriculture to confirm before you sell.
@@ -140,5 +133,14 @@ Unwashed eggs can often be kept at room temperature for a time because the bloom
 ### How many hens do I need to make selling worthwhile?
 
 There's no single answer, because feed prices, laying rates, and local demand all vary. A small flock of six hens averaging four eggs per week produces about 8.7 dozen a month, which is enough to supply a few regular buyers. The Egg Production Calc on this site can help you estimate your own weekly output.
+
+## Sources
+
+- [USDA AMS US Standards, Grades, and Weight Classes for Shell Eggs](https://www.ams.usda.gov/sites/default/files/media/Shell_Egg_Standard[1].pdf): Egg grading standards and the Egg Grading Manual, including the weight classes used for size labeling.
+- [FDA Prevention of Salmonella Enteritidis in Shell Eggs (Egg Safety Rule)](https://www.fda.gov/media/86276/download): The Egg Safety Rule (21 CFR Part 118 and related egg handling requirements) and its scope for producers with 3,000 or more laying hens.
+- [APHIS National Poultry Improvement Plan](https://www.aphis.usda.gov/news/program-update/usda-finalizes-updates-national-poultry-improvement-plan-regulations): The National Poultry Improvement Plan, which covers voluntary flock testing programs that some buyers ask about.
+- [FSIS Shell Eggs from Farm to Table](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table): Consumer guidance on egg safety, storage, and handling, useful for writing your carton and sign instructions.
+
+---
 
 *Photo: [Jahra Tasfia Reza](https://www.pexels.com/@jahratreza) via Pexels*

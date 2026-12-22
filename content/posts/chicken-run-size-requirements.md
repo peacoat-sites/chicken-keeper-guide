@@ -17,7 +17,7 @@ faqs:
    a: "Watch your flock. Chronic feather pecking, bare back patches, birds spending time pressed against the fence line, a dominant hen who terrorizes the others constantly, persistent respiratory issues, recurring bumblefoot: these are signals. Also look at the ground. If it's completely stripped of vegetation and heavily compacted within two weeks of a new flock moving in, the density is too high for that space."
  - q: "Does coop size count toward run space requirements?"
    a: "In some guidelines, yes, and the birds do use the coop floor during the day to a small degree. But in practical terms, the two are best counted separately. Coop space is for sleeping and laying. Run space is for living, foraging, and movement. Don't try to stretch your run numbers by including the coop floor."
- - q: "What's the biggest run I've seen backyard keepers wish they'd built?"
+ - q: "How big a run should I build if I have the space?"
    a: "Most keepers who stay with chickens for a few years end up wanting more room, and running out of space is one of the most common reasons people rebuild. Extra space is rarely regretted, while too little forces costly expansions. Build as big as your yard and budget allow on day one, and size the run and coop for the flock you expect to have in two years. Future you will be grateful."
 author: "Chicken Keeper Guide Editorial Team"
 author_slug: "editorial-team"
@@ -28,13 +28,6 @@ lastmod: 2026-11-16T16:00:00Z
 A flock of six hens in a 6x6 foot run. Looks fine on paper, right? That's 36 square feet, or 6 square feet per bird. You'll see that exact number on dozens of websites and it technically hits the minimum recommendation. In practice, a 6x6 run for six standard-size chickens often results in bare dirt, stressed birds, and a pecking order enforced with blood. Space matters more than beginners realize. Those minimums printed in guides? They're the bare minimum to survive, not thrive.
 
 ## How Much Space Does a Chicken Run Actually Need?
-
-| Flock Size | Minimum Recommended Run (10 sq ft/bird) | Comfortable Run (15 sq ft/bird) | Ideal if Confined Full-Time (20+ sq ft/bird) |
-|------------|------------------------------------------|----------------------------------|-----------------------------------------------|
-| 4 birds | 40 sq ft | 60 sq ft | 80+ sq ft |
-| 6 birds | 60 sq ft | 90 sq ft | 120+ sq ft |
-| 8 birds | 80 sq ft | 120 sq ft | 160+ sq ft |
-| 12 birds | 120 sq ft | 180 sq ft | 240+ sq ft |
 
 More than you think.
 
@@ -107,10 +100,6 @@ Roosting bars, elevated platforms, a simple swing, stacked hay bales, give birds
 
 ## Enrichment and Run Management: Making Smaller Spaces Work Harder
 
-## Sources
-
-- [Sarah-Claude Lévesque St-Louis](https://www.pexels.com/@sarah-claude-levesque-st-louis-156920272)
-
 Not everyone has a quarter acre for a chicken run. Suburban and urban keepers work with genuine physical constraints. Smart management can stretch your square footage meaningfully.
 
 Rotating access is one of the best tools. Build two smaller sections side by side and alternate which section the flock uses. One side rests, grass recovers, ground dries out, and your birds always have a healthier environment than a single static run could provide.
@@ -122,5 +111,7 @@ Vertical space is underused. A 60 square foot run with two levels accessed by ra
 ---
 
 Chicken keeping is one of those hobbies where the first few weeks' setup decisions affect your experience for years. Get the space right from the beginning and you'll spend your time enjoying your flock instead of troubleshooting overcrowding problems. When in doubt, build bigger. The chickens will use every square foot you give them.
+
+---
 
 *Photo: [Sarah-Claude Lévesque St-Louis](https://www.pexels.com/@sarah-claude-levesque-st-louis-156920272) via Pexels*

@@ -44,7 +44,7 @@ Here's how I triage it in my own yard.
 
 **Swollen sinuses, one-sided facial swelling, frothy eyes.** Mycoplasma synoviae or Infectious Coryza both cause this kind of presentation. Coryza has a distinctive, awful smell to the nasal discharge, sort of sweet and rotten. If you smell it, you'll know it. Coryza responds to antibiotics but it's highly contagious and re-infection is possible because immunity after illness is incomplete.
 
-**Gasping, especially in young birds, or birds that look like they're stretching their necks to breathe.** This is the one that should make you move fast. Gapeworm can cause gasping (you can sometimes see the worms by looking down the bird's throat with a flashlight), but in vaccinated or adult birds, [Newcastle Disease](/newcastle-disease-chickens/) is the nightmare scenario. True virulent Newcastle is reportable to the USDA. If birds are dying rapidly and gasping, call your state veterinarian's office before doing anything else.
+**Gasping, especially in young birds, or birds that look like they're stretching their necks to breathe.** This is the one that should make you move fast. Gapeworm can cause gasping (you can sometimes see the worms by looking down the bird's throat with a flashlight), but in vaccinated or adult birds, [Newcastle Disease](/mareks-disease-chickens/) is the nightmare scenario. True virulent Newcastle is reportable to the USDA. If birds are dying rapidly and gasping, call your state veterinarian's office before doing anything else.
 
 ## The Mistake Most People Make First
 
@@ -59,7 +59,7 @@ Grabbing whatever antibiotic they have on hand and dosing the whole flock.
 
 I understand why. It feels like doing something. It feels responsible. But antibiotics do nothing against viral diseases, which probably account for 60 to 70 percent of backyard respiratory cases. And overusing them contributes to resistance, which matters if you ever have a bacterial infection you genuinely need to treat.
 
-The two antibiotics most commonly used for [respiratory illness in backyard chickens](/vet-care-for-chickens/) are Tylosin (sold as Tylan 50 injectable or Tylan Soluble powder) and Oxytetracycline (sold as Duramycin or Terramycin). Tylosin is specifically good for Mycoplasma. Oxytetracycline has broader spectrum use but weaker Mycoplasma coverage.
+The two antibiotics most commonly used for [respiratory illness in backyard chickens](/types-of-chicken-parasites/) are Tylosin (sold as Tylan 50 injectable or Tylan Soluble powder) and Oxytetracycline (sold as Duramycin or Terramycin). Tylosin is specifically good for Mycoplasma. Oxytetracycline has broader spectrum use but weaker Mycoplasma coverage.
 
 [Tylan Soluble Powder is available on Amazon](https://www.amazon.com/s?k=tylan+soluble+powder+poultry) and can be dissolved in drinking water. Note that as of late 2023, there are new FDA rules under VFD (Veterinary Feed Directive) regulations affecting how some of these drugs can be obtained. Depending on your state, you may need a vet relationship to get them. This is worth knowing before you're in a crisis.
 
@@ -79,10 +79,6 @@ Mold is a separate problem worth mentioning. Aspergillosis, the fungal respirato
 
 ## When to Separate, When to Treat, When to Cull
 
-## Sources
-
-- [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283)
-
 You might be wondering about quarantine. The honest answer is complicated.
 
 But if three birds are already symptomatic, you're probably past the containment stage. The flock has been exposed. At that point, focus on supporting everyone: keep feeders and waterers clean (I run a weak bleach rinse on waterers every other day during an outbreak), improve ventilation, reduce stress from overcrowding or extreme cold, and make the call on whether to treat.
@@ -96,5 +92,7 @@ If your bird shows stable appetite and breathing improvement over the next 48 ho
 Stay warm out there. So do your girls.
 
 *Maria Vasquez has kept laying hens for ten years in New Mexico and southern Colorado, ranging from a four-bird suburban setup to a 40-bird mixed flock. This article may contain affiliate links.*
+
+---
 
 *Photo: [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283) via Pexels*

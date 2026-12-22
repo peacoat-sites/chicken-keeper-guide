@@ -71,10 +71,6 @@ Moldy food is the other category people skip over entirely. Mold produces mycoto
 
 ## Treats That Actually Do a Job
 
-## Sources
-
-- [Avinash reddy Kosna](https://www.pexels.com/@avinash-reddy-kosna-227061)
-
 Some treats pull double duty, and those are the ones worth keeping on hand.
 
 Fermented feed is technically a food, not a treat, but a lot of keepers introduce it as an add-on and their hens treat it like one. Fermenting your regular layer feed for 3-4 days (just water, a jar, and time) increases nutrient bioavailability and adds beneficial bacteria. I saw a noticeable improvement in shell quality and overall flock energy the first winter I did this consistently.
@@ -86,5 +82,7 @@ Pumpkin seeds get passed around online as a natural dewormer. The research is mi
 Scratch grains deserve a specific mention because they're probably the most misunderstood product in the chicken world. Scratch is a treat, not feed. Many first-time keepers assume it's a balanced diet supplement, but it's basically birdseed for chickens. In cold weather, a small amount of scratch in the evening can give your hens a caloric boost to generate body heat overnight. In other situations, skip it or use it sparingly.
 
 Feed your birds well, treat them thoughtfully, and don't let the internet convince you that your chickens need a gourmet snack rotation to be healthy. They don't. They need complete feed, clean water, and the occasional mealworm. Everything else is bonus.
+
+---
 
 *Photo: [Avinash reddy Kosna](https://www.pexels.com/@avinash-reddy-kosna-227061) via Pexels*

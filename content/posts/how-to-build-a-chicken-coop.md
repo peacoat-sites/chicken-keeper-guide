@@ -111,10 +111,6 @@ Check every joint and corner on the exterior. A half-inch gap near a vent might 
 
 ## Common Mistakes and How to Avoid Them
 
-## Sources
-
-- [Ivan Babydov](https://www.pexels.com/@babydov)
-
 | Mistake | Why It Matters | The Fix |
 |---|---|---|
 | Too little ventilation | Respiratory illness, ammonia buildup, frostbite | At least 1 sq ft of venting per 10 sq ft of floor space |
@@ -126,5 +122,7 @@ Check every joint and corner on the exterior. A half-inch gap near a vent might 
 | Untreated wood at ground contact | Rot in 2-3 years | Use pressure-treated for any ground-contact members |
 
 A well-built coop means healthier birds, easier daily chores, and the kind of quiet satisfaction that comes from making something with your own hands that actually works. Take your time with the planning, don't cut corners on predator-proofing, and build bigger than you think you need. Future you, standing out there at 7am with a coffee and a flock of happy birds, will be glad you did.
+
+---
 
 *Photo: [Ivan Babydov](https://www.pexels.com/@babydov) via Pexels*

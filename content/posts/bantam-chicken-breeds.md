@@ -80,14 +80,12 @@ For feeders, smaller bantams sometimes struggle with standard trough feeders if 
 
 ## Mixing Bantams with Standard Breeds
 
-## Sources
-
-- [Andreas Ebner](https://www.pexels.com/@andreas-ebner-246992646)
-
 Results vary depending on flock dynamics. Some keepers find bantam hens integrate fine with standard flocks, while others report them being bullied to the point of feather loss and injury. The main variable is flock dynamics and space. If you've got pushy breeds in your standard flock, like Rhode Island Reds or production birds who've established a rigid pecking order, adding bantams can go badly.
 
-My most successful mixed flocks have been bantam roosters with bantam hens housed together, adjacent to standard hens with shared run space but separate sleeping areas. That way the bantams have a retreat that the larger birds can't crowd them out of.
+One setup that lowers the risk is to house bantam roosters and hens together, next to the standard hens, with shared run space but separate sleeping areas. That way the bantams have a retreat that the larger birds can't crowd them out of.
 
 If you want to run a fully mixed flock, Cochins, Silkies, and d'Uccles tend to integrate better than Old English Game or Seramas. And always introduce bantams at night, same as any new bird.
+
+---
 
 *Photo: [Andreas Ebner](https://www.pexels.com/@andreas-ebner-246992646) via Pexels*

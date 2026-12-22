@@ -58,14 +58,6 @@ The critical detail: *above the roost line*. Your birds sleep at the highest poi
 
 ## How Much Ventilation Does Your Coop Actually Need?
 
-| Coop Size | Minimum Ventilation (1:10 rule) | Recommended (Hot/Humid Climate) |
-|---|---|---|
-| 4x4 (16 sq ft) | 1.6 sq ft | 4 sq ft |
-| 4x8 (32 sq ft) | 3.2 sq ft | 8 sq ft |
-| 6x8 (48 sq ft) | 4.8 sq ft | 12 sq ft |
-| 8x10 (80 sq ft) | 8 sq ft | 20 sq ft |
-| 10x12 (120 sq ft) | 12 sq ft | 30 sq ft |
-
 The general rule is 1 square foot of ventilation per 10 square feet of floor space. It's a starting point.
 
 In practice, you need more than that in most climates. Pat Foreman, author of [*City Chicks*](https://www.amazon.com/City-Chicks-Micro-flock-Management-Self-Reliance/dp/0963092545?tag=contentportfo-20), recommends closer to 1 square foot per 4 square feet of floor space for humid regions. In hot, humid climates like the Southeast, some coops do best with nearly the entire upper wall open in summer, covered only with hardware cloth.
@@ -115,10 +107,6 @@ You don't need a custom-built coop to get this right. Well-ventilated coops can 
 
 ## How to Tell If Your Ventilation Is Working
 
-## Sources
-
-- [Urban Roots](https://www.pexels.com/@urban-roots-2030955047)
-
 Your nose and eyes are your best tools. You don't need fancy equipment.
 
 **Ammonia test:** Walk into your coop first thing in the morning before you've cleaned it or opened it up. Crouch down to roost height and breathe in. If your eyes water or you smell ammonia clearly, your birds have been breathing that all night. Fix it today.
@@ -130,5 +118,7 @@ Your nose and eyes are your best tools. You don't need fancy equipment.
 **The litter test:** Good litter should feel dry and crumbly, not damp and compacted. If it's staying wet even with regular stirring, moisture in the air is likely the problem.
 
 Getting ventilation right doesn't feel urgent until suddenly it is. Healthy birds in a well-ventilated coop just quietly go about their business. You won't necessarily notice how much better things are until you fix a problem you didn't know you had. Take an honest look at your setup this week, check for ammonia and condensation, and make the adjustments your flock needs. It's one of the highest-return investments you can make in their health.
+
+---
 
 *Photo: [Urban Roots](https://www.pexels.com/@urban-roots-2030955047) via Pexels*

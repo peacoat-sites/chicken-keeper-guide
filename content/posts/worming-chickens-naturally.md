@@ -69,14 +69,12 @@ What they are good for: keeping the baseline worm load low so it never reaches t
 
 ## The Management Practices Nobody Talks About Enough
 
-## Sources
-
-- [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283)
-
 Natural supplements alone won't accomplish much if your coop and run conditions are a worm incubator. Worm eggs can survive in moist soil for months to years. Overcrowded runs, wet bedding, and lack of rotation are bigger drivers of heavy worm loads than anything a pumpkin seed can fix.
 
 Rotate pasture or run access if you can. Even a two-section divided run with a few weeks of rest between them makes a measurable difference. Manage moisture too: standing water, perpetually wet corners near waterers, and deep-litter problems are where eggs persist and accumulate. Clean waterers every few days in warm weather.
 
 If your run is a barren dirt patch with 12 birds in it, you're going to fight a losing battle regardless of what you add to the feed.
+
+---
 
 *Photo: [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283) via Pexels*

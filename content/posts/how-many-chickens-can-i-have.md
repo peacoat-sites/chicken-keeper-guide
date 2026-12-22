@@ -41,13 +41,6 @@ There is no universal answer to how many chickens you can have. The number that 
 
 ## What the Square Footage Rules Actually Mean
 
-| Setup Type | Indoor Space Per Bird | Outdoor Run Per Bird | Notes |
-|---|---|---|---|
-| Bare minimum (confined run) | 4 sq ft | 10 sq ft | Acceptable, but monitor closely for stress behaviors |
-| Comfortable confined flock | 6 sq ft | 15 sq ft | Healthier birds, fewer behavioral problems |
-| Free range or large run | 4 sq ft indoor | 50+ sq ft or unlimited | The outdoor space compensates enormously |
-| Heavy breeds (Orpingtons, Brahmas) | 6-8 sq ft | 15-20 sq ft | Larger bodies need more room to move comfortably |
-
 The most commonly cited guideline is 4 square feet of indoor coop space per bird and 10 square feet of outdoor run space per bird. Those numbers are reasonable minimums, but birds kept at those minimums will have a lower quality of life than birds given more room, and crowding is one of the primary drivers of pecking, feather pulling, and disease transmission.
 
 Here's a more useful framework:
@@ -102,10 +95,6 @@ A well-protected coop for eight birds costs more to build than a flimsy coop for
 
 ## A Step-by-Step Process for Landing on Your Number
 
-## Sources
-
-- [Erik Karits](https://www.pexels.com/@erik-karits-2093459)
-
 If you're ready to make an actual decision, here's a step-by-step way to work through it:
 
 **Step 1: Check your local regulations.** Search "[your city/county] chicken ordinance" and call to confirm. Get the specifics in writing if you can. Ask about permit requirements and setback distances specifically.
@@ -123,5 +112,7 @@ If you're ready to make an actual decision, here's a step-by-step way to work th
 ---
 
 The honest answer to "how many chickens can I have" is: start with less than you think you want, set up well, and let the experience tell you if you have capacity for more. Keepers who max out on birds before learning flock management often struggle, while those who start small, learn the rhythms of daily care, and expand from there tend to thrive. Your future hens will be better off for it, and honestly, so will you.
+
+---
 
 *Photo: [Erik Karits](https://www.pexels.com/@erik-karits-2093459) via Pexels*

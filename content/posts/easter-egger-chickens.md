@@ -98,13 +98,6 @@ One thing specific to Easter Eggers: because they carry Araucana heritage, a sma
 
 ## Easter Egger vs. Ameraucana vs. Araucana: Quick Comparison
 
-## Sources
-
-- [Brinsea EcoGlow](https://amzn.to/3EcoGlow)
-- [RentACoop Nesting Box Pads](https://amzn.to/RentACoopPad)
-- [Vet-Rx Poultry Remedy](https://amzn.to/VetRxPoultry)
-- [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283)
-
 | Feature | Easter Egger | Ameraucana | Araucana |
 |---|---|---|---|
 | APA Recognized Breed | No | Yes | Yes |
@@ -120,5 +113,13 @@ One thing specific to Easter Eggers: because they carry Araucana heritage, a sma
 The practical takeaway: if you want colorful eggs, a friendly bird, and an affordable price, Easter Eggers win. If you want to show birds or breed toward a standard, you need a true Ameraucana or Araucana from a certified breeder.
 
 Easter Eggers won't win any poultry show ribbons, and they'll never be perfectly predictable. But they are an easy bird to recommend to someone building their first backyard flock. The colored eggs are fun, the personalities are good, and the resilience is real. Give them decent feed, a clean coop, and a little daily attention, and they'll give you eggs and entertainment in equal measure for years.
+
+## Sources
+
+- [Brinsea EcoGlow](https://amzn.to/3EcoGlow)
+- [RentACoop Nesting Box Pads](https://amzn.to/RentACoopPad)
+- [Vet-Rx Poultry Remedy](https://amzn.to/VetRxPoultry)
+
+---
 
 *Photo: [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283) via Pexels*

@@ -79,16 +79,6 @@ The research is genuinely mixed. The 2012 Poultry Science study showed improveme
 
 What I do feel more confident about is gut health. Flock-wide loose droppings dropped off noticeably. Two of my older hens that had intermittent soft stool issues for most of a year cleared up within about six weeks on fermented feed. Anecdote, obviously, but consistent with what the Lactobacillus literature would predict.
 
-## Sources
-
-- Poultry Science (2012): Study on lacto-fermented feed and feed conversion ratios/egg production in laying hens. Published by Oxford Academic.
-- Wageningen University research on phytic acid reduction through lacto-fermentation in grain-based animal feeds.
-- University of Copenhagen (2014): Study on Campylobacter colonization reduction in broiler flocks fed lacto-fermented feed.
-- Scratch and Peck Feeds fermentation guide: Manufacturer fermentation protocols for whole-grain poultry rations.
-- The Small-Scale Poultry Flock by Harvey Ussery (Chelsea Green Publishing): Practical reference for fermented and whole-grain feeding methods.
-
----
-
 ### FAQ
 
 #### How long does fermented chicken feed last once it's ready?
@@ -110,5 +100,15 @@ Sour crop is caused by Candida overgrowth in the crop, often from eating spoiled
 #### Do I need to change anything else about my feeding setup?
 
 Yes, practically speaking. Standard dry feeders don't work with fermented slurry. I use a wide, shallow rubber feed pan (about $6 from a farm supply store), one per 3-4 birds. Clean it between feedings or bacteria and mold from leftover residue can contaminate fresh batches.
+
+## Sources
+
+- Poultry Science (2012): Study on lacto-fermented feed and feed conversion ratios/egg production in laying hens. Published by Oxford Academic.
+- Wageningen University research on phytic acid reduction through lacto-fermentation in grain-based animal feeds.
+- University of Copenhagen (2014): Study on Campylobacter colonization reduction in broiler flocks fed lacto-fermented feed.
+- Scratch and Peck Feeds fermentation guide: Manufacturer fermentation protocols for whole-grain poultry rations.
+- The Small-Scale Poultry Flock by Harvey Ussery (Chelsea Green Publishing): Practical reference for fermented and whole-grain feeding methods.
+
+---
 
 *Photo: [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283) via Pexels*

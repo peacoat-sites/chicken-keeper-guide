@@ -74,12 +74,6 @@ A few options that actually work.
 
 ### Frequently Asked Questions
 
-## Sources
-
-- [Municode.com](https://library.municode.com)
-- [@ Prestige by Nature](https://www.pexels.com/@prestige-by-nature-1116200106)
-- Livestock. Talk
-
 #### Can I keep a rooster if I have a backyard chicken permit?
 
 Not necessarily. Many cities issue permits specifically for hens only. Read the permit language carefully; it will usually say "female chickens" or "laying hens" and explicitly exclude roosters. Assuming your hen permit covers a rooster is one of the most common mistakes I see.
@@ -103,5 +97,12 @@ Not really. Some individuals are quieter than others and certain bantam breeds l
 The 20 minutes you spend on Municode and your HOA documents right now will save you a lot of grief later. If the rules aren't in your favor, there are real paths forward that don't involve hoping nobody notices. Your flock, and your neighbors, will be better off for it.
 
 *By Dana Hargrove*
+
+## Sources
+
+- [Municode.com](https://library.municode.com)
+- Livestock. Talk
+
+---
 
 *Photo: [@ Prestige by Nature](https://www.pexels.com/@prestige-by-nature-1116200106) via Pexels*

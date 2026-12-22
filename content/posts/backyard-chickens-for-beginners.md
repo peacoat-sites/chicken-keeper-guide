@@ -41,15 +41,6 @@ One more thing before chicks arrive: check your local ordinances. Call your city
 
 ## Choosing the Right Breed for a Backyard Flock
 
-| Breed | Egg Production | Temperament | Cold Hardy | Notes |
-|---|---|---|---|---|
-| Buff Orpington | 200-280 eggs/year | Docile, friendly | Yes | Great for families with kids |
-| Rhode Island Red | 250-300 eggs/year | Assertive, curious | Yes | One of the best layers available |
-| Australorp | 250-300 eggs/year | Calm, quiet | Yes | World record holder for egg production |
-| Barred Plymouth Rock | 200-280 eggs/year | Friendly, curious | Yes | Dual-purpose, good meat quality too |
-| Easter Egger | 200-280 eggs/year | Varies | Yes | Lays blue/green eggs, a crowd pleaser |
-| Silkie | 100-150 eggs/year | Very gentle | No | Poor layers but beloved as pets |
-
 Not all chickens are created equal.
 
 If you want eggs and a calm, manageable flock, stick with proven breeds. Here's the breakdown:

@@ -106,12 +106,6 @@ Pine shavings are the common choice. Avoid cedar shavings, which some keepers re
 
 Pallet coops suit small flocks in mild or moderate climates where the keeper can monitor the birds and handle repairs. They're a poor fit if you need a coop for a large flock, if you live in a heavy-predator area and can't afford to lose birds, or if you're sourcing pallets from a place you can't verify. In those cases, a purpose-built coop from a reputable kit or a new lumber build with proper hardware cloth will cost more but save you headaches.
 
-## Sources
-
-- [USDA APHIS: Protect Flock from Avian Flu](https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/resources/how-protect-your-flock-avian-influenza): Biosecurity and flock health guidance for backyard poultry, including current bird flu recommendations.
-- [ISPM 15: Regulation of wood packaging material in international trade (IPPC, FAO)](https://openknowledge.fao.org/server/api/core/bitstreams/1c3586f8-1433-4239-a997-cf8e8d34fb97/content): ISPM 15 standard for wood packaging, which explains the HT and MB treatment marks found on pallets.
-- [USDA APHIS: National Poultry Improvement Plan](https://www.aphis.usda.gov/news/program-update/usda-finalizes-updates-national-poultry-improvement-plan-regulations): Flock health program information for keepers who want to buy or sell birds.
-
 ### Can I use any pallet to build a chicken coop?
 
 No. Only use pallets stamped HT, which means heat-treated. Avoid MB-stamped pallets, which were fumigated with methyl bromide, and pass on any pallet with chemical staining or strong odors.
@@ -131,5 +125,13 @@ It depends on the wood, the climate, and how well you seal it. Pallet wood is of
 ### Do I need a permit to build a backyard coop?
 
 It depends on your city or county. Many areas allow backyard chickens with setback rules, and some restrict coop size or placement. Call your local zoning or animal control office before you build.
+
+## Sources
+
+- [USDA APHIS: Protect Flock from Avian Flu](https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/resources/how-protect-your-flock-avian-influenza): Biosecurity and flock health guidance for backyard poultry, including current bird flu recommendations.
+- [ISPM 15: Regulation of wood packaging material in international trade (IPPC, FAO)](https://openknowledge.fao.org/server/api/core/bitstreams/1c3586f8-1433-4239-a997-cf8e8d34fb97/content): ISPM 15 standard for wood packaging, which explains the HT and MB treatment marks found on pallets.
+- [USDA APHIS: National Poultry Improvement Plan](https://www.aphis.usda.gov/news/program-update/usda-finalizes-updates-national-poultry-improvement-plan-regulations): Flock health program information for keepers who want to buy or sell birds.
+
+---
 
 *Photo: [Taimor Shah](https://www.pexels.com/@taimor-shah-580916297) via Pexels*

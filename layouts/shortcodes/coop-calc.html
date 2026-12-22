@@ -22,7 +22,7 @@
   <div class="coop-calc-body">
     <div class="cc-grid">
       <label class="cc-label">Number of Chickens
-        <input type="number" id="cc-num" min="2" max="50" value="6">
+        <input type="number" id="cc-num" min="1" value="6">
       </label>
       <label class="cc-label">Breed Size
         <select id="cc-breed">
@@ -59,7 +59,7 @@
       <b>Rule of thumb:</b> Allow 4 sq ft per bird inside the coop and 10 sq ft per bird in the outdoor run. More space means less stress, lower disease risk, and better egg production.
     </div>
 
-    <p class="cc-note">⚠️ Local zoning may limit flock size. Check your municipal regulations before expanding your flock. These are minimum recommendations — more space is always better.</p>
+    <p class="cc-note">⚠️ Local zoning may limit flock size. Check your municipal regulations before expanding your flock. These are minimum recommendations. More space is always better.</p>
   </div>
 </div>
 
@@ -69,7 +69,7 @@
   var runSqft    = {bantam:4, standard:8, large:10};
 
   function calc(){
-    var n       = Math.max(2, Math.min(50, parseInt(document.getElementById('cc-num').value)||6));
+    var n       = Math.max(1, parseInt(document.getElementById('cc-num').value)||6);
     var breed   = document.getElementById('cc-breed').value;
     var style   = document.getElementById('cc-style').value;
     var climate = document.getElementById('cc-climate').value;

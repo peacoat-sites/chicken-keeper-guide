@@ -65,15 +65,6 @@ The Australorp holds the world record for egg laying: one hen laid 364 eggs in 3
 
 ## Side-by-Side Breed Comparison
 
-| Breed | Eggs/Year | Egg Color | Cold Hardy | Temperament | Longevity |
-|---|---|---|---|---|---|
-| ISA Brown | 300-320 | Brown | Moderate | Friendly | 2-3 years peak |
-| White Leghorn | 280-320 | White | Poor | Flighty | 2-3 years peak |
-| Rhode Island Red | 250-300 | Brown | Good | Calm | 3-4 years |
-| Barred Rock | 200-280 | Brown | Excellent | Very Calm | 4-5 years |
-| Sussex | 200-250 | Light Brown | Good | Very Friendly | 3-4 years |
-| Australorp | 250-300 | Brown | Good | Gentle | 3-4 years |
-
 Here's a quick comparison of the top layers to help you sort through the options:
 
 | Breed | Eggs/Year | Egg Color | Cold Hardy | Temperament | Longevity |
@@ -103,10 +94,6 @@ Breed potential means nothing if the fundamentals aren't right. A flock of Legho
 
 ## Building Your Flock for Year-Round Production
 
-## Sources
-
-- [cottonbro studio](https://www.pexels.com/@cottonbro)
-
 If consistent egg supply matters to you, don't put all your eggs in one basket, literally. Running a single breed means your entire flock molts on roughly the same schedule, goes off lay in winter at the same time, and ages out together.
 
 Staggering hatches is an effective strategy. Get chicks in early spring, then add a second small batch in late summer. This way you'll almost always have hens in active lay, because the younger group is often ramping up just as the older group hits molt.
@@ -114,5 +101,7 @@ Staggering hatches is an effective strategy. Get chicks in early spring, then ad
 A mixed-breed flock also gives you a buffer. Your ISA Browns carry production in years one and two while your Barred Rocks and Australorps warm up. By year three, when the ISA Browns are slowing down, the dual-purpose breeds are in their reliable middle-production years.
 
 For a family needing a dozen eggs a day, six to eight hens is the recommended minimum, with some variation in breed and age. Factor in that not every hen lays every day even at peak, and rarely will 100 percent of a flock be laying simultaneously.
+
+---
 
 *Photo: [cottonbro studio](https://www.pexels.com/@cottonbro) via Pexels*

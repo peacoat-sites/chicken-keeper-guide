@@ -58,17 +58,6 @@ Some breeds are standouts for particular purposes, while others may not fit what
 
 ## Dual Purpose Breeds vs. Production Specialists: A Direct Comparison
 
-| Breed | Annual Eggs | Cockerel Live Weight (20 wks) | Temperament | Cold Hardy |
-|---|---|---|---|---|
-| Leghorn (egg specialist) | 280-320 | 4-5 lbs (poor yield) | Flighty | Moderate |
-| Cornish Cross (meat specialist) | Not applicable | 8-10 lbs | Docile | Poor |
-| Plymouth Rock | 250-280 | 7-8 lbs | Calm | Excellent |
-| Rhode Island Red | 250-300 | 6-8 lbs | Active | Good |
-| Wyandotte | 200-240 | 6-7 lbs | Calm | Excellent |
-| Delaware | 240-280 | 7-8 lbs | Friendly | Good |
-| Dominique | 180-230 | 5-6 lbs | Docile | Excellent |
-| Buckeye | 150-200 | 6-7 lbs | Active | Excellent |
-
 Sometimes seeing the numbers laid out helps.
 
 | Breed | Annual Eggs | Cockerel Live Weight (20 wks) | Temperament | Cold Hardy |
@@ -106,10 +95,6 @@ For nesting boxes, [quality nesting pads](https://www.amazon.com/s?k=chicken+nes
 
 ## The Real Economics of a Dual Purpose Flock
 
-## Sources
-
-- [Andrew Swarga](https://www.pexels.com/@andrew-swarga-87684510)
-
 People ask whether keeping chickens actually saves money. The honest answer is it depends entirely on management. A poorly managed flock where you feed 15 birds all winter and process zero is an expensive hobby. A well-managed dual-purpose flock produces real food value.
 
 Take Plymouth Rocks as an example. Start with 25 straight-run chicks in April. By fall you've got roughly 12 pullets and 13 cockerels. Process 11 cockerels at 18 weeks (keep one as a breeder rooster if you want to hatch your own). At an average dressed weight of 4.5 pounds each, that's roughly 49 pounds of chicken in your freezer. At $6 per pound for pasture-raised chicken at a farmers market, that's $295 in meat value from birds you raised.
@@ -117,5 +102,7 @@ Take Plymouth Rocks as an example. Start with 25 straight-run chicks in April. B
 Your 12 pullets, once laying, produce somewhere around 240 to 270 eggs per month at peak. That's 20 to 22 dozen. At $5 per dozen for local farm eggs, that's $100 to $110 monthly during peak production.
 
 Feed costs, bedding, and infrastructure are real. I'm not saying you'll profit. But when people claim backyard chickens "never pay for themselves," they're usually talking about a poorly planned ornamental flock, not a well-managed dual-purpose operation.
+
+---
 
 *Photo: [Andrew Swarga](https://www.pexels.com/@andrew-swarga-87684510) via Pexels*

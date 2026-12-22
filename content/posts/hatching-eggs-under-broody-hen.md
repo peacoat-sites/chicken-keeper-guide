@@ -81,10 +81,6 @@ Around day 18, she'll go into "lockdown" mode on her own. She'll barely leave th
 
 ## The Hatch and What Comes Right After
 
-## Sources
-
-- [Andreas Ebner](https://www.pexels.com/@andreas-ebner-246992646)
-
 Day 21 is the target, but don't panic if nothing happens until day 23. Cooler ambient temps slow development. Eggs set at slightly different times can stagger the hatch by a day or two.
 
 Resist the urge to help chicks out of the shell. It is hard to watch. But intervening in a hatch almost always causes more harm than letting a struggling chick take its time. The only exception is a chick that has been "pipped" (broken through the shell) for more than 24 hours with zero progress. That's worth a careful, very slow assist.
@@ -97,8 +93,8 @@ After that, chick starter crumble (non-medicated is fine if your chicks won't be
 
 ---
 
----
-
 The broody hen is doing something that took millions of years to perfect. Your job is mostly to stay out of her way, remove the obstacles humans tend to create, and show up when it actually matters. The first time you see a hen clucking softly to a pile of damp, brand-new chicks tucked under her wings, you'll understand why people keep doing this.
+
+---
 
 *Photo: [Andreas Ebner](https://www.pexels.com/@andreas-ebner-246992646) via Pexels*

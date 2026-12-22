@@ -78,12 +78,6 @@ Don't expect chickens to replace any serious pest management program. Think of t
 
 ## Soil fertility: the part people undersell
 
-## Sources
-
-- [chicken tractor](https://amzn.to/example)
-- [Raised bed hoops and netting systems](https://amzn.to/example)
-- [Jahangir Parvez](https://www.pexels.com/@jahangir-parvez-2155365464)
-
 This is actually where garden-chicken integration pays its biggest dividends, and most articles gloss over it.
 
 Chicken manure is high in nitrogen, roughly 1.1 percent by weight, which is significantly higher than horse or cow manure. It's also hot: fresh chicken manure applied directly to plant roots will burn them. But when it's worked into soil two to four weeks before planting, or when it's been composted first, it's genuinely excellent fertility input.
@@ -91,6 +85,11 @@ Chicken manure is high in nitrogen, roughly 1.1 percent by weight, which is sign
 Running hens through a bed for two weeks before planting, then turning the surface and waiting ten days to two weeks, gives you free soil amendment. Pair that with a thin layer of compost and you have a bed that doesn't need much else. Beds rotated with hens tend to produce better yields than those without this treatment, often reducing or eliminating the need for bagged fertilizer.
 
 If you want to capture manure more efficiently, put a droppings board under your roosting bars (hens deposit most of their daily manure overnight), collect it weekly, and hot-compost it in a dedicated bin. A flock of six hens produces roughly a cubic yard of usable compost every 8 to 12 months with this method. That's a real number worth knowing.
+
+## Sources
+
+- [chicken tractor](https://amzn.to/example)
+- [Raised bed hoops and netting systems](https://amzn.to/example)
 
 ---
 

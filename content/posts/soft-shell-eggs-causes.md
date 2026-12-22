@@ -78,16 +78,6 @@ Some hens, particularly those over three years old, develop chronic soft-shell p
 
 Some older hens, particularly ISA Browns in their fourth year or later, may develop soft shells as a persistent condition. If they're still laying, seem comfortable, and are otherwise healthy, culling isn't necessary. But if a hen is uncomfortable, consistently unable to pass eggs properly, or showing signs of internal laying or egg peritonitis (bloated abdomen, walking like a penguin), that's a quality-of-life conversation worth having with a vet.
 
-## Sources
-
-- Merck Veterinary Manual: "Egg Production and Shell Quality in Poultry", detailed overview of calcium metabolism and shell gland function
-- Poultry Science journal (Cornell University): Research on calcium requirements in laying hens across production cycles
-- University of Florida IFAS Extension: "Common Causes of Poor Egg Quality in Backyard Chickens", practical diagnostic framework for small flock keepers
-- Penn State Extension: "Feeding Chickens for Egg Production", nutrient requirements including calcium, phosphorus, and vitamin D ratios
-- The Chicken Health Handbook by Gail Damerow (Storey Publishing): Comprehensive reference for disease identification and reproductive health in backyard flocks
-
----
-
 ### FAQ
 
 #### How quickly will soft shells resolve after I add oyster shell?
@@ -109,5 +99,15 @@ Yes, significantly. High-production hybrid breeds (ISA Browns, Golden Comets, Hy
 #### Could my layer feed be the problem even if I'm using a quality brand?
 
 It could be contributing. Layer feeds are formulated for average production rates, not high-producers or flocks under heat stress (when hens eat less and drink more, throwing off nutrient intake). Always supplement with free-choice oyster shell regardless of which feed you're using.
+
+## Sources
+
+- Merck Veterinary Manual: "Egg Production and Shell Quality in Poultry", detailed overview of calcium metabolism and shell gland function
+- Poultry Science journal (Cornell University): Research on calcium requirements in laying hens across production cycles
+- University of Florida IFAS Extension: "Common Causes of Poor Egg Quality in Backyard Chickens", practical diagnostic framework for small flock keepers
+- Penn State Extension: "Feeding Chickens for Egg Production", nutrient requirements including calcium, phosphorus, and vitamin D ratios
+- The Chicken Health Handbook by Gail Damerow (Storey Publishing): Comprehensive reference for disease identification and reproductive health in backyard flocks
+
+---
 
 *Photo: [Christopher Welsch Leveroni](https://www.pexels.com/@christopher-welsch-leveroni-2150186467) via Pexels*

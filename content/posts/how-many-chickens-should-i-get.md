@@ -49,13 +49,6 @@ Before counting birds, count resources. There are four things that determine how
 
 ## How Many Chickens Do You Actually Need for Eggs?
 
-| Household Size | Eggs per Week Needed | Recommended Hens (Production Breeds) | Recommended Hens (Dual-Purpose Breeds) |
-|---|---|---|---|
-| 1 person | 6 to 8 | 2 to 3 | 3 to 4 |
-| 2 people | 12 to 14 | 3 to 4 | 4 to 5 |
-| 4 people | 20 to 24 | 5 to 6 | 6 to 8 |
-| 6 people | 30+ | 7 to 9 | 9 to 12 |
-
 This depends entirely on your household's egg consumption and the breeds you choose. A high-production layer like a Leghorn or Golden Comet will give you 280 to 320 eggs per year under good conditions. A dual-purpose breed like a Plymouth Rock or Orpington might give you 180 to 220. Heritage breeds and ornamental birds often lay even less.
 
 Here's a simple breakdown to work from:

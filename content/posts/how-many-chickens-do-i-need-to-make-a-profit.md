@@ -81,7 +81,7 @@ Selling eggs can add its own work. Delivering, keeping records, and finding buye
 
 Some costs don't show up until the flock is running. Losses to predators are the big one. A single raccoon or hawk can wipe out several hens in a night, and replacing a 20-week pullet costs real money. A secure coop and run are the best protection for your profit, and they're cheaper than replacing birds.
 
-[Vet care](/vet-care-for-chickens/) and treatment for parasites or respiratory illness can also add up quickly. Birds that get sick often don't lay during recovery, so the cost isn't just the medicine.
+[Vet care](/types-of-chicken-parasites/) and treatment for parasites or respiratory illness can also add up quickly. Birds that get sick often don't lay during recovery, so the cost isn't just the medicine.
 
 Replacement is another one. Because production drops after the second or third year, a flock needs regular new birds to stay productive. Budget for bringing in new pullets every year or two, or you'll slowly end up with a flock of expensive, low-laying pets.
 
@@ -96,13 +96,6 @@ If you can't realistically get $5 a dozen, you probably need a bigger flock to c
 If you're keeping chickens mainly for fresh eggs and the satisfaction of keeping them, you don't need to show a profit at all. Just know which goal you're chasing, because the right flock size depends on it.
 
 {{< ib "decide" />}}
-
-## Sources
-
-- [NVAP Reference Guide: National Poultry Improvement Plan](https://www.aphis.usda.gov/nvap/reference-guide/poultry/npip): Federal program with resources on flock health testing and disease prevention for poultry keepers.
-- [Penn State Extension](https://extension.psu.edu): Publications on backyard poultry housing, feeding, and flock management.
-- [University of Minnesota Extension](https://extension.umn.edu): Poultry guides covering laying hen nutrition, housing, and predator control.
-- [Cornell Cooperative Extension - Poultry Production](http://ulster.cce.cornell.edu/agriculture/livestock-production/poultry-production): Backyard poultry resources, including information on flock management and egg production.
 
 ### How many eggs does a backyard hen lay per year?
 
@@ -123,5 +116,14 @@ It depends on your state and sometimes your county. Contact your state departmen
 ### Is it cheaper to buy eggs at the store?
 
 In most cases, yes, if you count feed, coop costs, and your time. Backyard eggs are usually better for flavor, freshness, and the experience of keeping hens, not for saving money.
+
+## Sources
+
+- [NVAP Reference Guide: National Poultry Improvement Plan](https://www.aphis.usda.gov/nvap/reference-guide/poultry/npip): Federal program with resources on flock health testing and disease prevention for poultry keepers.
+- [Penn State Extension](https://extension.psu.edu): Publications on backyard poultry housing, feeding, and flock management.
+- [University of Minnesota Extension](https://extension.umn.edu): Poultry guides covering laying hen nutrition, housing, and predator control.
+- [Cornell Cooperative Extension - Poultry Production](http://ulster.cce.cornell.edu/agriculture/livestock-production/poultry-production): Backyard poultry resources, including information on flock management and egg production.
+
+---
 
 *Photo: [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283) via Pexels*

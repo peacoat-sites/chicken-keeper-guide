@@ -75,10 +75,6 @@ Lice and mites are universal chicken problems. But high-production hens that are
 
 ## Is a Golden Comet Right for Your Flock?
 
-## Sources
-
-- [Jean Marc Pampuch](https://www.pexels.com/@rubis)
-
 Depends entirely on what you want.
 
 You need reliable eggs right now? Golden Comets are hard to beat. They're cheap to buy ($3 to $5 as day-old chicks from most hatcheries, including Murray McMurray and Meyer Hatchery), they start laying fast, and they produce heavily for two solid years.
@@ -86,5 +82,7 @@ You need reliable eggs right now? Golden Comets are hard to beat. They're cheap 
 Building a long-term flock? Planning to hatch your own replacements? Wanting birds that thrive at age five? Choose differently. Golden Comets can't reproduce true to type because they're hybrids, and their health often degrades too quickly for a long-term keeper's purposes.
 
 Also: don't let anyone talk you out of them just because "serious" chicken people sometimes look down on production hybrids. There's nothing wrong with wanting eggs. That's why most people get chickens in the first place.
+
+---
 
 *Photo: [Jean Marc Pampuch](https://www.pexels.com/@rubis) via Pexels*

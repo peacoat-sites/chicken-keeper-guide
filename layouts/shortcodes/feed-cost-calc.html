@@ -54,9 +54,9 @@ function fcSetPrice(){
   fcCalc();
 }
 function fcCalc(){
-  var hens=parseInt(document.getElementById('fc-hens').value)||6;
-  var price=parseFloat(document.getElementById('fc-price').value)||18;
-  var treats=parseFloat(document.getElementById('fc-treats').value)||5;
+  var hens=Math.max(1,parseInt(document.getElementById('fc-hens').value)||6);
+  var price=Math.max(0,parseFloat(document.getElementById('fc-price').value)||0);
+  var treats=Math.max(0,parseFloat(document.getElementById('fc-treats').value)||0);
   var eggs=parseFloat(document.getElementById('fc-eggs').value)||0;
   var lbsPerMonth=hens*7.5;
   var bagsPerMonth=lbsPerMonth/50;

@@ -103,10 +103,6 @@ Weigh your hens a few times a year. A Buff Orpington hen creeping above 9 pounds
 
 ## Breed Comparison: Orpingtons vs. Common Alternatives
 
-## Sources
-
-- [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283)
-
 | Feature | Buff Orpington | Barred Plymouth Rock | Australorp | Cochin |
 |---|---|---|---|---|
 | Annual eggs | 150-200 | 200-280 | 250-300 | 100-160 |
@@ -122,5 +118,7 @@ The Australorp deserves a second look. It's basically what you get if you want O
 ---
 
 Orpingtons won't set any records in the egg basket, and they'll never be the hardiest bird in a rough environment. But if you want a chicken that your kids can name and carry around, a hen that will raise her own chicks with genuine dedication, and a flock that looks like it belongs on a painted barn calendar, they're a strong choice.
+
+---
 
 *Photo: [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283) via Pexels*

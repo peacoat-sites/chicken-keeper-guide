@@ -101,10 +101,6 @@ Giving scraps is one of the best parts of keeping chickens, and there's plenty y
 
 ## What Happens in the Coop and Run Also Matters
 
-## Sources
-
-- [Emma Cate](https://www.pexels.com/@emmacate)
-
 Food safety isn't just about what you intentionally offer. Your chickens are omnivores with curious beaks, and they'll peck at things you never intended them to eat.
 
 If your coop is next to a garden, check what's planted near the fence line. Many ornamental plants are toxic: foxglove, oleander, hemlock, yew, azalea, and rhododendron can all cause serious problems if your flock gets to them while free ranging. A determined hen can work her way through a gap in the fence to reach toxic plants, so it's worth checking your fence line for weak spots. Good [chicken coop predator protection](/chicken-coop-predator-protection/) also means keeping chickens contained away from hazardous plants.
@@ -114,5 +110,7 @@ Bedding materials can also be a source of mold. Wet or compacted bedding grows m
 ---
 
 Feeding chickens well doesn't require a chemistry degree. It requires a quick mental check before offering anything new. Build the habit, keep the coop clean, stick to a quality feed as your foundation, and your flock will reward you with better health, better eggs, and a lot fewer vet calls.
+
+---
 
 *Photo: [Emma Cate](https://www.pexels.com/@emmacate) via Pexels*

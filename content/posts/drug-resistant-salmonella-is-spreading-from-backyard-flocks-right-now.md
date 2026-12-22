@@ -79,5 +79,3 @@ Stay current with the CDC investigation page. This situation has been moving fas
 - [CDC Announces Salmonella Outbreak in 13 States Linked to Backyard Poultry, CDC Newsroom](https://www.cdc.gov/media/releases/2026/2026-cdc-announces-salmonella-outbreak-in-13-states-linked-to-backyard-poultry-take-steps-to-protect.html) (April 23, 2026)
 
 *Photo: [Jennifer Murray](https://www.pexels.com/@jennifer-murray-402778) via Pexels*
-
----

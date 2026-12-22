@@ -77,12 +77,10 @@ Keeping Silkies in a separate, dedicated pen is the cleaner solution and the one
 
 ## Health and Grooming
 
-## Sources
-
-- [Marius-Laurentiu Butan](https://www.pexels.com/@marius-laurentiu-butan-98487327)
-
 The crest needs periodic trimming. Let it grow unchecked and your hen can't see well enough to find her food and water reliably, let alone spot danger. A small pair of poultry scissors and a straight trim across the front of the crest every few months is enough. Some people find this distressing aesthetically. Do it anyway.
 
 Silkies are more susceptible to Marek's disease than many other breeds, so vaccination at hatch matters. If you're buying from a local breeder, ask specifically about Marek's vaccination. Hatcheries like Cackle and Meyer routinely vaccinate, but backyard breeders sometimes skip it.
+
+---
 
 *Photo: [Marius-Laurentiu Butan](https://www.pexels.com/@marius-laurentiu-butan-98487327) via Pexels*

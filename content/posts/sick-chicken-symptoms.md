@@ -104,10 +104,6 @@ Acting fast matters. Here's the sequence to follow every time a bird doesn't loo
 
 ## The Diseases Most Backyard Keepers Don't Prepare For
 
-## Sources
-
-- [cute 嘟](https://www.pexels.com/@cute-340348698)
-
 Marek's Disease is a herpesvirus that spreads through dander and dust, present in virtually every flock environment, and causes leg paralysis, vision loss, and tumors. Glossy hatchery pages rarely mention it. Vaccination at hatch is standard prevention, and most hatcheries do vaccinate, but it's not 100% protective. It suppresses symptoms but doesn't prevent infection. If you're buying from a farm store or local breeder, ask specifically about vaccination status.
 
 Egg yolk peritonitis is another blindsider. A hen's ovulation goes sideways and yolk material ends up in the abdominal cavity instead of the oviduct. The abdomen fills with fluid and infected material. She looks like a penguin, stands upright with a swollen belly, often has a greenish pallor to her comb. The prognosis is poor. High-production breeds really are more prone to reproductive disorders. It's a real trade-off worth understanding before you stock your flock.
@@ -115,5 +111,7 @@ Egg yolk peritonitis is another blindsider. A hen's ovulation goes sideways and 
 ---
 
 The hardest part of keeping chickens isn't the feed math or coop construction. It's learning to read an animal biologically programmed not to show you it's struggling. The more time you spend with your birds when they're healthy, the faster you'll catch when something shifts. That gap, that window between "something's off" and "she's in crisis," is small. It closes faster than you think. Trust your gut when a bird doesn't look right. You'll be wrong sometimes. But the times you're right, it'll matter.
+
+---
 
 *Photo: [cute 嘟](https://www.pexels.com/@cute-340348698) via Pexels*

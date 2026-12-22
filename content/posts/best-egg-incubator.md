@@ -61,10 +61,6 @@ The [Brinsea Mini Advance](https://www.amazon.com/s?k=brinsea+mini+advance+incub
 
 ## The Setup Details People Get Wrong
 
-## Sources
-
-- [Jahra Tasfia Reza](https://www.pexels.com/@jahratreza)
-
 Run your incubator empty for 24 hours before you set eggs. Monitor the temperature at multiple points if possible. Find out where your hot spots are. This seems obvious but I'd say 40% of people skip this and then wonder why hatch rates are poor.
 
 Placement matters more than guides admit. Keep it away from windows (direct sun will spike temps), away from HVAC vents, and in a room with consistent ambient temperature. My first incubator sat next to a drafty November window and I couldn't figure out why temperature kept swinging. It wasn't the incubator.
@@ -74,5 +70,7 @@ Lockdown is day 18 through hatch. Stop turning, bump humidity, and keep that lid
 One more thing nobody warns you about: shipped eggs. When you buy eggs from a breeder and have them mailed, hatch rates drop significantly even under perfect conditions. Air cells get scrambled in transit. Expect 40-60% on shipped eggs and don't blame your equipment if it's lower. Set them pointy-end down in a carton for 24 hours before incubating so the air cells can settle.
 
 If you come out of your first hatch with half the eggs turned into actual chicks, that's a win. The equipment matters. So does learning the process. Get something reliable, track what you're doing, and adjust from there. A great incubator in the hands of someone who's actually paid attention will outperform expensive equipment on autopilot.
+
+---
 
 *Photo: [Jahra Tasfia Reza](https://www.pexels.com/@jahratreza) via Pexels*

@@ -104,10 +104,6 @@ A solid option for a ready-made setup is the [Precision Pet Rabbit Hutch](https:
 
 ## Raising Chicks Under a Broody: What to Expect
 
-## Sources
-
-- [Alison Burrell](https://www.pexels.com/@aburrell)
-
 If you gave her fertile eggs and she hatches them, you're in for the easiest chick-rearing experience in backyard chicken keeping. A good broody beats you every time. No heat lamp calculations, no brooder box setup, no 2am pasty butt checks. She handles it all.
 
 A few things to know:
@@ -123,5 +119,7 @@ She'll teach them to eat, to drink, and to be wary of threats. Broody hens will 
 ---
 
 Broodiness is one of those chicken behaviors that's equal parts impressive and inconvenient. Handled right, it's one of the most powerful tools a backyard keeper has: free, effective, low-maintenance chick rearing from a hen who's entirely self-motivated. Handled badly, or ignored, it costs you eggs, costs the hen her health, and creates a nest box standoff that affects your whole flock. Know what you're dealing with, decide what you want, and act on it in the first week. The longer you wait, the more entrenched she gets, and Silkies in particular will test your patience in ways that feel deeply personal.
+
+---
 
 *Photo: [Alison Burrell](https://www.pexels.com/@aburrell) via Pexels*

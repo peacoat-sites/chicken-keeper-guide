@@ -112,10 +112,6 @@ Print this out and tape it to your brooder. These numbers reflect real-world bac
 
 ## Setting Your New Flock Up for Success
 
-## Sources
-
-- [Laura Alessia](https://www.pexels.com/@laualessia)
-
 Choosing the right breed is step one. What you do next determines whether those birds thrive.
 
 **Step 1: Source your chicks carefully.** Hatcheries like Meyer Hatchery, Cackle Hatchery, and Murray McMurray are reliable sources with good breed stock. Your local feed store chicks are often unlabeled or mislabeled, which defeats the whole purpose of selecting a specific breed.
@@ -123,5 +119,7 @@ Choosing the right breed is step one. What you do next determines whether those 
 **Step 4: Build or buy a coop that gives each bird 4 square feet of indoor space minimum.** Crowding is the number one cause of pecking, stress, and disease in backyard flocks. For a 6-bird flock, that means at least a 4x6 coop interior, plus run space of 10 square feet per bird.
 
 **Step 6: Have a basic first aid kit ready.** Vetericyn wound spray, Corid for coccidiosis (the number one killer of young chicks), and a poultry vitamin supplement like Nutri-Drench. You won't need all of it. But you'll be grateful it's there the first time something goes sideways at 7 PM on a Sunday.
+
+---
 
 *Photo: [Laura Alessia](https://www.pexels.com/@laualessia) via Pexels*

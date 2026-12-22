@@ -15,7 +15,7 @@ author_title: "Editorial team"
 author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-A common mistake is spending heavily on a fancy [brooder setup](/brooder-setup-for-chicks/) while choosing chick starter feed without much thought. The feed decision actually matters more than almost anything else you'll spend money on those first eight weeks.
+A common mistake is spending heavily on a fancy [brooder setup](/raising-baby-chicks/) while choosing chick starter feed without much thought. The feed decision actually matters more than almost anything else you'll spend money on those first eight weeks.
 
 Chick starter feed is the single most important nutritional choice you'll make for your birds. Not because the marketing says so, but because those first weeks of a chicken's life set the foundation for everything: bone density, immune competence, gut health, and how well they'll eventually lay. Get it wrong and you're dealing with leg problems, slow feathering, weak pullets, or worse. Get it right and you barely have to think about it.
 
@@ -92,10 +92,6 @@ Skip the sugar-water recommendation you'll still see on old chicken forum posts.
 
 ### FAQ
 
-## Sources
-
-- [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283)
-
 #### How long do I feed chick starter?
 
 Feed starter from hatch until around 8 weeks minimum. Many people run starter all the way to 16-18 weeks without any issue, which is fine. The main thing to avoid is switching to layer feed before birds are sexually mature and actively laying, because the high calcium will stress developing kidneys.
@@ -119,5 +115,7 @@ Turkey poults actually need a higher protein starter, around 28-30%, for the fir
 ---
 
 Buy the feed that makes sense for your setup, your values, and your birds. Keep it dry, know whether your chicks are vaccinated, and don't switch to layer feed too early. That's genuinely most of what there is to it.
+
+---
 
 *Photo: [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283) via Pexels*

@@ -81,10 +81,8 @@ Natural branches aren't a bad option either. Varying diameters do exercise the f
 
 ## Ramps and Ladder Access
 
-## Sources
-
-- [cottonbro studio](https://www.pexels.com/@cottonbro)
-
 For heavy breeds or any flock with older hens, a ramp up to the roost isn't optional. It's how you prevent injury. A 30-35 degree angle works for most birds. Steeper than 45 degrees and they'll avoid it or slip. Add cleats every 3 to 4 inches: short screws, small wood strips, anything that gives them a foothold.
+
+---
 
 *Photo: [cottonbro studio](https://www.pexels.com/@cottonbro) via Pexels*

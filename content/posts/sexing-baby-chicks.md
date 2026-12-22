@@ -78,10 +78,6 @@ One popular belief deserves specific pushback: that sex can be predicted by beha
 
 ## What Actually Helps When You're Watching Chicks Grow
 
-## Sources
-
-- [Lauren Heaton](https://www.pexels.com/@lauren-heaton-76106296)
-
 If you're hatching your own eggs or [buying straight-run chicks](/buying-chicks-online/), you're waiting for secondary sex characteristics to develop. By 3-4 weeks, cockerels in most breeds will start showing slightly thicker legs, a more upright posture, and early comb development that's pinker and larger than the pullets'. By 6-8 weeks it becomes fairly obvious in most dual-purpose breeds like Rhode Island Reds, Plymouth Rocks, and Wyandottes.
 
 Silkies and a few other breeds are difficult to sex even at 12 weeks. Even experienced keepers can get Silkie sexes wrong at 3 months. Anyone who wants Silkie hens and can't tolerate any roosters should buy DNA-sexed birds or sex-link hybrids. The Silkie situation is its own special chaos.
@@ -90,8 +86,8 @@ One useful trick: photograph your chicks weekly and compare the comb and wattle 
 
 ---
 
----
-
 The honest reality is that even experienced keepers end up with surprise roosters sometimes. What matters is knowing which method applies to your situation, understanding the real accuracy rates before you get attached, and having a plan for what you'll do if your "pullet" starts crowing. In most areas, that plan needs to exist before the chick arrives. Not after.
+
+---
 
 *Photo: [Lauren Heaton](https://www.pexels.com/@lauren-heaton-76106296) via Pexels*

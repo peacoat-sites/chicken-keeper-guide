@@ -86,25 +86,11 @@ The good news: this is genuinely simple. The best approach for most backyard flo
 
 A lot of backyard keepers ask whether they can just save and feed back their own eggshells instead of buying oyster shell. It's fair to ask, and the answer is: yes, with conditions.
 
-| Feature | Oyster Shell | Crushed Eggshells |
-|--------|-------------|------------------|
-| Calcium content | ~96% calcium carbonate | ~90-95% calcium carbonate |
-| Particle size control | Consistent (coarse or fine) | Variable unless processed |
-| Cost | Low ($0.30-0.50/lb) | Free |
-| Disease risk | None | Potential if not heated |
-| Egg-eating association | None | Possible if shells recognized |
-| Availability | Year-round from stores | Depends on your usage rate |
-| Solubility | Excellent | Good |
-
 Crushed eggshells can work as a calcium supplement, but you need to prepare them properly. Rinse the shells, bake them at 250°F for about 10 minutes to kill bacteria, and crush them finely enough that hens don't associate them with whole eggs. Coarsely broken shells that still look like eggs can encourage egg eating. The baking step kills any Salmonella traces and removes the smell.
 
 For most people with small flocks, buying oyster shell is just easier and more reliable. But if you have a large flock producing plenty of shells, combining both is a reasonable approach.
 
 ## When to Start, When to Stop, and Special Circumstances
-
-## Sources
-
-- [RDNE Stock project](https://www.pexels.com/@rdne)
 
 Most hens start laying between 18 and 24 weeks old, depending on breed. Have oyster shell available by the time pullets approach laying age, usually around 16-18 weeks for faster-maturing breeds. There's no harm in offering it earlier, but they won't really need it until production begins.
 
@@ -121,5 +107,7 @@ Most hens start laying between 18 and 24 weeks old, depending on breed. Have oys
 ---
 
 Oyster shell isn't glamorous, but it's one of the simplest and most effective things you can do for a laying flock. A properly stocked oyster shell feeder costs almost nothing to maintain, takes ten seconds to refill, and can be the difference between beautiful, strong-shelled eggs and a frustrating parade of cracked disasters.
+
+---
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*

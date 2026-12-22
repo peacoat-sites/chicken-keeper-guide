@@ -63,15 +63,6 @@ Easter Eggers aren't technically a breed in the purist sense. They're a hybrid t
 
 ## Comparing the Top Picks: A Quick Reference Table
 
-| Breed | Temperament | Annual Eggs | Egg Color | Cold Hardy | Good With Kids |
-|---|---|---|---|---|---|
-| Buff Orpington | Calm, affectionate | 200-280 | Light brown | Yes | Excellent |
-| Speckled Sussex | Curious, social | 240-260 | Brown | Yes | Excellent |
-| Salmon Faverolle | Gentle, docile | 150-200 | Pinkish cream | Yes | Excellent |
-| Silkie | Sweet, calm | 100-120 | White/cream | Moderate | Excellent |
-| Australorp | Calm, hardy | 250-300 | Brown | Yes | Very good |
-| Easter Egger | Friendly, curious | 200-280 | Blue/green/olive | Yes | Excellent |
-
 Here's a side-by-side look at the friendliest breeds so you can match them to your specific situation.
 
 | Breed | Temperament | Annual Eggs | Egg Color | Cold Hardy | Good With Kids |
@@ -105,10 +96,6 @@ Breed sets the foundation, but how you raise your birds from hatch through adult
 
 ## Mixed Flocks: Pairing Friendly Breeds Together
 
-## Sources
-
-- [TIVASEE .](https://www.pexels.com/@tivasee-17374727)
-
 If you're mixing breeds, a little forethought goes a long way. Friendly doesn't always mean compatible. Putting a docile Silkie in with a flock of Rhode Island Reds can result in the Silkie getting bullied badly, because RIRs are assertive and Silkies don't really push back.
 
 The general rule is to pair similar temperaments. Buff Orpingtons, Australorps, Speckled Sussex, and Easter Eggers all coexist well together because they're in roughly the same tier: friendly but not pushover, curious but not aggressive. Salmon Faverolles and Silkies do better with other gentle breeds or in smaller breed-specific flocks.
@@ -118,5 +105,7 @@ Watch the pecking order closely during the first two weeks after integration. So
 ---
 
 There's something good about a flock of chickens that trusts you. It makes the whole experience more rewarding, the daily chores more enjoyable, and the hard parts, like treating a sick bird or culling a suffering one, just a little more manageable when you've built a real relationship with your animals. Start with a friendly breed, handle them early and consistently, feed them well, and give them space to thrive. You might end up with a hen on your knee before you know it.
+
+---
 
 *Photo: [TIVASEE .](https://www.pexels.com/@tivasee-17374727) via Pexels*

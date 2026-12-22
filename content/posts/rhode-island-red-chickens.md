@@ -101,10 +101,6 @@ The RIR sits in a sweet spot: near the top of the production charts with more ca
 
 ## Health Issues Specific to Rhode Island Reds
 
-## Sources
-
-- [Brett Jordan](https://www.pexels.com/@brettjordan)
-
 RIRs are generally a healthy breed. They don't carry the genetic issues you see in heavily modified breeds, but they're not bulletproof.
 
 **Marek's Disease.** Order vaccinated chicks. Non-negotiable for any breed, but especially if you're buying from a hatchery and adding birds to an existing flock. Most hatcheries vaccinate by default. Confirm before you order.
@@ -116,5 +112,7 @@ RIRs are generally a healthy breed. They don't carry the genetic issues you see 
 ---
 
 Rhode Island Reds remain a reliable choice for backyard flocks. They're not glamorous. No feathered feet like a Cochin or striking plumage like an Easter Egger. What matters in a backyard flock is reliability, and that's where they excel. Go in with accurate expectations, a productive, assertive, cold-tolerant bird that will lay eggs through conditions that would sideline fancier breeds, and you'll almost certainly be glad you started with one.
+
+---
 
 *Photo: [Brett Jordan](https://www.pexels.com/@brettjordan) via Pexels*

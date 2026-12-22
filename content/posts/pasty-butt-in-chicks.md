@@ -67,7 +67,7 @@ Working example: For example, if a batch of chicks arrives with varying degrees 
 
 Check vents twice a day for the first week of life. Morning and evening. Takes about two minutes per brooder box if you develop a rhythm. After day seven, daily checks are fine. After day ten for shipped chicks, you can scale back to checking only if a chick looks off.
 
-Pasty butt almost never occurs after three weeks of age. Once chicks are eating vigorously, moving around actively, and the [brooder temperature is appropriate](/brooder-setup-for-chicks/), it largely stops being a concern. I've never seen it in a bird older than four weeks.
+Pasty butt almost never occurs after three weeks of age. Once chicks are eating vigorously, moving around actively, and the [brooder temperature is appropriate](/raising-baby-chicks/), it largely stops being a concern. I've never seen it in a bird older than four weeks.
 
 The time to escalate is when a chick is pasting more than once per day, is lethargic, or won't eat or drink. At that point the cause is probably something beyond normal adjustment stress, possibly illness, possibly a temperature problem in the brooder. Check the brooder setup before assuming the worst.
 

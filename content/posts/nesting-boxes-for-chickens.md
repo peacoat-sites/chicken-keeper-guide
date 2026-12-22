@@ -103,10 +103,6 @@ For coop designs from the ground up, browse [chicken coop plans free](/how-to-bu
 
 ## Troubleshooting: When Hens Won't Use Their Boxes
 
-## Sources
-
-- [Thái Trường Giang](https://www.pexels.com/@tieugiang007)
-
 Floor laying is the most common complaint. Usually it's boxes that are too bright, too exposed, placed too high (some hens won't bother jumping), or introduced before hens learned to use them. Ceramic eggs or golf balls in the box is one of the oldest tricks and it actually works. Hens see them, check them out, and connect the spot with laying.
 
 Broody hens camping in boxes is another headache. A broody hen sits in one box all day, blocking other hens from getting in. If you're not hatching, you need to break her broodiness by moving her repeatedly, cutting her nesting access, or using a broody cage.
@@ -118,5 +114,7 @@ Dirty eggs come down to two things: soiled bedding and hens sleeping in boxes ov
 ---
 
 Getting nesting boxes right pays off every single day. Clean eggs, predictable spots, hens that actually use what you built. Dial in the size, placement, and bedding and you're done thinking about it. The [chicken coop ventilation](/chicken-coop-ventilation/) guide is worth reading next since airflow directly affects how fresh and dry your nesting areas stay year-round.
+
+---
 
 *Photo: [Thái Trường Giang](https://www.pexels.com/@tieugiang007) via Pexels*

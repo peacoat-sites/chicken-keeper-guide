@@ -85,10 +85,6 @@ When chicks land, dip each beak in water before setting them down. This sounds o
 
 ## The Stuff the Hatchery Website Won't Say
 
-## Sources
-
-- [DΛVΞ GΛRCIΛ](https://www.pexels.com/@davegarcia)
-
 A few things hatchery websites tend to gloss over:
 
 Hatchery birds are production-selected. Even heritage breed names can be misleading. A "Barred Plymouth Rock" from a large hatchery isn't the same genetics as one from a preservation breeder. It'll still lay well and be friendly, but if you want true heritage conformation for shows or breeding, you need specialty breeders, not hatcheries.
@@ -100,5 +96,7 @@ The "free rare chick" some hatcheries throw in is almost always male. It's warmt
 ---
 
 If you've been hesitant about ordering online because it seems risky or strange, that's a normal reaction. But for anyone who wants specific breeds, sexed pullets, or anything beyond the three options at your local feed store, this is how serious backyard keepers stock their flocks. Just be ready before that box shows up.
+
+---
 
 *Photo: [DΛVΞ GΛRCIΛ](https://www.pexels.com/@davegarcia) via Pexels*

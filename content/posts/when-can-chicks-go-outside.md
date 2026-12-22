@@ -62,7 +62,7 @@ But I want you to think about nighttime lows in your specific location, not the 
 
 I keep a minimum rule: no permanent outdoor housing until my nighttime low is consistently above 50°F, and the chicks are fully feathered. Consistently means a 10-day forecast, not one warm week that might break.
 
-If you're in a cold climate and your chicks hatched in February or early March, you've got a timing problem. Fully feathered by 7 weeks puts you at late March or April. Depending on where you live, nights can still hit the 30s. In that case, your options are: [keep the brooder going longer](/brooder-setup-for-chicks/), run a heat lamp or a Brinsea EcoGlow in the coop as supplemental heat, or build out a transition space like a covered outdoor pen that gets sun during the day but doesn't expose birds to the harshest conditions.
+If you're in a cold climate and your chicks hatched in February or early March, you've got a timing problem. Fully feathered by 7 weeks puts you at late March or April. Depending on where you live, nights can still hit the 30s. In that case, your options are: [keep the brooder going longer](/raising-baby-chicks/), run a heat lamp or a Brinsea EcoGlow in the coop as supplemental heat, or build out a transition space like a covered outdoor pen that gets sun during the day but doesn't expose birds to the harshest conditions.
 
 The Brinsea EcoGlow (around $60-90 depending on size) is genuinely worth it for cold-climate keepers who want to transition birds earlier. Unlike a heat lamp, it heats by contact, mimicking a mother hen, and the fire risk is essentially zero. I switched to it three years ago and won't go back to heat lamps.
 
@@ -102,11 +102,6 @@ Two or three chicks integrating alone are more vulnerable than a group of six or
 
 ## One Thing That Throws Off Your Timeline Completely
 
-## Sources
-
-- [Harris Farms Portable Chicken Coop](https://amzn.to/example)
-- [Mahmoud Yahyaoui](https://www.pexels.com/@mahmoud-yahyaoui)
-
 Late fall or winter hatching. If you hatched or bought chicks in October or November, everything above still applies in terms of feathering and temperature, but the math just doesn't work out the same way. You might have fully feathered birds at 7-8 weeks in December, with nighttime temps in the 20s.
 
 You've got two reasonable paths: keep a heat source running in the coop until spring, or extend the indoor brooder period. I've done both. Extending the brooder is a miserable experience by week ten because the birds are big, they're loud, and the dust is extraordinary. Running a low-wattage flat panel heater in a well-insulated coop (something like the Cozy Products CL Cozy safe chicken coop heater, around $50) is the more practical solution for most people.
@@ -116,5 +111,11 @@ What I'd actually do is plan your hatching dates to avoid this problem. Spring c
 ---
 
 That last question is the one I'd ask myself every time I got impatient with a brooder full of dusty, flapping teenage chickens. The chicks don't know there's a timeline. They just know they're cold, or they're not.
+
+## Sources
+
+- [Harris Farms Portable Chicken Coop](https://amzn.to/example)
+
+---
 
 *Photo: [Mahmoud Yahyaoui](https://www.pexels.com/@mahmoud-yahyaoui) via Pexels*

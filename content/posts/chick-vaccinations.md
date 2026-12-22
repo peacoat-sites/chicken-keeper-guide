@@ -78,9 +78,3 @@ Advice for someone starting out: get the Marek's vaccination done at the hatcher
 ---
 
 *Photo: [Thirdman](https://www.pexels.com/@thirdman) via Pexels*
-
----
-
-## Sources
-
-- [Thirdman](https://www.pexels.com/@thirdman)

@@ -108,10 +108,6 @@ This timeline assumes a flock of standard laying breeds in a climate with real s
 
 ## Setting Realistic Expectations for Post-Molt Production
 
-## Sources
-
-- [Brandie Robbins](https://www.pexels.com/@brandie)
-
 Here's something hatchery websites don't tell you clearly: a hen's laying capacity decreases with each molt. First-year pullets lay the most eggs they'll ever lay. After the first molt, production drops by roughly 15 to 20%. After the second molt, it drops again. By year three or four, you're looking at some heritage breeds producing 40 to 60% of their first-year peak.
 
 This is why commercial egg operations cull hens after 12 to 18 months. It's also why your decision about whether to keep aging hens is a real one with real tradeoffs.
@@ -121,5 +117,7 @@ Keeping older hens past peak production is a choice, and it can be a reasonable 
 What the molt does provide is a kind of biological reset for health. Hens that come out of a full, clean molt often look better than they have all year. New feather growth is glossy and full. Birds that had worn, broken feathers from rooster activity or pecking issues come out looking completely renewed. There's something satisfying about watching a hen that looked rough in September walk out of the coop in November with a perfect new coat.
 
 The molt is one of those parts of chicken keeping that tests your patience more than your skills. You can optimize the nutrition, manage the environment, and do everything right, and you're still going to go weeks without eggs from birds that look like they belong in a horror movie. But when a hen you've watched go from scraggly mess to fully feathered-out walks through the coop door in November looking like she just stepped out of a show ring, it's one of the more quietly satisfying things about keeping chickens. The eggs come back. They always do.
+
+---
 
 *Photo: [Brandie Robbins](https://www.pexels.com/@brandie) via Pexels*

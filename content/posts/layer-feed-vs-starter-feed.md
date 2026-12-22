@@ -89,10 +89,6 @@ Not all feeds are created equal. Here are things to actually look at on the labe
 
 ## Comparison: Starter vs Layer Feed at a Glance
 
-## Sources
-
-- [Iren Polishchuk](https://www.pexels.com/@iren-polishchuk-76943763)
-
 | Feature | Chick Starter | Layer Feed |
 |---|---|---|
 | Typical protein % | 18-22% | 15-17% |
@@ -106,5 +102,7 @@ Not all feeds are created equal. Here are things to actually look at on the labe
 ---
 
 Getting the feed right isn't complicated once you understand what each formula is actually doing. Starter feed builds a bird. Layer feed sustains production without depleting the bird. Keep those two jobs in mind, time your transitions around real biological markers instead of arbitrary dates, and your flock will reward you with consistent eggs and long healthy lives. If you're still figuring out the basics, the [backyard chickens for beginners](/backyard-chickens-for-beginners/) guide is a solid place to round out your knowledge alongside what you've just learned here.
+
+---
 
 *Photo: [Iren Polishchuk](https://www.pexels.com/@iren-polishchuk-76943763) via Pexels*

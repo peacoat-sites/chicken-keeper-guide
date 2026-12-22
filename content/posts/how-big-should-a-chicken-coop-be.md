@@ -81,10 +81,6 @@ If you're building from scratch, [a solid resource like Storey's Guide to Raisin
 
 ## Don't Forget the Run: Coop Size and Outdoor Space Work Together
 
-## Sources
-
-- [cottonbro studio](https://www.pexels.com/@cottonbro)
-
 The coop size question can't be answered honestly without talking about the run. These two spaces are a system, not independent units.
 
 The generally accepted minimum for a run is 10 square feet per bird for standard breeds. In practice, 15 to 20 square feet per bird is where healthy, low-stress outdoor behavior starts to appear. Birds scratch properly, establish a pecking order without constant fighting, and actually forage instead of just pacing.
@@ -96,5 +92,7 @@ A larger run also reduces coop cleaning frequency because birds deposit a lot of
 ---
 
 The short version: give your birds more space than the minimum charts suggest, build bigger than you think you need today, and remember that the coop and run work as a team. Chickens are resilient, social, and surprisingly smart. They reward good housing with consistent eggs, calm behavior, and a flock you actually enjoy watching. They punish bad housing loudly and expensively. Build it right the first time and you'll be glad you did every single morning you go out to collect eggs.
+
+---
 
 *Photo: [cottonbro studio](https://www.pexels.com/@cottonbro) via Pexels*

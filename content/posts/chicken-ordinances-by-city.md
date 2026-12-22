@@ -93,11 +93,6 @@ If you're already out of compliance, here's what you can actually do:
 
 ## City-by-City Comparison: What to Expect by Municipality Type
 
-## Sources
-
-- [Steven Van Elk](https://www.pexels.com/@steven-van-elk-9757164)
-
-
 This isn't a comprehensive database, but it gives you a realistic framework for what to expect based on where you live.
 
 | Municipality Type | Typical Hen Limit | Roosters | Permit Required | Notes |
@@ -110,5 +105,7 @@ This isn't a comprehensive database, but it gives you a realistic framework for 
 | HOA-governed community | 0 (HOA ban common) | No | N/A | Municipal rules are irrelevant if HOA prohibits |
 
 One consistent pattern: cities that updated their ordinances after 2010 tend to be more reasonable than cities running on codes written in the 1970s or 1980s. If your city's ordinance looks like it was written when Carter was president, there's often both a regulatory gap and an opportunity to advocate for modernization.
+
+---
 
 *Photo: [Steven Van Elk](https://www.pexels.com/@steven-van-elk-9757164) via Pexels*

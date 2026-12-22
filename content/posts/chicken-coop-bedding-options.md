@@ -121,10 +121,6 @@ No single bedding choice is the magic answer. What matters more is that you obse
 
 ### FAQ
 
-## Sources
-
-- [Andreas Ebner](https://www.pexels.com/@andreas-ebner-246992646)
-
 **Which bedding is best for chickens?**
 It depends on your setup, climate, and management style. Pine shavings offer the best balance of cost, absorbency, and ease for most backyard keepers. The deep litter method with pine shavings and occasional supplements works well in moderate climates. Straw excels in cold regions. Sand is great if you're willing to scoop actively and don't need winter insulation. There's no universally "best" option, only the best option for your specific situation.
 

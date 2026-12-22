@@ -116,10 +116,6 @@ Also make sure the nest box area is clean when you return her. If you're breakin
 
 ## Why Some Hens Go Broody Repeatedly
 
-## Sources
-
-- [Thobane Innocent](https://www.pexels.com/@thobane-innocent-2879418)
-
 Some hens go broody three or four times a year while your other hens never do. The honest answer is that broodiness is largely genetic, and some individual hens simply have a stronger hormonal trigger than others.
 
 If you've got one of these reliably broody birds and you're consistently having to break her, that's worth factoring into your flock planning. She's spending significant time out of production and potentially stressing herself with repeated weight loss cycles. Some keepers with reliably broody hens choose to rotate hatches intentionally so the broodiness works for them instead of against them.
@@ -129,5 +125,7 @@ There's no permanent cure for a broody-prone hen. Hormonal implants exist in a v
 ---
 
 Broodiness is one of those things that feels more alarming the first time you encounter it than it actually is. The growling, the puffed feathers, the empty nest box she's guarding with her life, it's all just biology doing exactly what it was shaped over thousands of years to do. Once you understand what's happening and why the cage method works, you'll handle it quickly and confidently every time it comes up. And in a flock with any heritage breed influence, it will come up again.
+
+---
 
 *Photo: [Thobane Innocent](https://www.pexels.com/@thobane-innocent-2879418) via Pexels*

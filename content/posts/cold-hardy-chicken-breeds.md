@@ -88,12 +88,6 @@ For supplies, good-quality nesting pads and proper waterers make a real differen
 
 ## Feeding Cold Hardy Breeds Through Winter
 
-## Sources
-
-- [Nesting box pads like these](https://amzn.to/3example1)
-- [heated poultry waterer](https://amzn.to/3example2)
-- [Nida Kurt](https://www.pexels.com/@nida-kurt-5079840)
-
 Calories are warmth. It's that simple. Birds in cold weather need more feed energy to maintain body temperature, and you need to make sure your feeding setup supports that.
 
 Increase scratch grains, particularly cracked corn, in the late afternoon when it's cold. Corn has a higher thermogenic effect than other feeds, meaning it generates more body heat as it's metabolized. It's not a complete diet, but a small afternoon scatter of cracked corn gives birds something to generate heat from overnight.
@@ -103,5 +97,12 @@ Don't drop your protein. A lot of keepers switch entirely to scratch in winter a
 Water management is critical and underestimated. Chickens won't eat well if they can't drink, period. A bird that's dehydrated from frozen water sources will tank its own production and health fast. A heated base for metal waterers, or a purpose-built heated waterer, solves this. Check water at least twice daily when temps are below freezing.
 
 Breed selection is one of those decisions that pays dividends for years if you get it right, or costs you headaches every single winter if you don't. A well-chosen flock of Wyandottes, Buckeyes, or Barred Rocks, kept in a properly ventilated coop with good winter nutrition, will surprise you with how little drama they create even in serious cold. That's the kind of flock that makes you actually enjoy the February morning coop check instead of dreading it.
+
+## Sources
+
+- [Nesting box pads like these](https://amzn.to/3example1)
+- [heated poultry waterer](https://amzn.to/3example2)
+
+---
 
 *Photo: [Nida Kurt](https://www.pexels.com/@nida-kurt-5079840) via Pexels*

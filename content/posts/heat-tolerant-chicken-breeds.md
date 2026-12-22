@@ -69,10 +69,6 @@ The lists floating around the internet often include breeds that are "okay" in h
 
 ## The Management Side You Can't Ignore
 
-## Sources
-
-- [Robert So](https://www.pexels.com/@robertkso)
-
 Even the best heat-tolerant breed will struggle if your setup fights against them.
 
 Shade first. Permanent shade from trees or shade cloth (70% black shade cloth typically costs $30-40 for a 10x12 panel) matters more than almost any single breed choice. A Leghorn in a shadeless run will suffer. A Rhode Island Red in deep shade with good airflow will do better.
@@ -82,5 +78,7 @@ Ventilation in the coop is non-negotiable. Hot air rises. If your coop has venti
 Electrolytes can help during heat events. Sav-A-Chick electrolyte packets (about $5 for a three-pack) dissolved in water during heat waves support recovery and help birds through the stress.
 
 If you're starting a flock from scratch in a hot climate, just start with the right birds. The Leghorn's personality quirks are a small price to pay for a bird that keeps laying in August when everyone else's flock has gone on strike. And if you've already got cold-hardy birds and you're dealing with heat, the management stuff above isn't optional. It's what stands between your flock and a very bad day.
+
+---
 
 *Photo: [Robert So](https://www.pexels.com/@robertkso) via Pexels*

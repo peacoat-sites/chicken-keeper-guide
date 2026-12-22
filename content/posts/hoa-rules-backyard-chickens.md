@@ -75,11 +75,6 @@ The documents are clear. The board said no. You got turned down. You still have 
 
 ## Building the Case That Changes Minds
 
-## Sources
-
-- [Mohan Nannapaneni](https://www.pexels.com/@mnannapaneni)
-- Needs Approval People
-
 If you're pitching to an HOA board, presentation beats logic every time. These are usually volunteers skeptical of anything new. Your job is making chickens seem boring and manageable.
 
 Breed choice matters. Buff Orpingtons are calm and quiet. Easter Eggers are quiet and those colored eggs actually persuade skeptical neighbors. Skip Leghorns and production breeds if you're trying to stay under the radar. [Three to four hens](/how-many-chickens-can-i-have/) give you steady eggs without a manure nightmare. The OverEZ Large Chicken Coop (about $400 to $500 on Amazon) looks like a cedar garden shed, not a farm structure. Aesthetics count.
@@ -89,5 +84,11 @@ Propose a trial period. Boards prefer "let's try this for six months under these
 ---
 
 Backyard chicken rules in HOA communities are actually shifting. More people care about food sources, and that's slowly changing how communities write and enforce these restrictions. Whether you're building a formal proposal or just figuring out what your CC&Rs say, doing this right matters. Getting your birds removed after you've bonded with them is one of the worst parts of this hobby, and it's avoidable with proper planning.
+
+## Sources
+
+- Needs Approval People
+
+---
 
 *Photo: [Mohan Nannapaneni](https://www.pexels.com/@mnannapaneni) via Pexels*

@@ -39,7 +39,7 @@ The catch is that "electric fence" covers everything from a $38 battery energize
 
 I see people spend $300 on fancy polytape and then pair it with a bargain-bin plug-in energizer rated at 0.1 joules. That's backwards. The energizer is the heart of the system, and if it's undersized, nothing else matters.
 
-For a [backyard chicken](/backyard-chicken-egg-cost-vs-store/) run up to about 500 feet of fence perimeter, you want a minimum of 0.5 joules of stored energy, and I'd push you toward 0.7 or 1.0 joules to account for vegetation contact and wire resistance losses. For anything larger, or if you're dealing with bears (and if you've ever had a bear break into a coop, you know they're a different problem entirely), go to 2.0 joules or more.
+For a [backyard chicken](/cost-of-raising-chickens/) run up to about 500 feet of fence perimeter, you want a minimum of 0.5 joules of stored energy, and I'd push you toward 0.7 or 1.0 joules to account for vegetation contact and wire resistance losses. For anything larger, or if you're dealing with bears (and if you've ever had a bear break into a coop, you know they're a different problem entirely), go to 2.0 joules or more.
 
 Popular brands include Gallagher, Parmak, and Premier 1. The Parmak Magnum 12 Solar runs around $190 as of July 2026 and puts out 1.0 joule, which is plenty for most backyard setups. Gallagher's M10 (plug-in, $85 to $95) is reliable and easy to troubleshoot. Premier 1's energizers are good but tend to be priced for the commercial market, around $250 and up for their solar units.
 

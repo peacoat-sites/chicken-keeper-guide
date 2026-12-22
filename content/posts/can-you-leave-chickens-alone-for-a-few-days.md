@@ -94,7 +94,7 @@ Here's the order that works. Write it down and walk the sitter through it in per
 1. Two or three days before you leave, do a full coop check: hardware cloth intact, latches working, nest boxes secure, and the coop clean enough that a sitter can see what's going on.
 2. The day before you leave, fill the waterers, clean the nipples, and top up feed. Leave a spare bag of layer feed in a sealed bin.
 3. Show the sitter how to open and close the coop, how the automatic door works (if you have one), and where the emergency supplies are, including a spare water container.
-4. Tell the sitter what a normal flock looks like, so they can spot trouble: birds standing alone, labored breathing, a bird that's stopped eating, or one that looks [lethargic or fluffed](/chicken-lethargic-and-fluffed-up/) up in a bad way.
+4. Tell the sitter what a normal flock looks like, so they can spot trouble: birds standing alone, labored breathing, a bird that's stopped eating, or one that looks [lethargic or fluffed](/types-of-chicken-parasites/) up in a bad way.
 5. Give the sitter a number to call, and tell them what they can do themselves (refill water, collect eggs, close the coop) versus what to call you or a vet about.
 6. Leave the sitter a copy of the coop care checklist you use. The [Coop Care Checklist](/chicken-coop-care-checklist/) has a daily and seasonal list you can print and hand over.
 {{< /ib >}}

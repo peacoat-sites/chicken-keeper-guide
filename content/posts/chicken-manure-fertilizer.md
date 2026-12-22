@@ -71,10 +71,6 @@ Don't put fresh manure on anything you're actively eating.
 
 ## The Deep Litter Method and Its Fertilizer Implications
 
-## Sources
-
-- [Greta Hoffman](https://www.pexels.com/@greta-hoffman)
-
 If you're not using deep litter in your coop, you might want to reconsider, at least partially because of what it does for your end product. Instead of cleaning the coop weekly, you add fresh bedding on top of old and let microbial activity in the litter break down the manure in place. By the time you do a full coop clean once or twice a year, what comes out is already partly composted, much lower in ammonia, and easier to handle.
 
 Running 6 to 8 inches of pine shavings in the coop and adding a fresh layer every few weeks is a practical approach. The litter pulled out in spring barely smells and can go straight onto garden beds or into a secondary compost pile to finish. It's a different material than fresh wet manure, more manageable in every way.
@@ -84,5 +80,7 @@ One thing nobody talks about: the deep litter method doesn't work for every clim
 ---
 
 Six hundred pounds of free fertilizer a year. If nothing else, let that number change how you think about coop cleaning day.
+
+---
 
 *Photo: [Greta Hoffman](https://www.pexels.com/@greta-hoffman) via Pexels*

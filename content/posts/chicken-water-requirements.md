@@ -121,10 +121,6 @@ A few specific concerns:
 
 ## Hydration and Hen Health: What Poor Water Access Looks Like
 
-## Sources
-
-- [Muhamad Guruh Budi Hartono](https://www.pexels.com/@muhamad-guruh-budi-hartono-430167744)
-
 You can read about dehydration, but spotting it in the yard is what matters. Here's what to watch for:
 
 - Pale, dry-looking comb and wattles
@@ -143,5 +139,7 @@ Don't miss the connection between water and feed intake. Chickens won't eat well
 ---
 
 Water management isn't glamorous. It's the single most impactful thing you can get right with your backyard flock. Get the setup sorted once, build the daily check into your routine, and your birds will be healthier, lay better, and handle seasonal stress with far fewer emergencies.
+
+---
 
 *Photo: [Muhamad Guruh Budi Hartono](https://www.pexels.com/@muhamad-guruh-budi-hartono-430167744) via Pexels*

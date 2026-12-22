@@ -100,13 +100,6 @@ Scratch grain is fine as a winter treat and does generate some metabolic heat as
 
 ## Comparison: Supplemental Light vs. Winter Rest
 
-## Sources
-
-- [Black Soldier Fly Grubs](https://amzn.to/3example1)
-- [outlet timer like this one](https://amzn.to/3example2)
-- [Farm Innovators Heated Poultry Drinker](https://amzn.to/3example3)
-- [Kadir Polat](https://www.pexels.com/@kadir-polat-304109907)
-
 | Factor | Supplemental Light | Natural Winter Rest |
 |---|---|---|
 | Egg production | Maintains 70-90% of peak | Drops to near zero for 6-12 weeks |
@@ -119,5 +112,13 @@ Scratch grain is fine as a winter treat and does generate some metabolic heat as
 There's no universally right answer here. The choice usually comes down to whether you're keeping chickens primarily for production or primarily because you love your birds and the eggs are a bonus. A quick test: if you would be upset about buying eggs for two or three months, use supplemental light. If you would rather keep your hens laying well into their later years, let them rest. You can also split the difference by lighting the coop one winter and skipping it the next.
 
 Winter is the season that separates chicken keepers who understand their birds from keepers who are constantly frustrated by them. Once you understand that the light cycle, the molt, the protein requirement, and water access are all working together (or against you), the solutions stop feeling random. Fix the water. Support the molt with protein. Add 14 hours of light if you want eggs now. Accept that some breeds just weren't built to push through February. Your birds aren't broken. They're doing exactly what chickens do.
+
+## Sources
+
+- [Black Soldier Fly Grubs](https://amzn.to/3example1)
+- [outlet timer like this one](https://amzn.to/3example2)
+- [Farm Innovators Heated Poultry Drinker](https://amzn.to/3example3)
+
+---
 
 *Photo: [Kadir Polat](https://www.pexels.com/@kadir-polat-304109907) via Pexels*

@@ -48,7 +48,7 @@ When panting comes with other respiratory signs, you're probably looking at an i
 
 The signs to watch for are rattling or gurgling breath, sneezing, coughing, a runny or frothy discharge from the nostrils, puffy or swollen sinuses below and around the eyes, watery eyes, and tail bobbing, where the tail moves up and down with each breath. Tail bobbing is the sign to act on fastest. It means the bird is working hard to move air and isn't getting enough of it.
 
-Several infections cause these signs. Infectious bronchitis, Mycoplasma gallisepticum (often called MG), and infectious laryngotracheitis (ILT) are common in backyard flocks. Some of these are endemic in many areas, and some, like [Newcastle disease](/newcastle-disease-chickens/) and avian influenza, are reportable and serious. Any sudden spread of breathing trouble, a bird found dead with respiratory signs, or unusual numbers of sick birds should go to your state veterinarian or USDA APHIS, not get treated as a home project.
+Several infections cause these signs. Infectious bronchitis, Mycoplasma gallisepticum (often called MG), and infectious laryngotracheitis (ILT) are common in backyard flocks. Some of these are endemic in many areas, and some, like [Newcastle disease](/mareks-disease-chickens/) and avian influenza, are reportable and serious. Any sudden spread of breathing trouble, a bird found dead with respiratory signs, or unusual numbers of sick birds should go to your state veterinarian or USDA APHIS, not get treated as a home project.
 
 Irritants cause problems too, even when no germ is involved. Ammonia from wet, dirty litter is the most common one. If you can smell ammonia when you put your head into the coop, the level is too high for the birds, and it will irritate their eyes and airways. Dusty bedding, mold in old feed or hay, and cigarette or wood smoke near the coop do the same. Clearing the irritant often improves a mild case within days, but a bird already showing discharge or sinus swelling usually needs treatment beyond fresh litter.
 
@@ -102,7 +102,7 @@ The [Coop Care Checklist](/chicken-coop-care-checklist/) has a summer section th
 
 Call a poultry or avian veterinarian when breathing trouble lasts more than a day even after you've cooled the bird and cleaned the coop, when you see tail bobbing or rattling, when several birds show signs at once, or when a hen is straining to lay. Call the same day if a bird can't stand, stops eating for more than a day, or the abdomen looks swollen.
 
-[Vet care for chickens](/vet-care-for-chickens/) is harder to find than for dogs and cats. Many general practices don't see poultry. Ask your state extension office or a local poultry club for a referral, and call ahead to confirm they treat chickens. If a vet isn't available, the diagnostic lab at a university often accepts bird submissions, and some will help you decide what to do next.
+[Vet care for chickens](/types-of-chicken-parasites/) is harder to find than for dogs and cats. Many general practices don't see poultry. Ask your state extension office or a local poultry club for a referral, and call ahead to confirm they treat chickens. If a vet isn't available, the diagnostic lab at a university often accepts bird submissions, and some will help you decide what to do next.
 
 Keep records of when signs started, how many birds are affected, what you've changed in the coop, and whether any birds have died. Vets ask these questions first, and good answers speed up the visit.
 

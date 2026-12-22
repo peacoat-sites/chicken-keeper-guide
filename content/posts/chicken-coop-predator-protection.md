@@ -107,10 +107,6 @@ If you already have a coop and need to harden it without rebuilding from scratch
 
 ## Comparing Predator Deterrents: What Actually Works
 
-## Sources
-
-- [Magda Ehlers](https://www.pexels.com/@magda-ehlers-pexels)
-
 | Method | Effective Against | Cost Range | Effort Level | Notes |
 |---|---|---|---|---|
 | 1/2" Hardware Cloth | All ground predators, weasels | $0.30/sq ft | Medium | Best all-around material investment |
@@ -123,5 +119,7 @@ If you already have a coop and need to harden it without rebuilding from scratch
 | Solid Roof on Run | Hawks, owls | $100-500 | Medium-High | Only complete solution for aerial threats |
 
 Predator-proofing a coop isn't a one-time project. It's an ongoing relationship between you and whatever wildlife shares your area. A setup that works for three years can fail when a new, bolder predator moves into the territory, or when a board rots loose and creates a gap you didn't notice. Walk your coop perimeter regularly, stay curious about what's happening at night, and don't let a run of good luck make you complacent. Your birds are depending on you to take this seriously, and the good news is that with the right materials and a little attention, you can keep them safe.
+
+---
 
 *Photo: [Magda Ehlers](https://www.pexels.com/@magda-ehlers-pexels) via Pexels*

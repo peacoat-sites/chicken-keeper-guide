@@ -48,13 +48,6 @@ Think of it this way: oyster shell feeds the bird, granite grit works for the bi
 
 ## Choosing the Right Grit Size
 
-| Bird Age | Grit Size | Notes |
-|---|---|---|
-| 0 to 2 weeks | Parakeet grit or fine chick grit | Very fine particles only |
-| 2 to 8 weeks | Chick grit (fine) | Roughly the size of coarse sand |
-| 8 to 16 weeks | Grower grit (medium) | Transition size for pullets |
-| 16 weeks and older | Adult/hen grit (coarse) | Granite pieces around 2 to 4 mm |
-
 Grit size matters more than most people realize. A piece of granite that's perfect for an adult hen is potentially dangerous for a three-week-old chick, who could choke on it or suffer an impacted gizzard. Most manufacturers sell grit in at least three grades, and matching the grade to your birds' age is important.
 
 Here's a practical guide:

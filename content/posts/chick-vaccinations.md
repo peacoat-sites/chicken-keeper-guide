@@ -46,6 +46,8 @@ If you're hatching your own eggs or buying locally from someone who doesn't vacc
 
 These two diseases are often vaccinated against together, and in commercial operations, they're considered non-negotiable. For backyard flocks, the calculus is different.
 
+![Gloved hands gently holding a brown hen in a chicken yard](/img/heroes/z2-chick-vaccinations.jpg)
+
 Newcastle disease (technically Virulent Newcastle Disease, or vND) is a reportable illness that can devastate a flock within days. Respiratory distress, neurological symptoms, sudden death. There are live attenuated vaccines available (LaSota and B1 strains are the most common), typically administered via eye drop, drinking water, or spray. The drinking water method sounds convenient, but getting reliable coverage in a mixed flock is tricky. Eye drops tend to give more consistent individual coverage.
 
 Infectious Bronchitis (IB) is sneaky in a different way. It's caused by a coronavirus (not the human one, to answer the obvious question), and it mutates readily, meaning the vaccine strain doesn't always match the field strain circulating in your area. The research here is mixed on how protective IB vaccination is in backyard settings, and your local extension office is actually your best resource for knowing which strains are active in your region.

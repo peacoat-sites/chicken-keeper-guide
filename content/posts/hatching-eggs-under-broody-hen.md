@@ -51,6 +51,8 @@ Not every broody is created equal, by the way. Silkies, Cochins, and Buff Orping
 
 The most common mistake people make is just leaving the broody where she already is. Shared nesting areas are a disaster during a hatch. Other hens will push her off the eggs to lay, she'll adopt random new eggs and abandon the ones she started, and the staggered development will mean chicks and unhatched eggs at the same time on day 21.
 
+![A hen on a nest with a newly hatched chick peeking out from under its wing](/img/heroes/z2-hatching-eggs-under-broody-hen.jpg)
+
 Move her before you set eggs under her, or at the very latest, on day one.
 
 A good setup is a separate brooding space in a section of the coop you can close off, or a small wire dog crate (a 36-inch crate works well) placed inside the coop so she stays part of the flock socially. Line the bottom with a few inches of pine shavings, give her a low-sided nesting box or just a wooden crate with some straw, food, and water within reach but not so close that she kicks it into the nest.

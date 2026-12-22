@@ -61,6 +61,8 @@ A significant worm burden can be surprisingly quiet. A bird can carry a meaningf
 
 The life cycles vary, but here's the short answer: mostly from the ground, and mostly from other chickens.
 
+![Hens pecking on short clean grass beside a wire fence with a moveable coop behind](/img/heroes/z2-worms-in-chickens.jpg)
+
 Roundworms and cecal worms spread through a direct fecal-oral route. An infected bird passes eggs in her droppings. Those eggs contaminate the soil, feeder area, or bedding. Another bird pecks around, ingests eggs, and the cycle continues. Roundworm eggs can survive in soil for years under the right conditions. If you've ever had worms in your flock and haven't taken steps to break the cycle, you can assume the ground is still contaminated.
 
 Earthworms are an important transport host for several species, including cecal worms and gapeworms. Earthworms ingest the parasite eggs from the soil, and when your chickens eat the earthworms, they pick up the larvae. This is one of those uncomfortable trade-offs in chicken keeping. Foraging on pasture is good for your birds in a lot of ways, but it also exposes them to parasites at a rate that confined birds don't experience.

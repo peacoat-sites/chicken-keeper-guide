@@ -42,6 +42,8 @@ What most people don't realize is that "pullet" on a hatchery order form typical
 
 In most breeds, a day-old male baby chick looks identical to a female, because the difference is internal. The reliable ways to tell are breed-specific color or feather differences, vent sexing by a trained specialist, or DNA testing.
 
+![Two fluffy yellow baby chicks standing face to face on straw](/img/heroes/z2-sexing-baby-chicks.jpg)
+
 What to look for depends on the chick:
 
 - **Sex-link hybrids:** A Black Sex-Link male hatches black with white wing tips, while a female is black with a gold or reddish head spot. This is essentially 100% accurate on a true sex-link cross.

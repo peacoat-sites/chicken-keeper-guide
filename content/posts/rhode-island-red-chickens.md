@@ -48,6 +48,8 @@ Here's why that history matters in practice: this breed was created by farmers w
 
 A Production Red pullet in her first year will typically hit 5 to 6 eggs per week. That's roughly 260 to 300 eggs annually. Heritage birds run closer to 4 to 5 per week. Either way, the result is excellent production of large to extra-large brown eggs.
 
+![A deep mahogany red hen beside a basket of brown eggs](/img/heroes/z2-rhode-island-red-chickens.jpg)
+
 Production peaks in the first two years. By year three, most hens drop to about 70 to 80 percent of their peak. Year four? Significantly fewer eggs. That doesn't mean you cull every bird at three years old. Production Reds can lay adequately at four years, and heritage birds may still contribute at five. But if production is your main goal, plan for flock rotation.
 
 A few real things that cut into your egg count:

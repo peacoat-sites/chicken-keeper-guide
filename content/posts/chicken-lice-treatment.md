@@ -47,6 +47,8 @@ The most common species in backyard flocks are the chicken body louse (*Menacant
 
 New birds are the single biggest vector. Pullets from what looks like a clean, well-managed flock can still carry a few lice, and a small population can show up in your pen within two weeks of arrival. Lice on a healthy-looking bird are easy to miss, so part the feathers around the vent and under the wings on every newcomer before it meets your flock. You can do everything right and still deal with this.
 
+![A brown hen settled low on dry soil with fluffed feathers](/img/heroes/z2-chicken-lice-treatment.jpg)
+
 That said, some situations make flocks more vulnerable. Overcrowded coops accelerate spread because birds live in constant physical contact. Hens that can't dustbathe regularly lose one of their primary natural defenses. Wild birds, especially sparrows and starlings roosting near or inside your coop, can introduce lice. Even moving used equipment from one area to another can carry egg clusters.
 
 Poor nutrition doesn't cause lice, but it makes infestations worse. A hen already run down from a protein-deficient diet or a heavy laying schedule will show signs of lice damage much faster than a bird in peak condition. If you're seeing significant feather damage and skin irritation, look hard at your feed quality alongside the treatment.

@@ -39,6 +39,8 @@ For mite infestations, which are honestly what most backyard keepers are dealing
 
 ## Formulations: This Is Where People Get Confused
 
+![A hen standing on a table in a barn beside a small unlabeled brown bottle and a dropper](/img/heroes/z2-ivermectin-for-chickens-dosage.jpg)
+
 There's no FDA-approved ivermectin product for chickens in the United States. Full stop. What keepers use is an off-label application of products designed for other species, most commonly:
 
 **Ivermectin 1% injectable solution** (like Ivomec 1%, the classic cattle/swine product). Used topically on chickens, not injected. You apply it to the skin.

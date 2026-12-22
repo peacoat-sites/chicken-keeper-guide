@@ -56,6 +56,8 @@ Bumblefoot occurs across breeds but is most common in heavier dual-purpose birds
 
 Not every dark spot on a chicken's foot is bumblefoot, and not every bumblefoot case requires surgery. Learning to grade severity before you reach for the scalpel saves stress for both you and your bird.
 
+![A person with a brown hen on their lap checking the hen's foot, a roll of gauze nearby](/img/heroes/z2-bumblefoot-in-chickens.jpg)
+
 For practical home treatment, it helps to think in three tiers:
 
 **Tier 1: Early.** A small, dark scab on the foot pad with mostly normal surrounding tissue. No significant swelling. The chicken walks without much of a limp. The scab is flat or only slightly raised. This is very treatable at home with soaking, topical antibiotics, and good bandaging.

@@ -64,6 +64,8 @@ A broody hen will:
 
 A sick hen, by contrast, will usually look droopy, have dull eyes, and won't have that defensive "get away from my eggs" energy. She'll be lethargic everywhere, not just in the box. If your hen is alert and aggressive in the nest but otherwise looks physically normal, she's broody.
 
+![A fluffed up broody hen sitting low in a wooden nest box filled with straw](/img/heroes/z2-how-to-break-a-broody-hen.jpg)
+
 One more thing to check: broody hens typically only leave the nest once a day to eat, drink, and take a broody poop. Broody poops are large, extremely foul-smelling, and unmistakable. If you're finding those in your coop, that's another confirmation.
 
 ## Your Options: Let Her Hatch, Redirect Her, or Break It

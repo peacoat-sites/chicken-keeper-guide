@@ -48,6 +48,8 @@ This matters to backyard keepers because it explains both why ISA Browns perform
 
 ISA Browns are known for exceptionally heavy egg production, which can surprise keepers used to heritage breeds like Barred Rocks, Black Australorps, Easter Eggers, and Buff Orpingtons.
 
+![Three reddish brown hens with white tail feathers walking in green grass](/img/heroes/z2-isa-brown-chickens.jpg)
+
 These hens routinely lay 300 to 320 eggs per year in their first laying cycle. That's not a marketing claim. That's a medium-brown egg, nearly every single day, from around 18 to 20 weeks of age through their first molt. A flock of six ISA Browns at peak production will bury you in eggs. Say you keep six hens and each lays 5 eggs in a week. That's 30 eggs, or 2.5 dozen, every week. Line up neighbors, friends, or a local food pantry before the flock hits peak, because the surplus arrives fast.
 
 The eggs themselves are medium to large, with a warm brown shell. Nothing unusual there. But the consistency is what people don't expect. With most heritage breeds, you'll see noticeable drops in winter even with supplemental lighting. ISA Browns are more resilient to that, especially in their first year. Not immune to it, but more resilient.

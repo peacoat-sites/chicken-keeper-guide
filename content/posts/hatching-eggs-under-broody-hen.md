@@ -95,6 +95,12 @@ After that, chick starter crumble (non-medicated is fine if your chicks won't be
 
 The broody hen is doing something that took millions of years to perfect. Your job is mostly to stay out of her way, remove the obstacles humans tend to create, and show up when it actually matters. The first time you see a hen clucking softly to a pile of damp, brand-new chicks tucked under her wings, you'll understand why people keep doing this.
 
+## Further reading
+
+- [Fertilized vs. Non-Fertile Eggs (Penn State Extension)](https://extension.psu.edu/fertilized-vs-non-fertile-egg)
+- [Brooding Poultry Hatchlings (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/brooding-poultry-hatchlings/)
+- [Selecting a Chicken Breed for Small or Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/selecting-birds-to-get-for-a-small-or-backyard-poultry-flock/selecting-a-chicken-breed-for-small-or-backyard-poultry-flocks/)
+
 ---
 
 *Photo: [Andreas Ebner](https://www.pexels.com/@andreas-ebner-246992646) via Pexels*

@@ -103,6 +103,12 @@ Breed selection is one of those decisions that pays dividends for years if you g
 - [Nesting box pads like these](https://amzn.to/3example1)
 - [heated poultry waterer](https://amzn.to/3example2)
 
+## Further reading
+
+- [Caring for chickens in cold weather (University of Minnesota Extension)](https://extension.umn.edu/poultry/caring-chickens-cold-weather)
+- [Selecting a Chicken Breed for Small or Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/selecting-birds-to-get-for-a-small-or-backyard-poultry-flock/selecting-a-chicken-breed-for-small-or-backyard-poultry-flocks/)
+- [Frostbite in Chickens (Cooperative Extension)](https://poultry.extension.org/articles/poultry-health/frostbite-in-chickens/)
+
 ---
 
 *Photo: [Nida Kurt](https://www.pexels.com/@nida-kurt-5079840) via Pexels*

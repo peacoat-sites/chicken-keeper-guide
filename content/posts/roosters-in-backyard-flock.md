@@ -110,6 +110,12 @@ There's no magic fix. You manage it or you don't keep a rooster. That's the actu
 
 If you go into rooster ownership with clear eyes about the noise, the management requirements, and the realistic limits of what a rooster can and can't do for your flock, it's a worthwhile addition. The problem isn't roosters. It's the version of roosters people expect before they've had one.
 
+## Further reading
+
+- [Do You Need a Rooster for a Hen to Lay an Egg? (Cooperative Extension)](https://poultry.extension.org/articles/poultry-related-youth-programs/do-you-need-a-rooster-for-a-hen-to-lay-an-egg/)
+- [Vocalizations of Chickens in Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/vocalizations-of-chickens-in-small-and-backyard-poultry-flocks/)
+- [Selecting a Chicken Breed for Small or Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/selecting-birds-to-get-for-a-small-or-backyard-poultry-flock/selecting-a-chicken-breed-for-small-or-backyard-poultry-flocks/)
+
 ---
 
 *Photo: [Sóc Năng Động](https://www.pexels.com/@soc-nang-d-ng-2150345854) via Pexels*

@@ -119,6 +119,11 @@ Your nose and eyes are your best tools. You don't need fancy equipment.
 
 Getting ventilation right doesn't feel urgent until suddenly it is. Healthy birds in a well-ventilated coop just quietly go about their business. You won't necessarily notice how much better things are until you fix a problem you didn't know you had. Take an honest look at your setup this week, check for ammonia and condensation, and make the adjustments your flock needs. It's one of the highest-return investments you can make in their health.
 
+## Further reading
+
+- [Ventilation in Small and Backyard Poultry Flock Housing (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/ventilation-in-small-and-backyard-poultry-flock-housing/)
+- [Caring for chickens in cold weather (University of Minnesota Extension)](https://extension.umn.edu/poultry/caring-chickens-cold-weather)
+
 ---
 
 *Photo: [Urban Roots](https://www.pexels.com/@urban-roots-2030955047) via Pexels*

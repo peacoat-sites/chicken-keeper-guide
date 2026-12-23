@@ -88,6 +88,11 @@ One useful trick: photograph your chicks weekly and compare the comb and wattle 
 
 The honest reality is that even experienced keepers end up with surprise roosters sometimes. What matters is knowing which method applies to your situation, understanding the real accuracy rates before you get attached, and having a plan for what you'll do if your "pullet" starts crowing. In most areas, that plan needs to exist before the chick arrives. Not after.
 
+## Further reading
+
+- [Sexing Day-Old Chicks (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/sexing-day-old-chicks/)
+- [Sex-Linked Traits in Poultry (Cooperative Extension)](https://poultry.extension.org/articles/poultry-anatomy/poultry-genetics-an-introduction/sex-linked-traits-in-poultry/)
+
 ---
 
 *Photo: [Lauren Heaton](https://www.pexels.com/@lauren-heaton-76106296) via Pexels*

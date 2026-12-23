@@ -126,3 +126,9 @@ What you want is a flock that builds immunity through controlled low-level expos
 ---
 
 Coccidiosis is one of those things every chicken keeper eventually faces. It doesn't mean you failed or that your setup is wrong. It means you're keeping chickens, which means keeping animals that live on the ground and share space with a parasite that lives in almost every soil. What separates the keepers who lose whole flocks from the ones who catch it and move on is knowing what to look for and having Corid on hand before you need it. Keep a bottle in your coop kit. Know your symptoms. And if something feels off when you open the coop door in the morning, trust that feeling.
+
+## Further reading
+
+- [Use of Anticoccidial Medications and Vaccines in Poultry Production (Cooperative Extension)](https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/feed-additives-for-poultry/use-of-anticoccidial-medications-and-vaccines-in-poultry-production/)
+- [Internal Parasites of Poultry (Cooperative Extension)](https://poultry.extension.org/articles/poultry-health/internal-parasites-of-poultry/)
+- [Biosecurity for Small Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/poultry-health/biosecurity-for-small-poultry-flocks/)

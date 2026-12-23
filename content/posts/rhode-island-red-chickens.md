@@ -113,6 +113,12 @@ RIRs are generally a healthy breed. They don't carry the genetic issues you see 
 
 Rhode Island Reds remain a reliable choice for backyard flocks. They're not glamorous. No feathered feet like a Cochin or striking plumage like an Easter Egger. What matters in a backyard flock is reliability, and that's where they excel. Go in with accurate expectations, a productive, assertive, cold-tolerant bird that will lay eggs through conditions that would sideline fancier breeds, and you'll almost certainly be glad you started with one.
 
+## Further reading
+
+- [Successfully Raising a Small Flock of Laying Chickens (Penn State Extension)](https://extension.psu.edu/successfully-raising-a-small-flock-of-laying-chickens)
+- [Raising Chickens for Egg Production (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/raising-chickens-for-egg-production/)
+- [Selecting a Chicken Breed for Small or Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/selecting-birds-to-get-for-a-small-or-backyard-poultry-flock/selecting-a-chicken-breed-for-small-or-backyard-poultry-flocks/)
+
 ---
 
 *Photo: [Brett Jordan](https://www.pexels.com/@brettjordan) via Pexels*

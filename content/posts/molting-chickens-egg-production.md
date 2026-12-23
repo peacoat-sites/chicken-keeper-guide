@@ -118,6 +118,11 @@ What the molt does provide is a kind of biological reset for health. Hens that c
 
 The molt is one of those parts of chicken keeping that tests your patience more than your skills. You can optimize the nutrition, manage the environment, and do everything right, and you're still going to go weeks without eggs from birds that look like they belong in a horror movie. But when a hen you've watched go from scraggly mess to fully feathered-out walks through the coop door in November looking like she just stepped out of a show ring, it's one of the more quietly satisfying things about keeping chickens. The eggs come back. They always do.
 
+## Further reading
+
+- [Feeding Chickens for Egg Production in Small and Backyard Flocks (Cooperative Extension)](https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/feeding-chickens-for-egg-production/)
+- [Raising Chickens for Egg Production (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/raising-chickens-for-egg-production/)
+
 ---
 
 *Photo: [Brandie Robbins](https://www.pexels.com/@brandie) via Pexels*

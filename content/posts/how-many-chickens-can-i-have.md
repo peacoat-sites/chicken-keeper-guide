@@ -113,6 +113,12 @@ If you're ready to make an actual decision, here's a step-by-step way to work th
 
 The honest answer to "how many chickens can I have" is: start with less than you think you want, set up well, and let the experience tell you if you have capacity for more. Keepers who max out on birds before learning flock management often struggle, while those who start small, learn the rhythms of daily care, and expand from there tend to thrive. Your future hens will be better off for it, and honestly, so will you.
 
+## Further reading
+
+- [Space Allowances in Housing for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/space-allowances-in-housing-for-small-and-backyard-poultry-flocks/)
+- [Developing Regulations for Keeping Urban Chickens (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/urban-poultry/developing-regulations-for-keeping-urban-chickens/)
+- [Predator Management for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/predator-management-for-small-and-backyard-poultry-flocks/)
+
 ---
 
 *Photo: [Erik Karits](https://www.pexels.com/@erik-karits-2093459) via Pexels*

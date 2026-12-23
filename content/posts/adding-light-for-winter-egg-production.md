@@ -80,6 +80,12 @@ Some keepers refuse to add supplemental lighting on the grounds that it's "unnat
 
 That said, the concern about shortened productive lifespan has some merit. A hen has a finite number of eggs she'll ever produce. Running her year-round does pull from that total faster than a seasonal production cycle. For people keeping hens primarily as pets who happen to lay eggs, the math on that might look different than for someone running a serious backyard operation. Know what you're optimizing for.
 
+## Further reading
+
+- [Lighting for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/lighting-for-small-and-backyard-poultry-flocks/)
+- [Raising Chickens for Egg Production (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/raising-chickens-for-egg-production/)
+- [Management Requirements for Laying Flocks (Penn State Extension)](https://extension.psu.edu/management-requirements-for-laying-flocks)
+
 ---
 
 *Photo: [Pongpoonat Rungrueng](https://www.pexels.com/@14saill) via Pexels*

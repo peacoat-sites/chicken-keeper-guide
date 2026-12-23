@@ -96,4 +96,10 @@ Check your birds daily. It doesn't take long. Watch how they walk, how they eat,
 
 Chickens will surprise you. They have more personality than people expect, and a well-kept flock becomes part of your day's rhythm in a way that's satisfying. There's something grounding about going out every morning, hearing that particular murmur when they see you coming, and collecting warm eggs you grew yourself. Start with the basics, get the housing right, choose a forgiving breed, and pay attention to your birds. You'll figure the rest out as you go. Most keepers did.
 
+## Further reading
+
+- [Getting Started with Small and Backyard Poultry (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/)
+- [Selecting a Chicken Breed for Small or Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/selecting-birds-to-get-for-a-small-or-backyard-poultry-flock/selecting-a-chicken-breed-for-small-or-backyard-poultry-flocks/)
+- [Basic Poultry Nutrition (Cooperative Extension)](https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/basic-poultry-nutrition/)
+
 *Photo: [Dmytro Glazunov](https://www.pexels.com/@glazun0v) via Pexels*

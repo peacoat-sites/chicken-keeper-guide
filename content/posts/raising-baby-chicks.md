@@ -93,6 +93,12 @@ Chicks are usually lost because of what a keeper didn't know to check, not becau
 
 What they do respond to: consistency, warmth in the right amount, clean water they can actually reach, and someone checking on them twice a day with their eyes open. Get those four things right and your odds go up dramatically. The rest you'll learn as you go.
 
+## Further reading
+
+- [Brooding Poultry Hatchlings (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/brooding-poultry-hatchlings/)
+- [Raising layer chicks and pullets (University of Minnesota Extension)](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-layer-chicks-and-pullets)
+- [Selecting a Chicken Breed for Small or Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/selecting-birds-to-get-for-a-small-or-backyard-poultry-flock/selecting-a-chicken-breed-for-small-or-backyard-poultry-flocks/)
+
 ---
 
 *Photo: [Duygu](https://www.pexels.com/@duygugungor) via Pexels*

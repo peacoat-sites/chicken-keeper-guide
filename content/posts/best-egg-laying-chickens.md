@@ -102,6 +102,12 @@ A mixed-breed flock also gives you a buffer. Your ISA Browns carry production in
 
 For a family needing a dozen eggs a day, six to eight hens is the recommended minimum, with some variation in breed and age. Factor in that not every hen lays every day even at peak, and rarely will 100 percent of a flock be laying simultaneously.
 
+## Further reading
+
+- [Selecting a Chicken Breed for Small or Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/selecting-birds-to-get-for-a-small-or-backyard-poultry-flock/selecting-a-chicken-breed-for-small-or-backyard-poultry-flocks/)
+- [Management Requirements for Laying Flocks (Penn State Extension)](https://extension.psu.edu/management-requirements-for-laying-flocks)
+- [Raising Chickens for Egg Production (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/raising-chickens-for-egg-production/)
+
 ---
 
 *Photo: [cottonbro studio](https://www.pexels.com/@cottonbro) via Pexels*

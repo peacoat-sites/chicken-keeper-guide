@@ -84,6 +84,12 @@ That said, if your birds are showing symptoms, wear a well-fitted N95 mask, eye 
 
 The best thing you can do today, before anything happens, is walk your setup with fresh eyes and honestly ask: where could a wild duck make contact with my birds or their food and water? Start there. Fix what you can. The rest is paying attention, which is something most backyard keepers are already pretty good at.
 
+## Further reading
+
+- [How to Protect Your Flock from Avian Influenza (USDA APHIS)](https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/resources/how-protect-your-flock-avian-influenza)
+- [Biosecurity for Small Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/poultry-health/biosecurity-for-small-poultry-flocks/)
+- [Avian influenza basics for urban and backyard poultry owners (University of Minnesota Extension)](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/avian-influenza-basics-for-noncommercial-poultry-flock-owners)
+
 ---
 
 *Photo: [Magali Guimarães](https://www.pexels.com/@magali-guimaraes-3411930) via Pexels*

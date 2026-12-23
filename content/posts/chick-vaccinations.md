@@ -75,6 +75,12 @@ Routine coccidiosis vaccination is often unnecessary if you manage brooder moist
 
 Advice for someone starting out: get the Marek's vaccination done at the hatchery level, since it's not worth skipping, and then make the rest of the decisions based on the specific situation, not a generic checklist.
 
+## Further reading
+
+- [Marek's Disease in Poultry (Cooperative Extension)](https://poultry.extension.org/articles/poultry-health/common-poultry-diseases/mareks-disease-in-poultry/)
+- [Use of Anticoccidial Medications and Vaccines in Poultry Production (Cooperative Extension)](https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/feed-additives-for-poultry/use-of-anticoccidial-medications-and-vaccines-in-poultry-production/)
+- [Newcastle Disease in Poultry (Cooperative Extension)](https://poultry.extension.org/articles/poultry-health/common-poultry-diseases/newcastle-disease-in-poultry/)
+
 ---
 
 *Photo: [Thirdman](https://www.pexels.com/@thirdman) via Pexels*

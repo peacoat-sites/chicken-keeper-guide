@@ -113,3 +113,9 @@ Move new birds into the main coop at night. Hens reorganize pecking order more c
 ---
 
 Quarantine is unglamorous. It means extra setup, extra trips to a second pen, and a month of waiting when you're excited about new birds. But it's the single most effective thing you can do to protect a flock you've spent years building. The keepers who've been at this long enough have all lost birds to something preventable. Most of them quarantine religiously now. Learn from their losses, not your own.
+
+## Further reading
+
+- [Biosecurity for Small Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/poultry-health/biosecurity-for-small-poultry-flocks/)
+- [Common Signs of Illness in Poultry (Cooperative Extension)](https://poultry.extension.org/articles/poultry-health/common-signs-of-illness-in-poultry/)
+- [Characteristics of Healthy Birds (Cooperative Extension)](https://poultry.extension.org/articles/poultry-health/characteristics-of-healthy-birds/)

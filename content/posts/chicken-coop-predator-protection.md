@@ -120,6 +120,11 @@ If you already have a coop and need to harden it without rebuilding from scratch
 
 Predator-proofing a coop isn't a one-time project. It's an ongoing relationship between you and whatever wildlife shares your area. A setup that works for three years can fail when a new, bolder predator moves into the territory, or when a board rots loose and creates a gap you didn't notice. Walk your coop perimeter regularly, stay curious about what's happening at night, and don't let a run of good luck make you complacent. Your birds are depending on you to take this seriously, and the good news is that with the right materials and a little attention, you can keep them safe.
 
+## Further reading
+
+- [Predator Management for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/predator-management-for-small-and-backyard-poultry-flocks/)
+- [Wildlife Damage Help by State (USDA APHIS)](https://www.aphis.usda.gov/wildlife-state-offices)
+
 ---
 
 *Photo: [Magda Ehlers](https://www.pexels.com/@magda-ehlers-pexels) via Pexels*

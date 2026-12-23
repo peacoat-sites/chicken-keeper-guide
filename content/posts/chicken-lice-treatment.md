@@ -133,3 +133,8 @@ Quarantine new birds for at least 30 days before adding them to your flock, and 
 ---
 
 Dealing with lice is one of those unavoidable realities of keeping chickens. Once you've been through it once with a clear protocol, it stops being scary. The birds who matter most to you are resilient, and a well-executed two-week treatment will get your flock back to comfortable, productive, and healthy.
+
+## Further reading
+
+- [Pest Management Recommendations for Poultry (Penn State Extension)](https://extension.psu.edu/pest-management-recommendations-for-poultry)
+- [Rules on Treating Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/2019/03/rules-and-regulations-with-regards-to-treating-backyard-poultry-flocks/)

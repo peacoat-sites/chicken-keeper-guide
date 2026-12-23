@@ -147,4 +147,9 @@ These three things get overlooked in a lot of coop-cleaning guides, and they abs
 
 There's no glamorous way to clean a chicken coop. You're going to sweat, your back's going to ache a little, and you'll probably track something into your house despite your best intentions. But nothing in chicken keeping pays off more consistently than staying on top of this one task. Healthy birds lay better, grow faster, and need less intervention from you. A clean coop is the foundation everything else gets built on, and once you have a system that works, it stops feeling like a chore and starts feeling like maintenance you actually trust.
 
+## Further reading
+
+- [Biosecurity for Small Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/poultry-health/biosecurity-for-small-poultry-flocks/)
+- [Litter Material for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/litter-material-for-small-and-backyard-poultry-flocks/)
+
 *Photo: [Bulat Khamitov](https://www.pexels.com/@bulat) via Pexels*

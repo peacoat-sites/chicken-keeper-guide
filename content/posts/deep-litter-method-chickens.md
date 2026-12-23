@@ -89,6 +89,11 @@ After cleanout, leave a shovelful of the old material behind. It's inoculated wi
 
 The deep litter method works, and it reduces the labor of coop maintenance over the long run. But it rewards the keeper who pays attention, not the one who walks away and hopes for the best. Get your moisture situation solved before you start, keep a bag of shavings within arm's reach all winter, and trust your nose more than any schedule.
 
+## Further reading
+
+- [Litter Material for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/litter-material-for-small-and-backyard-poultry-flocks/)
+- [Ventilation in Small and Backyard Poultry Flock Housing (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/ventilation-in-small-and-backyard-poultry-flock-housing/)
+
 ---
 
 *Photo: [Brenda Timmermans](https://www.pexels.com/@brenda-timmermans-11680) via Pexels*

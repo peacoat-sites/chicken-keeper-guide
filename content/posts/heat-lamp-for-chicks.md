@@ -100,4 +100,9 @@ Also put a smoke detector in any building where you run a brooder. It costs abou
 
 The lamp hanging over a brooder at 2am on a February night is one of those things that looks simple until it isn't. Get the fixture right, get the temperature right, give the chicks room to move toward or away from the heat, and watch them more than you watch the thermometer. They'll tell you what they need.
 
+## Further reading
+
+- [Brooding Poultry Hatchlings (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/brooding-poultry-hatchlings/)
+- [Raising layer chicks and pullets (University of Minnesota Extension)](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-layer-chicks-and-pullets)
+
 *Photo: [Gilmer Diaz Estela](https://www.pexels.com/@gilmerdiaz) via Pexels*

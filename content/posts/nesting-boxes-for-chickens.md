@@ -115,6 +115,12 @@ Dirty eggs come down to two things: soiled bedding and hens sleeping in boxes ov
 
 Getting nesting boxes right pays off every single day. Clean eggs, predictable spots, hens that actually use what you built. Dial in the size, placement, and bedding and you're done thinking about it. The [chicken coop ventilation](/chicken-coop-ventilation/) guide is worth reading next since airflow directly affects how fresh and dry your nesting areas stay year-round.
 
+## Further reading
+
+- [Litter Material for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/litter-material-for-small-and-backyard-poultry-flocks/)
+- [Egg Eating by Chickens in Small and Backyard Flocks (Cooperative Extension)](https://poultry.extension.org/articles/poultry-behavior/egg-eating-by-chickens-in-small-and-backyard-flocks/)
+- [Housing Design for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/housing-design-for-small-and-backyard-poultry-flocks/)
+
 ---
 
 *Photo: [Thái Trường Giang](https://www.pexels.com/@tieugiang007) via Pexels*

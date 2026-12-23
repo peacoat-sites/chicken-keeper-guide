@@ -84,4 +84,10 @@ The right kit coop, reinforced properly and sized honestly, will serve you well 
 
 *By Maria Vasquez*
 
+## Further reading
+
+- [Space Allowances in Housing for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/space-allowances-in-housing-for-small-and-backyard-poultry-flocks/)
+- [Predator Management for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/predator-management-for-small-and-backyard-poultry-flocks/)
+- [Housing Design for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/housing-design-for-small-and-backyard-poultry-flocks/)
+
 *Photo: [Matthis Volquardsen](https://www.pexels.com/@einfoto) via Pexels*

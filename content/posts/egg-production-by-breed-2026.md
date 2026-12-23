@@ -47,3 +47,9 @@ These breeds [won't shut down in winter](/adding-light-for-winter-egg-production
 ---
 
 **Bottom line:** Leghorns win on volume. Orpingtons win on temperament. Silkies win on broodiness. Choose based on your actual goal, not what looks pretty in pictures.
+
+## Further reading
+
+- [Selecting a Chicken Breed for Small or Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/selecting-birds-to-get-for-a-small-or-backyard-poultry-flock/selecting-a-chicken-breed-for-small-or-backyard-poultry-flocks/)
+- [Raising Chickens for Egg Production (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/raising-chickens-for-egg-production/)
+- [Caring for chickens in cold weather (University of Minnesota Extension)](https://extension.umn.edu/poultry/caring-chickens-cold-weather)

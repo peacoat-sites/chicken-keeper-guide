@@ -19,3 +19,9 @@ This 7-question quiz cuts through the sales pitch. It asks about your actual dai
 {{< quiz >}}
 
 Whatever your score says, this isn't final. Plenty of good chicken keepers started out confused and figured it out by doing. A low score just points to the gaps to close first, whether that's time, space, or local rules, so pick the lowest-scoring area and fix that before you buy birds. If you're [curious about coops](/best-chicken-coop-kits-to-buy/), which breeds don't turn your yard into chaos, or what daily care actually looks like, there are guides for all of that. Once you've got the basics down, first eggs come faster than you'd expect.
+
+## Further reading
+
+- [Getting Started with Small and Backyard Poultry (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/)
+- [Salmonella and Backyard Chickens (Cooperative Extension)](https://poultry.extension.org/articles/poultry-health/common-poultry-diseases/salmonella-and-backyard-chickens/)
+- [Biosecurity for Small Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/poultry-health/biosecurity-for-small-poultry-flocks/)

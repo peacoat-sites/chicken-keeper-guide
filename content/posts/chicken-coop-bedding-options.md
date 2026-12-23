@@ -135,3 +135,7 @@ Sand isn't inherently bad, but it has specific trade-offs. Coarse builder's sand
 
 **What's the cheapest bedding option?**
 Free options like dry leaves, straw left over from other projects, and wood chips from local tree services cost nothing if you can source them. Pine shavings are cheap at $6 to $10 per bale and go a long way. Shredded paper from a home office or small business is free and works short-term, though it doesn't hold up well long-term. Deep litter combined with free materials like leaves and grass clippings is by far the most economical system over time.
+
+## Further reading
+
+- [Litter Material for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/litter-material-for-small-and-backyard-poultry-flocks/)

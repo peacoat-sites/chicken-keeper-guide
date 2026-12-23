@@ -97,6 +97,12 @@ The "free rare chick" some hatcheries throw in is almost always male. It's warmt
 
 If you've been hesitant about ordering online because it seems risky or strange, that's a normal reaction. But for anyone who wants specific breeds, sexed pullets, or anything beyond the three options at your local feed store, this is how serious backyard keepers stock their flocks. Just be ready before that box shows up.
 
+## Further reading
+
+- [Obtaining Birds for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/obtaining-birds-for-small-and-backyard-poultry-flocks/)
+- [Brooding Poultry Hatchlings (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/brooding-poultry-hatchlings/)
+- [National Poultry Improvement Plan (USDA APHIS)](https://www.aphis.usda.gov/nvap/reference-guide/poultry/npip)
+
 ---
 
 *Photo: [DΛVΞ GΛRCIΛ](https://www.pexels.com/@davegarcia) via Pexels*

@@ -123,6 +123,12 @@ Check every joint and corner on the exterior. A half-inch gap near a vent might 
 
 A well-built coop means healthier birds, easier daily chores, and the kind of quiet satisfaction that comes from making something with your own hands that actually works. Take your time with the planning, don't cut corners on predator-proofing, and build bigger than you think you need. Future you, standing out there at 7am with a coffee and a flock of happy birds, will be glad you did.
 
+## Further reading
+
+- [Small-Scale Poultry Housing: Overview (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/small-scale-poultry-housing/)
+- [Predator Management for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/predator-management-for-small-and-backyard-poultry-flocks/)
+- [Small-Scale Poultry Housing (Penn State Extension)](https://extension.psu.edu/small-scale-poultry-housing)
+
 ---
 
 *Photo: [Ivan Babydov](https://www.pexels.com/@babydov) via Pexels*

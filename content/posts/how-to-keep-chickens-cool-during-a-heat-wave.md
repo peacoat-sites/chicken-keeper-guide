@@ -99,3 +99,9 @@ Increase access to fresh produce. Watermelon is a classic for a reason: it's mos
 Scratch grains and cracked corn are high in carbohydrates, which produce more metabolic heat during digestion. Temporarily dial those back during a heat wave. Your birds' protein and hydration needs are more important right now than scratch treats.
 
 You know your flock better than any article can. Trust what you observe. If something feels off, act on it, because with heat stress the window between "concerning" and "too late" closes fast. Get the water cold, get the shade up, move the air, and check on your birds more than you think you need to. The chickens that make it through a heat wave in good shape are almost always the ones with a keeper paying close attention.
+
+## Further reading
+
+- [Managing Backyard Chickens during Periods of Extreme Summer Temperature (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/managing-backyard-chickens-during-extreme-summer-temperatures/)
+- [Preventing heat stress in poultry (University of Minnesota Extension)](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/preventing-heat-stress-in-poultry)
+- [Water Requirements of Poultry (Cooperative Extension)](https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/basic-poultry-nutrition/water-requirements-of-poultry/)

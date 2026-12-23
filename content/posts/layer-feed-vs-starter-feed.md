@@ -103,6 +103,12 @@ Not all feeds are created equal. Here are things to actually look at on the labe
 
 Getting the feed right isn't complicated once you understand what each formula is actually doing. Starter feed builds a bird. Layer feed sustains production without depleting the bird. Keep those two jobs in mind, time your transitions around real biological markers instead of arbitrary dates, and your flock will reward you with consistent eggs and long healthy lives. If you're still figuring out the basics, the [backyard chickens for beginners](/backyard-chickens-for-beginners/) guide is a solid place to round out your knowledge alongside what you've just learned here.
 
+## Further reading
+
+- [Feeding Chickens for Egg Production in Small and Backyard Flocks (Cooperative Extension)](https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/feeding-chickens-for-egg-production/)
+- [Basic Poultry Nutrition (Cooperative Extension)](https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/basic-poultry-nutrition/)
+- [Raising layer chicks and pullets (University of Minnesota Extension)](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-layer-chicks-and-pullets)
+
 ---
 
 *Photo: [Iren Polishchuk](https://www.pexels.com/@iren-polishchuk-76943763) via Pexels*

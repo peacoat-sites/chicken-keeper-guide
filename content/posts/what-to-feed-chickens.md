@@ -113,4 +113,10 @@ For most backyard flocks, free-choice feeding works fine. Fill the feeder, keep 
 
 Feeding chickens well doesn't require a nutrition degree or an expensive setup. It mostly requires paying attention: to your feed quality, to what your birds actually look like and how they're laying, and to the season. A flock that's eating right shows it in their feathers, their activity level, and the eggs they produce. Get the basics right and they'll reward you for it in ways that make the whole endeavor worth doing.
 
+## Further reading
+
+- [Feeding Chickens for Egg Production in Small and Backyard Flocks (Cooperative Extension)](https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/feeding-chickens-for-egg-production/)
+- [Basic Poultry Nutrition (Cooperative Extension)](https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/basic-poultry-nutrition/)
+- [Raising layer chicks and pullets (University of Minnesota Extension)](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-layer-chicks-and-pullets)
+
 *Photo: [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283) via Pexels*

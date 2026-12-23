@@ -108,6 +108,12 @@ When you find a bird that's "off," don't panic. Work through this systematically
 
 The birds that thrive in backyard flocks usually have one thing in common: an observant keeper. You don't need a veterinary degree. You just need to look at your chickens every day with real attention, know what's normal for them, and move fast when something changes. Most of these conditions are manageable if you catch them early. It's the waiting and hoping that costs birds their lives.
 
+## Further reading
+
+- [Common Signs of Illness in Poultry (Cooperative Extension)](https://poultry.extension.org/articles/poultry-health/common-signs-of-illness-in-poultry/)
+- [Pest Management Recommendations for Poultry (Penn State Extension)](https://extension.psu.edu/pest-management-recommendations-for-poultry)
+- [Internal Parasites of Poultry (Cooperative Extension)](https://poultry.extension.org/articles/poultry-health/internal-parasites-of-poultry/)
+
 ---
 
 *Photo: [Weder Soares Dos Santos](https://www.pexels.com/@weder-soares-dos-santos-202980724) via Pexels*

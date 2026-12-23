@@ -120,6 +120,12 @@ Easter Eggers won't win any poultry show ribbons, and they'll never be perfectly
 - [RentACoop Nesting Box Pads](https://amzn.to/RentACoopPad)
 - [Vet-Rx Poultry Remedy](https://amzn.to/VetRxPoultry)
 
+## Further reading
+
+- [Selecting a Chicken Breed for Small or Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/selecting-birds-to-get-for-a-small-or-backyard-poultry-flock/selecting-a-chicken-breed-for-small-or-backyard-poultry-flocks/)
+- [Raising layer chicks and pullets (University of Minnesota Extension)](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-layer-chicks-and-pullets)
+- [Raising Chickens for Egg Production (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/raising-chickens-for-egg-production/)
+
 ---
 
 *Photo: [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283) via Pexels*

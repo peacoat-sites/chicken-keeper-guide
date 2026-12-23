@@ -92,6 +92,12 @@ You'll find them at most major hatcheries: Cackle Hatchery, Meyer Hatchery, Hoov
 
 If you want eggs and you want them reliably, ISA Browns are one of the most honest answers backyard chicken keeping has to offer. Go in with clear expectations, give them good care, and they'll outperform almost anything else you could put in that coop.
 
+## Further reading
+
+- [Selecting a Chicken Breed for Small or Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/selecting-birds-to-get-for-a-small-or-backyard-poultry-flock/selecting-a-chicken-breed-for-small-or-backyard-poultry-flocks/)
+- [Raising Chickens for Egg Production (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/raising-chickens-for-egg-production/)
+- [Obtaining Birds for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/obtaining-birds-for-small-and-backyard-poultry-flocks/)
+
 ---
 
 *Photo: [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283) via Pexels*

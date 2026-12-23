@@ -112,6 +112,11 @@ Vertical space is underused. A 60 square foot run with two levels accessed by ra
 
 Chicken keeping is one of those hobbies where the first few weeks' setup decisions affect your experience for years. Get the space right from the beginning and you'll spend your time enjoying your flock instead of troubleshooting overcrowding problems. When in doubt, build bigger. The chickens will use every square foot you give them.
 
+## Further reading
+
+- [Space Allowances in Housing for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/space-allowances-in-housing-for-small-and-backyard-poultry-flocks/)
+- [Small-Scale Poultry Housing: Overview (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/small-scale-poultry-housing/)
+
 ---
 
 *Photo: [Sarah-Claude Lévesque St-Louis](https://www.pexels.com/@sarah-claude-levesque-st-louis-156920272) via Pexels*

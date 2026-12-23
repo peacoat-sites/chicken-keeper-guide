@@ -107,6 +107,11 @@ Most backyard keepers use free-choice feeders, keeping them filled. This works f
 
 Get the life-stage match right. Keep your feed fresh. Don't overdo the scratch. You're already ahead of most people. Pair solid feed management with good [coop ventilation](/chicken-coop-ventilation/) and a smart setup from the start, and your birds will show it. Better feathers, more energy, better egg production. Feed is probably the most controllable variable you have.
 
+## Further reading
+
+- [Basic Poultry Nutrition (Cooperative Extension)](https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/basic-poultry-nutrition/)
+- [Feeding Chickens for Egg Production in Small and Backyard Flocks (Cooperative Extension)](https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/feeding-chickens-for-egg-production/)
+
 ---
 
 *Photo: [cottonbro studio](https://www.pexels.com/@cottonbro) via Pexels*

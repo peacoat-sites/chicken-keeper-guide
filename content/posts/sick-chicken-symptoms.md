@@ -112,6 +112,12 @@ Egg yolk peritonitis is another blindsider. A hen's ovulation goes sideways and 
 
 The hardest part of keeping chickens isn't the feed math or coop construction. It's learning to read an animal biologically programmed not to show you it's struggling. The more time you spend with your birds when they're healthy, the faster you'll catch when something shifts. That gap, that window between "something's off" and "she's in crisis," is small. It closes faster than you think. Trust your gut when a bird doesn't look right. You'll be wrong sometimes. But the times you're right, it'll matter.
 
+## Further reading
+
+- [Common Signs of Illness in Poultry (Cooperative Extension)](https://poultry.extension.org/articles/poultry-health/common-signs-of-illness-in-poultry/)
+- [Common Poultry Diseases (Cooperative Extension)](https://poultry.extension.org/articles/poultry-health/common-poultry-diseases/)
+- [Internal Parasites of Poultry (Cooperative Extension)](https://poultry.extension.org/articles/poultry-health/internal-parasites-of-poultry/)
+
 ---
 
 *Photo: [cute 嘟](https://www.pexels.com/@cute-340348698) via Pexels*

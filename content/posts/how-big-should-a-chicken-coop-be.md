@@ -93,6 +93,12 @@ A larger run also reduces coop cleaning frequency because birds deposit a lot of
 
 The short version: give your birds more space than the minimum charts suggest, build bigger than you think you need today, and remember that the coop and run work as a team. Chickens are resilient, social, and surprisingly smart. They reward good housing with consistent eggs, calm behavior, and a flock you actually enjoy watching. They punish bad housing loudly and expensively. Build it right the first time and you'll be glad you did every single morning you go out to collect eggs.
 
+## Further reading
+
+- [Space Allowances in Housing for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/space-allowances-in-housing-for-small-and-backyard-poultry-flocks/)
+- [Housing Design for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/housing-design-for-small-and-backyard-poultry-flocks/)
+- [Small-Scale Poultry Housing (Penn State Extension)](https://extension.psu.edu/small-scale-poultry-housing)
+
 ---
 
 *Photo: [cottonbro studio](https://www.pexels.com/@cottonbro) via Pexels*

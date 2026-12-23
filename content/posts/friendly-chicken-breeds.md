@@ -106,6 +106,10 @@ Watch the pecking order closely during the first two weeks after integration. So
 
 There's something good about a flock of chickens that trusts you. It makes the whole experience more rewarding, the daily chores more enjoyable, and the hard parts, like treating a sick bird or culling a suffering one, just a little more manageable when you've built a real relationship with your animals. Start with a friendly breed, handle them early and consistently, feed them well, and give them space to thrive. You might end up with a hen on your knee before you know it.
 
+## Further reading
+
+- [Selecting a Chicken Breed for Small or Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/selecting-birds-to-get-for-a-small-or-backyard-poultry-flock/selecting-a-chicken-breed-for-small-or-backyard-poultry-flocks/)
+
 ---
 
 *Photo: [TIVASEE .](https://www.pexels.com/@tivasee-17374727) via Pexels*

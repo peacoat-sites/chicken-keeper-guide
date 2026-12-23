@@ -119,6 +119,12 @@ The Australorp deserves a second look. It's basically what you get if you want O
 
 Orpingtons won't set any records in the egg basket, and they'll never be the hardiest bird in a rough environment. But if you want a chicken that your kids can name and carry around, a hen that will raise her own chicks with genuine dedication, and a flock that looks like it belongs on a painted barn calendar, they're a strong choice.
 
+## Further reading
+
+- [Selecting a Chicken Breed for Small or Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/selecting-birds-to-get-for-a-small-or-backyard-poultry-flock/selecting-a-chicken-breed-for-small-or-backyard-poultry-flocks/)
+- [Raising Chickens for Egg Production (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/raising-chickens-for-egg-production/)
+- [Normal Behaviors of Chickens in Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/poultry-behavior/normal-behaviors-of-chickens-in-small-and-backyard-poultry-flocks/)
+
 ---
 
 *Photo: [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283) via Pexels*

@@ -84,6 +84,12 @@ Rubber stall mats make a strong base layer in coops with existing concrete or co
 
 On top of the mat you still run bedding. But the mat prevents the "cold slab" problem that makes concrete coops so uncomfortable in winter, and it gives you a cleanable base that you can pull out and scrub with a stiff brush twice a year. This works especially well in a coop with a poured concrete floor, such as a converted equipment shed. Birds tend to favor the warmer, softer footing in the coldest months.
 
+## Further reading
+
+- [Litter Material for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/litter-material-for-small-and-backyard-poultry-flocks/)
+- [Predator Management for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/predator-management-for-small-and-backyard-poultry-flocks/)
+- [Small-Scale Poultry Housing: Overview (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/small-scale-poultry-housing/)
+
 ---
 
 *Photo: [Thanh Lâm](https://www.pexels.com/@thanh-lam-822158566) via Pexels*

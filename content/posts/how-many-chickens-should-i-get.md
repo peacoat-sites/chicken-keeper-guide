@@ -100,4 +100,10 @@ Have everything dialed in before day one. It makes a real difference.
 
 You'll hear people joke that the right number of chickens is "always more than you have," and there's some truth to it. This hobby has a way of expanding. But starting with a thoughtful number, one that matches your space, your time, your budget, and your actual egg needs, sets you up for a flock that's enjoyable rather than overwhelming. Get that foundation right, and adding more birds down the road becomes a pleasure instead of a problem.
 
+## Further reading
+
+- [Successfully Raising a Small Flock of Laying Chickens (Penn State Extension)](https://extension.psu.edu/successfully-raising-a-small-flock-of-laying-chickens)
+- [Space Allowances in Housing for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/space-allowances-in-housing-for-small-and-backyard-poultry-flocks/)
+- [Developing Regulations for Keeping Urban Chickens (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/urban-poultry/developing-regulations-for-keeping-urban-chickens/)
+
 *Photo: [Enrique](https://www.pexels.com/@enrique72) via Pexels*

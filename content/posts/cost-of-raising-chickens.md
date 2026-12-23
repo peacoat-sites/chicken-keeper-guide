@@ -104,4 +104,10 @@ The costs become almost invisible once you're past the startup phase. The $25 ba
 
 The math may never fully work out on paper. The case for keeping chickens rests on what a spreadsheet misses: fresh eggs with yolks a color you don't often see in grocery store eggs, a morning routine in the coop, and knowing exactly how your food was raised. If those matter to you, that's the real answer to whether it's worth it.
 
+## Further reading
+
+- [Feeding Chickens for Egg Production in Small and Backyard Flocks (Cooperative Extension)](https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/feeding-chickens-for-egg-production/)
+- [Small-Scale Poultry Housing: Overview (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/small-scale-poultry-housing/)
+- [Obtaining Birds for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/obtaining-birds-for-small-and-backyard-poultry-flocks/)
+
 *Photo: [Bruna Fossile](https://www.pexels.com/@bruna-fossile-183845208) via Pexels*

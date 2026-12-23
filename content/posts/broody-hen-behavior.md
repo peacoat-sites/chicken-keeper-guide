@@ -120,6 +120,12 @@ She'll teach them to eat, to drink, and to be wary of threats. Broody hens will 
 
 Broodiness is one of those chicken behaviors that's equal parts impressive and inconvenient. Handled right, it's one of the most powerful tools a backyard keeper has: free, effective, low-maintenance chick rearing from a hen who's entirely self-motivated. Handled badly, or ignored, it costs you eggs, costs the hen her health, and creates a nest box standoff that affects your whole flock. Know what you're dealing with, decide what you want, and act on it in the first week. The longer you wait, the more entrenched she gets, and Silkies in particular will test your patience in ways that feel deeply personal.
 
+## Further reading
+
+- [Normal Behaviors of Chickens in Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/poultry-behavior/normal-behaviors-of-chickens-in-small-and-backyard-poultry-flocks/)
+- [Selecting a Chicken Breed for Small or Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/selecting-birds-to-get-for-a-small-or-backyard-poultry-flock/selecting-a-chicken-breed-for-small-or-backyard-poultry-flocks/)
+- [Avian Female Reproductive System (Cooperative Extension)](https://poultry.extension.org/articles/poultry-anatomy/avian-reproductive-female/)
+
 ---
 
 *Photo: [Alison Burrell](https://www.pexels.com/@aburrell) via Pexels*

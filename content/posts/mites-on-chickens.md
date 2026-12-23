@@ -102,3 +102,8 @@ This is the part most beginner guides skip, and it matters. Both northern fowl m
 Skin damage from heavy infestations can also become a secondary infection site. If you're seeing open sores or raw skin around the vent, keep it clean and consider applying an antibacterial ointment like plain Vetericyn or similar wound care spray. Watch for signs of infection.
 
 The good news is that mites, as bad as they look, are almost always beatable with prompt action and the right products. The key is catching them early, treating twice, and not assuming one treatment fixed everything. Your birds can't tell you something is wrong until they're really struggling. Regular hands-on inspections are the one thing that lets you catch a problem before it becomes a crisis. Put them on your calendar like you would any other coop maintenance task. Your Barred Rock will thank you.
+
+## Further reading
+
+- [Pest Management Recommendations for Poultry (Penn State Extension)](https://extension.psu.edu/pest-management-recommendations-for-poultry)
+- [External Parasites of Poultry (Cooperative Extension)](https://poultry.extension.org/articles/poultry-health/external-parasites-of-poultry/)

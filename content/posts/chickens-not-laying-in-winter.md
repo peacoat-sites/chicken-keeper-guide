@@ -119,6 +119,12 @@ Winter is the season that separates chicken keepers who understand their birds f
 - [outlet timer like this one](https://amzn.to/3example2)
 - [Farm Innovators Heated Poultry Drinker](https://amzn.to/3example3)
 
+## Further reading
+
+- [Lighting for Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/lighting-for-small-and-backyard-poultry-flocks/)
+- [Feeding Chickens for Egg Production in Small and Backyard Flocks (Cooperative Extension)](https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/feeding-chickens-for-egg-production/)
+- [Caring for chickens in cold weather (University of Minnesota Extension)](https://extension.umn.edu/poultry/caring-chickens-cold-weather)
+
 ---
 
 *Photo: [Kadir Polat](https://www.pexels.com/@kadir-polat-304109907) via Pexels*

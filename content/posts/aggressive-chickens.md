@@ -104,4 +104,10 @@ One point worth stating clearly: if a flock has been aggressive for a long time 
 
 None of this is easy when you're in the middle of it. A rooster who spurred you this morning doesn't feel like a training project. He feels like a problem. But most of these situations are workable if you understand what's driving them. The flock that's calm enough to enjoy is worth the effort of figuring that out.
 
+## Further reading
+
+- [Feather Pecking and Cannibalism in Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/poultry-behavior/feather-pecking-and-cannibalism-in-small-and-backyard-poultry-flocks/)
+- [Normal Behaviors of Chickens in Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/poultry-behavior/normal-behaviors-of-chickens-in-small-and-backyard-poultry-flocks/)
+- [Trimming Spurs on Roosters (Cooperative Extension)](https://poultry.extension.org/articles/poultry-behavior/trimmings-spurs-on-roosters/)
+
 *Photo: [Justiniano Adriano](https://www.pexels.com/@justinianoadriano) via Pexels*

@@ -118,3 +118,8 @@ You don't need to intervene every time a hen pecks another hen. If you do, you'l
 **Check your numbers.** Flocks of four or fewer hens often have more intense pecking order dynamics because there's less social diffusion. Flocks of five or more tend to spread the pressure out.
 
 Understanding the pecking order doesn't make it less frustrating to watch, but it gives you the tools to tell the difference between a flock finding its footing and a flock with a real problem. Most situations are fixable with space, resources, and time. The ones that aren't usually point to a single bird who needs to find a different home, and there's no shame in making that call. Your first job is keeping the whole flock healthy. Sometimes that means making hard decisions. You'll know when you're there.
+
+## Further reading
+
+- [Normal Behaviors of Chickens in Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/poultry-behavior/normal-behaviors-of-chickens-in-small-and-backyard-poultry-flocks/)
+- [Feather Pecking and Cannibalism in Small and Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/poultry-behavior/feather-pecking-and-cannibalism-in-small-and-backyard-poultry-flocks/)

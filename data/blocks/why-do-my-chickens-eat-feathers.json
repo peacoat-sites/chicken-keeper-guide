@@ -1,0 +1,90 @@
+{
+ "decide": {
+  "title": "Find your feather problem",
+  "intro": "Answer a few checks to see which fix to try first.",
+  "start": "open_skin",
+  "nodes": {
+   "open_skin": {
+    "q": "Is any bird bleeding, raw, or acting unwell?",
+    "hint": "Unwell signs: stops eating or drinking, hard crop, weight loss, or sitting apart from the flock.",
+    "options": [
+     {
+      "label": "Yes, bleeding or raw skin",
+      "next": "bleeding_out"
+     },
+     {
+      "label": "Yes, a bird seems unwell",
+      "next": "vet_call"
+     },
+     {
+      "label": "No",
+      "next": "pests_check"
+     }
+    ]
+   },
+   "pests_check": {
+    "q": "Do you see mites or lice after dark?",
+    "hint": "Check the perches, nest box seams, the bird's vent, under the wings, and around the legs.",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "pests_found"
+     },
+     {
+      "label": "No",
+      "next": "feed_check"
+     }
+    ]
+   },
+   "feed_check": {
+    "q": "Do hens eat scratch, treats, or scraps before the layer feed?",
+    "hint": "Check what they actually eat, not just what is in the feeder.",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "cut_treats"
+     },
+     {
+      "label": "No",
+      "next": "space_check"
+     }
+    ]
+   },
+   "bleeding_out": {
+    "tone": "warn",
+    "tag": "Separate now",
+    "title": "Separate the injured bird",
+    "text": "Blood draws pecking, so separate her now. Keep her in a separate pen until the skin has closed and the feathers are growing back.",
+    "cost": ""
+   },
+   "vet_call": {
+    "tone": "stop",
+    "tag": "Call a pro",
+    "title": "Call a vet",
+    "text": "Call a vet or poultry specialist if a bird stops eating or drinking, has a hard crop, or is losing weight.",
+    "cost": ""
+   },
+   "pests_found": {
+    "tone": "warn",
+    "tag": "Treat birds and coop",
+    "title": "Treat mites or lice",
+    "text": "Read the product label and follow the dosing instructions exactly. Treat the coop as well as the birds, since mites reinfest from the environment.",
+    "cost": ""
+   },
+   "cut_treats": {
+    "tone": "ok",
+    "tag": "Feed check first",
+    "title": "Fix the feed",
+    "text": "Make a complete layer ration the bulk of the diet and cut scratch and treats to a small share. Stop scratch and treats for two weeks, keep a bowl full, and watch for less pecking.",
+    "cost": ""
+   },
+   "space_check": {
+    "tone": "warn",
+    "tag": "Coop and flock",
+    "title": "Review space and enrichment",
+    "text": "Count your birds against your space, aiming for roughly 4 square feet per bird inside the coop. Add a dust bath and something to peck at, and remove the bully if you can identify her.",
+    "cost": ""
+   }
+  }
+ }
+}

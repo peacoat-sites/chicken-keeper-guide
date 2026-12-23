@@ -33,7 +33,7 @@ There are two categories here that often get lumped together. True bantams have 
 
 The size difference is more dramatic than most people picture. A typical large fowl hen might weigh 6-7 lbs. A Serama hen can weigh as little as 6 ounces. That's not a typo. You're talking about a bird small enough to sit in your palm.
 
-Why does this matter practically? Feed costs, coop space requirements, egg size, and predator vulnerability all change substantially. A bantam eats roughly a third to half what a standard hen eats. That sounds great until you realize a hawk doesn't care how cute your Silkie is.
+Why does this matter practically? Feed costs, coop space requirements, egg size, and predator vulnerability all change substantially. A bantam eats noticeably less than a standard hen. That sounds great until you realize a hawk doesn't care how cute your Silkie is.
 
 ## The Breeds Worth Knowing
 

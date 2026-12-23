@@ -88,7 +88,7 @@ The math only works if the eggs are valued at premium price and the flock perfor
 
 ## Where You Can Save (And Where You Shouldn't)
 
-Skimping on coop construction and predator protection is the most expensive mistake in this hobby. Many keepers end up rebuilding or significantly upgrading their first coops. Every single one says the same thing: they wish they'd just done it right the first time. Do not use chicken wire. Do not use a coop with a pull-ring latch (raccoons open them). Do not skip the apron wire. A $200 predator-proofing investment prevents a $0 flock.
+Skimping on coop construction and predator protection is the most expensive mistake in this hobby. Many keepers end up rebuilding or significantly upgrading their first coops, and often wish they had done it right the first time. Do not use chicken wire. Do not use a coop with a pull-ring latch (raccoons open them). Do not skip the apron wire. A $200 predator-proofing investment prevents a $0 flock.
 
 Feed quality matters, but the difference between a $22 bag of Purina Layena and the cheapest bulk layer pellet at your co-op isn't going to be dramatic. What matters more is freshness and whether the feed has been stored properly. Old, moldy feed is a health problem.
 

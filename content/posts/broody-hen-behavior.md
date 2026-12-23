@@ -52,7 +52,7 @@ She'll leave the nest once a day, usually late morning, for what's known as a br
 
 Here's where people get surprised. If you have Leghorns, you might go years without seeing a broody hen. If you have Silkies, you're running a maternity ward.
 
-**Highly broody breeds:** Silkie, Cochin, Buff Orpington, Brahma, Sussex (Light Sussex especially), Australorp, and most bantams. My Buff Orpingtons go broody two or three times a season. My one Silkie hen spent more time broody than not during her first two years.
+**Highly broody breeds:** Silkie, Cochin, Buff Orpington, Brahma, Sussex (Light Sussex especially), Australorp, and most bantams.
 
 **Moderate broodiness:** Plymouth Rock, Wyandotte, Easter Egger, Marans. You'll see it occasionally, not constantly.
 
@@ -64,7 +64,7 @@ Knowing your breed matters because it changes everything. A Silkie going broody 
 
 Here's what the "aww, she wants babies" framing glosses over.
 
-A broody hen can lose 20 to 35 percent of her body weight over three weeks. She's barely eating, barely drinking, burning energy keeping eggs at incubation temperature around the clock. A hen who went into broodiness looking healthy comes out visibly depleted: pale comb, dull feathers, muscle condition that takes weeks to rebuild.
+A broody hen can lose a significant amount of body weight over a few weeks. She's barely eating, barely drinking, burning energy keeping eggs at incubation temperature around the clock. A hen who went into broodiness looking healthy comes out visibly depleted: pale comb, dull feathers, muscle condition that takes weeks to rebuild.
 
 She's also immunocompromised during this period and vulnerable to lice and mites, which thrive in the warm, still environment under a sitting hen. A hen this focused on the nest won't react to an infestation, so don't wait for signs. Check under her wings and around the vent regularly if you're letting her sit. Look for crawling specks, clusters of eggs at the base of feathers, and scabby or reddened skin, and treat her before she goes back to the flock.
 

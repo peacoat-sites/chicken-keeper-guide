@@ -41,7 +41,7 @@ For eggs? No. Full stop. A rooster contributes nothing to your egg production.
 
 For a self-sustaining breeding flock, yes. For fertilized eggs if you want to hatch chicks, yes. For genuine flock protection, the answer gets messier: a good rooster absolutely improves predator awareness and will sometimes physically intervene, but don't kid yourself into thinking a 7-pound rooster is going to stop a determined raccoon at midnight. He can't lock the coop. That's still your job.
 
-Where a rooster actually earns his keep is aerial predator response. Roosters watch the sky differently than hens do. Mine has broken up foraging sessions with a specific alarm call that sends the whole flock under the coop within seconds, usually because there's actually something overhead. That counts for something.
+Where a rooster actually earns his keep is aerial predator response. Roosters watch the sky differently than hens do. Many roosters give a specific alarm call that sends the whole flock under cover within seconds, usually because there is actually something overhead. That counts for something.
 
 There's also a flock cohesion angle. A rooster breaks up hen squabbles, calls hens to food, and provides an organizing function that reduces low-grade stress in the group. Whether that translates to measurably better laying is doubtful. But the behavioral shift is real and can be seen.
 

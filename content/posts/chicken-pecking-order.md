@@ -87,7 +87,7 @@ Here's a method that works:
 
 5. **Watch closely for the first week.** Some chasing and pecking is normal. You're watching for sustained attacks, blood, or a bird that's being completely excluded from food and water.
 
-6. **Never introduce a single bird.** A lone new chicken absorbs 100% of the flock's aggression. Always introduce at least two birds together so they have each other for backup.
+6. **Never introduce a single bird.** A lone new chicken can take the brunt of the flock's aggression. Always introduce at least two birds together so they have each other for backup.
 
 ## Breed Temperament and Rooster Dynamics
 

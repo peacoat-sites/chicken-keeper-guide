@@ -29,9 +29,7 @@ Buying chicks from a local feed store is one of the fastest ways to get started 
 
 Feed stores typically receive chicks in late February through May, depending on your region. Some stores take special orders through their hatchery supplier (Hoover's and Privett are two of the most common), which means you can sometimes request specific breeds weeks in advance. Most stores can't sex bantams reliably, and straight-run chicks are the norm for specialty breeds, so plan your numbers accordingly.
 
-
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Feed store chicks usually arrive February through May; call ahead to confirm delivery days.</li><li style="margin:5px 0">Most stores source from regional hatcheries like Hoover's or Privett, ask which one to know what breed guarantees apply.</li><li style="margin:5px 0">Sexed pullets cost roughly $4-$8 each; straight-run chicks run $2-$5; expect sexing error rates of around 5-10% even from commercial hatcheries.</li><li style="margin:5px 0">You can often special-order specific breeds 4-6 weeks before the spring rush.</li><li style="margin:5px 0">Inspect every chick before purchase: pasty butt, lethargy, and labored breathing are reasons to skip that bin.</li></ul></div>
-
 
 ## What You're Actually Getting (and From Where)
 
@@ -81,8 +79,6 @@ If the store has Australorps in the bin, buy them. They're consistent layers, ca
 
 Don't walk into a feed store in late April expecting a full selection. The best breeds sell out fast, often within hours of a delivery truck. Call the store, find out what day their chicks arrive, and get there that morning. Delivery days vary by store and region, so call ahead to confirm.
 
-**Example:** A store orders 150 chicks weekly from mid-March through late April. Buff Orpingtons and Easter Eggers often sell out by noon on delivery day. If you arrive Thursday, you're picking from whatever's left, which is usually production layers and straight-run birds nobody wanted. Getting there at opening on delivery day gives you first pick of breed and quality.
-
 Special orders solve this problem but require lead time. If you know what you want, ask the store about their hatchery schedule in January or February, and place your order then. You'll typically need to put down a small deposit.
 
 ## Sources
@@ -94,6 +90,5 @@ Special orders solve this problem but require lead time. If you know what you wa
 - [Penn State Extension](https://extension.psu.edu/): Extension guides on poultry and flock management
 
 ---
-
 
 *Photo: [Erwin Bosman](https://www.pexels.com/@erwin-bosman-118283) via Pexels*

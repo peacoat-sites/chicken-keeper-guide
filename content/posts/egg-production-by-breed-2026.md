@@ -23,7 +23,7 @@ This guide breaks down egg production by breed using USDA data, so you can match
 
 ## Peak Production Years
 
-Most hens peak in year 1-2. After year 2-3, production declines ~8-10% annually. By year 5, most are producing 50-60% of their peak.
+Most hens peak in year 1-2. After that, production tends to decline each year. By year 5, many hens lay noticeably fewer eggs than they did at their peak.
 
 **Strategy:** If you want consistent eggs, plan to replace 1/3 of your flock every 2-3 years. Or keep [older hens for brooding](/broody-hen-behavior/)/dual-purpose meat.
 

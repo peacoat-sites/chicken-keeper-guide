@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-You buy six pullets from a local farm. They're healthy, active, eating well. Three months later, one of them can't stand up. Her legs are splayed, she's losing weight, and her eye looks gray and misshapen. You call the farm. They say it's probably "just a vitamin deficiency." It isn't. It's Marek's disease, and by the time that first bird goes down, the virus has likely been circulating through your flock for weeks.
+Marek's disease often shows up in a flock as a bird that can't stand, has splayed legs, loses weight, or has a gray, misshapen eye. These signs are easy to mistake for a vitamin deficiency, and by the time one bird is visibly sick, the virus has often been spreading through the flock for some time.
 
 Marek's disease is one of the most misunderstood, misdiagnosed, and under-discussed diseases in backyard chicken keeping. Most people hear about it once, assume the vaccine handles everything, and move on. That assumption gets birds killed.
 

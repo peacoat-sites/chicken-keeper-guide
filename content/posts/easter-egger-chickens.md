@@ -39,7 +39,7 @@ The genetics work like this: the *Oocyan* gene, when paired with the gene for br
 
 Easter Eggers are known for being friendly and curious. They tend to be bold without being aggressive, inquisitive without being flighty, and integrate into mixed flocks well.
 
-They tend to sit somewhere in the middle of the pecking order. Rarely the bully, rarely the bottom. My current flock includes two Easter Eggers living alongside Rhode Island Reds, Barred Rocks, and a bossy Silver Laced Wyandotte named Margaret, and the Easter Eggers hold their own without causing drama.
+They tend to sit somewhere in the middle of the pecking order. Rarely the bully, rarely the bottom. In a mixed flock, they usually hold their own without causing drama.
 
 Where they really shine is with people. Many Easter Eggers become tame with even modest handling as chicks, and many will follow you around the yard hoping for treats. If you have kids, or if you're building a flock that doubles as something you actually want to enjoy, Easter Eggers fit the bill naturally.
 
@@ -56,7 +56,7 @@ One honest caveat: they can be louder than you'd expect for their size. Not Legh
 
 Here's where Easter Eggers earn their keep. A healthy Easter Egger pullet will typically start laying at 20 to 24 weeks, sometimes a bit later. Once they're in full production, expect roughly 200 to 280 eggs per year depending on the individual bird, feed quality, and lighting conditions. That puts them in the same tier as Australorps and Plymouth Rocks, which is impressive for a bird most people choose for novelty.
 
-Egg size runs medium to large. The color is a surprise until that first lay. Assume you'll get something in the blue-green spectrum and count it a pleasant surprise if you get a true sky blue or deeply olive egg. About 60 to 70% of Easter Eggers lay some shade of blue or green. A small percentage lay pink-tinted or cream eggs because the *Oocyan* gene didn't express strongly enough.
+Egg size runs medium to large. The color is a surprise until that first lay. Assume you'll get something in the blue-green spectrum and count it a pleasant surprise if you get a true sky blue or deeply olive egg. Some hens lay pink-tinted or cream eggs instead.
 
 Here's something that throws people: each hen will lay only one color for her entire laying life. The color doesn't shift season to season. Intensity might fade slightly in older birds, but you won't get a hen who lays blue eggs in spring and green eggs in fall. What you will get is a basket full of color variety if you keep multiple Easter Eggers, since each bird is genetically different.
 

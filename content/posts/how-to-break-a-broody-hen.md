@@ -108,7 +108,7 @@ Here's what actually works. The most effective method is the broody breaker cage
 
 Whether you're breaking a broody or letting her sit, her health needs attention.
 
-A hen who sits for more than a week can lose 20 percent of her body weight. When you do break her, offer high-protein feed to help her recover. Flock raiser (typically 20 percent protein) or adding mealworms as a supplement can help her bounce back faster than standard layer pellets alone. [Dried mealworms](https://www.amazon.com/s?k=dried+mealworms+for+chickens) are a quick, practical way to do this and most hens treat them like candy.
+A hen who sits for a long stretch can lose a good deal of body weight. When you do break her, offer high-protein feed to help her recover. Flock raiser (typically 20 percent protein) or adding mealworms as a supplement can help her bounce back faster than standard layer pellets alone. [Dried mealworms](https://www.amazon.com/s?k=dried+mealworms+for+chickens) are a quick, practical way to do this and most hens treat them like candy.
 
 Check her for mites and lice before returning her to the flock. Broody hens that haven't been dust bathing are particularly vulnerable, and a hen sitting in a warm nest box is an ideal host for northern fowl mites. Part the feathers around her vent and at the base of her neck. If you see small moving specks or the waxy residue of lice eggs around the feather shafts, treat before reintegration. [Poultry dust](https://www.amazon.com/s?k=poultry+dust+mites) or a permethrin-based spray applied correctly handles most external parasite loads quickly.
 

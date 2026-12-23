@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-It's February, 7 degrees outside, and you're trudging through a foot of snow to check on your flock. You get to the coop, slide open the door, and find your Leghorns huddled in a miserable pile, barely eating, and one has a blackened frostbitten comb. Meanwhile, your neighbor three doors down is out there with her Black Australorps and Rhode Island Reds, collecting eggs like it's a mild October morning. That's not luck. That's breed selection. If you're tired of nursing frost-damaged birds through every winter, or you're just starting out and want to get this right from day one, choosing cold hardy breeds is one of the most important decisions you'll make as a backyard keeper.
+Two flocks in the same winter can look very different. Some breeds shrug off subzero nights, while others huddle, eat less and develop frostbitten combs. A good share of that difference comes down to breed selection. If you're tired of nursing frost-damaged birds through every winter, or you're just starting out and want to get this right from day one, choosing cold hardy breeds is one of the most important decisions you'll make as a backyard keeper.
 
 ## What Actually Makes a Chicken Cold Hardy
 

@@ -43,7 +43,7 @@ Feathers are approximately 85% protein. Growing a full coat of new feathers is a
 
 Here's what this means practically: if you're keeping chickens partly for food production, you need to plan around molting. A flock of 8 hens might go from producing 5 to 6 eggs per day down to 0 to 2 eggs per day for 6 to 10 weeks. That's real. And it happens right as days are getting shorter, which adds another layer of production suppression even after the molt finishes, unless you're using [supplemental lighting](/adding-light-for-winter-egg-production/).
 
-The research here is mixed on whether adding artificial light during molt helps or hurts. Some sources say keeping the light cycle stable prevents the molt trigger from firing as strongly. Others suggest that trying to suppress a molt entirely with artificial light causes stress and can shorten a hen's overall laying career. My approach has been to let the molt happen naturally in fall and use supplemental lighting starting in late October to stabilize the winter photoperiod at around 14 to 16 hours of light per day, which helps with post-molt recovery laying.
+The research on whether adding artificial light during molt helps or hurts is mixed. Some keepers hold the light cycle steady so the molt trigger fires less strongly, while others argue that suppressing a molt with light causes stress and can shorten a hen's laying life. Many keepers let the molt happen naturally in fall and add supplemental lighting later, often starting in late October, to stabilize the winter day length at around 14 to 16 hours of light, which can help post-molt recovery laying.
 
 ## How to Feed Molting Hens (This Is Where Most People Get It Wrong)
 
@@ -108,7 +108,7 @@ This timeline assumes a flock of standard laying breeds in a climate with real s
 
 ## Setting Realistic Expectations for Post-Molt Production
 
-Here's something hatchery websites don't tell you clearly: a hen's laying capacity decreases with each molt. First-year pullets lay the most eggs they'll ever lay. After the first molt, production drops by roughly 15 to 20%. After the second molt, it drops again. By year three or four, you're looking at some heritage breeds producing 40 to 60% of their first-year peak.
+Here's something hatchery websites don't tell you clearly: a hen's laying capacity decreases with each molt. First-year pullets usually lay the most eggs they'll ever lay. After the first molt, production typically drops, and it often drops again after each later molt. Older hens of many heritage breeds produce well below their first-year peak.
 
 This is why commercial egg operations cull hens after 12 to 18 months. It's also why your decision about whether to keep aging hens is a real one with real tradeoffs.
 

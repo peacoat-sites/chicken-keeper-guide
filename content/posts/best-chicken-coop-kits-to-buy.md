@@ -48,7 +48,7 @@ Specific coops listed below come with the honest bird count, not the marketing n
 
 ## The Coops Worth Buying
 
-**Pets Imperial Clarence** is the coop most often recommended for people starting with 2-4 birds. It runs around $350-$400 on Amazon and it's better made than most kits in that price range. The wood is thicker, the slide-out cleaning tray actually slides without jamming, and the hardware cloth (not chicken wire, which a fox can tear) is decent gauge. It's marketed for 5-6 birds. A better fit is 3 birds, or 4 with a large attached run. Assembly takes about two hours with one other person.
+**Pets Imperial Clarence** is often recommended for people starting with 2-4 birds. It runs around $350-$400 on Amazon and it's better made than most kits in that price range. The wood is thicker, the slide-out cleaning tray is designed to slide without jamming, and the hardware cloth (not chicken wire, which a fox can tear) is decent gauge. It's marketed for 5-6 birds. A better fit is 3 birds, or 4 with a large attached run. Assembly is typically a two-person job.
 
 The **OverEZ Large Chicken Coop** is a serious starter coop. Retails around $700-$800 and it's designed for up to 15 birds, though 8-10 is realistic with good run access. Cedar wood matters for longevity and pest resistance. It comes with a freestanding design that's tall enough to walk partway into, which is helpful on cleaning days. Assembly is a half-day project. [You can check current pricing on Amazon here.](https://www.amazon.com/s?k=OverEZ+Large+Chicken+Coop&tag=contentportfo-20)
 

@@ -84,7 +84,7 @@ A simple incandescent or LED bulb on a timer is all you need. You don't need a s
 4. Aim for 1 watt of light per square foot of coop space, or roughly one standard 9-watt LED bulb per 100 square feet. The coop doesn't need to be daylight-bright. It just needs to be bright enough to read a newspaper.
 5. Don't make sudden changes. If your hens have been in short days for a while, increase light gradually over a week or two rather than flipping from 9 hours to 14 hours overnight. Abrupt changes can trigger a stress molt.
 
-A reliable [outlet timer like this one](https://amzn.to/3example2) *(affiliate link)* costs about $12 and will pay for itself in eggs within two weeks.
+A reliable [outlet timer like this one](https://amzn.to/3example2) *(affiliate link)* costs about $12.
 
 **One honest caveat:** Pushing hens through their natural winter rest cycle uses up their lifetime laying potential faster. Hens are born with a fixed number of egg follicles, roughly 2,000 in a production breed. Running artificial light year-round means those follicles get used on a shorter timeline. If you're keeping hens as long-term flock members rather than rotating them out at peak production age, giving them a winter break every year or two isn't the worst idea.
 

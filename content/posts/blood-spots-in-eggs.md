@@ -49,7 +49,7 @@ Commercial producers candle every egg on a conveyor using a bright light that re
 
 Backyard flocks don't get candled. You're seeing the full, unfiltered output of your hens, which means you'll encounter blood spots more often than you're used to if you switched from store-bought. This isn't a flock health crisis. It's just the reality of small-scale production.
 
-**Example:** A flock of eight Rhode Island Reds in year two of laying might produce one or two blood-spotted eggs per week. That's not unusual, and it doesn't warrant a vet call or feed change on its own. If you're suddenly seeing spots in four or five eggs daily across a mixed flock, then it's worth looking at feed freshness and vitamin content.
+**Example:** Suppose a mixed flock suddenly produces blood spots in several eggs a day rather than an occasional one. That pattern is worth checking for feed freshness and vitamin content.
 
 ## What to Check (And When to Actually Worry)
 

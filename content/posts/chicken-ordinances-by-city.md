@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
-You've found the perfect property. Decent yard, good sun exposure on the south side, neighbors far enough away that a rooster wouldn't be a diplomatic incident. You order six Rhode Island Red pullets, spend a weekend building a solid 4x8 coop, and then three weeks later a city code enforcement officer is standing at your gate. Turns out your municipality allows four hens maximum, no roosters, and your coop has to sit at least 25 feet from any residential structure. You're currently at 12 feet. This scenario plays out constantly. Almost always 100% preventable.
+For example, suppose a keeper buys a few hens and builds a coop before checking local rules, then learns that the city caps the number of hens, bans roosters, and requires the coop to sit a set distance from neighboring homes. Reviewing the local ordinance before buying birds or building anything can prevent this kind of problem.
 
 ## Why Chicken Ordinances Are Such a Mess
 

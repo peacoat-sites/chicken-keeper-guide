@@ -61,7 +61,7 @@ Speckled Sussex hens are underrated in the egg department. They'll give you 200 
 
 **Australorp**
 
-The Australorp holds the world record for egg laying: one hen laid 364 eggs in 365 days in an Australian trial in the 1920s. Modern Australorps won't hit that, but 250 to 300 eggs annually is realistic. They're big, calm, cold-hardy birds with glossy black feathers that shine green in sunlight. They're gentle, adaptable, and reliable, which makes them a good fit for both beginners and experienced keepers.
+The Australorp holds the world record for egg laying: one hen laid 364 eggs in 365 days in an Australian trial in the 1920s. Modern Australorps won't hit that, but they still lay well and are reliable layers. They're big, calm, cold-hardy birds with glossy black feathers that shine green in sunlight. They're gentle, adaptable, and reliable, which makes them a good fit for both beginners and experienced keepers.
 
 ## Side-by-Side Breed Comparison
 

@@ -84,7 +84,7 @@ You can pick the most cold hardy breed on earth and still have problems if your 
 
 **Supplemental lighting, not heat.** For most cold-hardy breeds, supplemental heating is unnecessary and can actually backfire (birds can't acclimate, and a heat lamp failure on a zero-degree night is more dangerous than no lamp at all). A 40-watt light bulb on a timer to extend "daylight" to 14 to 16 hours per day does far more for winter production than a heat lamp. If you feel you absolutely need heat, use a flat panel radiant heater rated for coops rather than a fire-risk heat lamp.
 
-For supplies, good-quality nesting pads and proper waterers make a real difference in winter management. [Nesting box pads like these](https://amzn.to/3example1) keep eggs cleaner and reduce breakage in cold weather when birds crowd together. A [heated poultry waterer](https://amzn.to/3example2) is one of the best purchases you'll make for a northern flock. *(Note: this site may earn a commission on purchases made through links.)*
+For supplies, good-quality nesting pads and proper waterers make a real difference in winter management. Nesting box pads keep eggs cleaner and reduce breakage in cold weather when birds crowd together. A heated poultry waterer is one of the best purchases you'll make for a northern flock.
 
 ## Feeding Cold Hardy Breeds Through Winter
 
@@ -97,11 +97,6 @@ Don't drop your protein. A lot of keepers switch entirely to scratch in winter a
 Water management is critical and underestimated. Chickens won't eat well if they can't drink, period. A bird that's dehydrated from frozen water sources will tank its own production and health fast. A heated base for metal waterers, or a purpose-built heated waterer, solves this. Check water at least twice daily when temps are below freezing.
 
 Breed selection is one of those decisions that pays dividends for years if you get it right, or costs you headaches every single winter if you don't. A well-chosen flock of Wyandottes, Buckeyes, or Barred Rocks, kept in a properly ventilated coop with good winter nutrition, will surprise you with how little drama they create even in serious cold. That's the kind of flock that makes you actually enjoy the February morning coop check instead of dreading it.
-
-## Sources
-
-- [Nesting box pads like these](https://amzn.to/3example1)
-- [heated poultry waterer](https://amzn.to/3example2)
 
 ## Further reading
 

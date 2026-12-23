@@ -43,7 +43,7 @@ If your hens are between 12 and 18 months old and you're seeing feather loss alo
 
 The molt timing and the light reduction often hit simultaneously. You're dealing with two separate production stops layered on top of each other. A hen who starts her first molt in September may not lay again until late January or February, especially without supplemental light.
 
-You can support hens through molt by bumping up their protein intake. Switch temporarily to a 20% protein feed or add a high-protein supplement like [Black Soldier Fly Grubs](https://amzn.to/3example1) *(affiliate link)* a few times a week. Feathers are roughly 85% protein. Feeding a standard 16% layer pellet during molt is the nutritional equivalent of trying to rebuild a house while on a calorie deficit.
+You can support hens through molt by bumping up their protein intake. Switch temporarily to a 20% protein feed or add a high-protein supplement like black soldier fly grubs a few times a week. Feathers are roughly 85% protein. Feeding a standard 16% layer pellet during molt is the nutritional equivalent of trying to rebuild a house while on a calorie deficit.
 
 Don't handle molting hens more than necessary. The pin feathers coming in are actively blood-fed and painful to the touch. Checking molting hens over too frequently can stress them badly.
 
@@ -84,7 +84,7 @@ A simple incandescent or LED bulb on a timer is all you need. You don't need a s
 4. Aim for 1 watt of light per square foot of coop space, or roughly one standard 9-watt LED bulb per 100 square feet. The coop doesn't need to be daylight-bright. It just needs to be bright enough to read a newspaper.
 5. Don't make sudden changes. If your hens have been in short days for a while, increase light gradually over a week or two rather than flipping from 9 hours to 14 hours overnight. Abrupt changes can trigger a stress molt.
 
-A reliable [outlet timer like this one](https://amzn.to/3example2) *(affiliate link)* costs about $12.
+A reliable outlet timer costs about $12.
 
 **One honest caveat:** Pushing hens through their natural winter rest cycle uses up their lifetime laying potential faster. Hens are born with a fixed number of egg follicles, roughly 2,000 in a production breed. Running artificial light year-round means those follicles get used on a shorter timeline. If you're keeping hens as long-term flock members rather than rotating them out at peak production age, giving them a winter break every year or two isn't the worst idea.
 
@@ -92,7 +92,7 @@ A reliable [outlet timer like this one](https://amzn.to/3example2) *(affiliate l
 
 Water is the biggest one. A hen's body is about 75% water and an egg is about 74% water. If your waterer is freezing overnight and thawing slowly in the morning, your hens may have reduced access for 6 to 8 hours a day. That alone will tank production significantly. A frozen nipple waterer can eliminate egg production even when other management practices like supplemental light and increased protein are correct.
 
-Fix it with a heated base like the [Farm Innovators Heated Poultry Drinker](https://amzn.to/3example3) *(affiliate link)* or use a submersible de-icer in a metal waterer. Non-negotiable if nighttime temps drop below 28°F regularly.
+Fix it with a heated base like the Farm Innovators Heated Poultry Drinker or use a submersible de-icer in a metal waterer. Non-negotiable if nighttime temps drop below 28°F regularly.
 
 On the feed side, layer pellets alone are adequate for basic maintenance, but winter production demands more. Layer feed is formulated at 16% protein, which covers maintenance but doesn't leave a big surplus for egg building. Adding a protein supplement or switching to 18% to 20% grower/all-flock feed in winter gives hens a better nutritional base. If you switch away from layer pellets, add oyster shell free-choice in a separate dish to maintain calcium.
 
@@ -112,12 +112,6 @@ Scratch grain is fine as a winter treat and does generate some metabolic heat as
 There's no universally right answer here. The choice usually comes down to whether you're keeping chickens primarily for production or primarily because you love your birds and the eggs are a bonus. A quick test: if you would be upset about buying eggs for two or three months, use supplemental light. If you would rather keep your hens laying well into their later years, let them rest. You can also split the difference by lighting the coop one winter and skipping it the next.
 
 Winter is the season that separates chicken keepers who understand their birds from keepers who are constantly frustrated by them. Once you understand that the light cycle, the molt, the protein requirement, and water access are all working together (or against you), the solutions stop feeling random. Fix the water. Support the molt with protein. Add 14 hours of light if you want eggs now. Accept that some breeds just weren't built to push through February. Your birds aren't broken. They're doing exactly what chickens do.
-
-## Sources
-
-- [Black Soldier Fly Grubs](https://amzn.to/3example1)
-- [outlet timer like this one](https://amzn.to/3example2)
-- [Farm Innovators Heated Poultry Drinker](https://amzn.to/3example3)
 
 ## Further reading
 

@@ -70,7 +70,7 @@ Raising Easter Egger chicks isn't complicated, but getting the first few weeks r
 Hatchery Easter Eggers work fine for most backyard purposes. My Favs Farm, Cackle Hatchery, and Meyer Hatchery all offer them at reasonable prices. If you want more predictable egg color, some small breeders specifically select for heavy blue-egg gene expression.
 
 **Step 2: Set up your brooder before chicks arrive.**
-Aim for 95°F in the first week, dropping 5°F per week until you hit ambient temperature. A 250-watt heat lamp works, but a radiant heat plate like the [Brinsea EcoGlow](https://amzn.to/3EcoGlow) (affiliate link) is safer and easier to regulate. You'll need at least 0.5 square feet of brooder space per chick for the first two weeks.
+Aim for 95°F in the first week, dropping 5°F per week until you hit ambient temperature. A 250-watt heat lamp works, but a radiant heat plate like the Brinsea EcoGlow is safer and easier to regulate. You'll need at least 0.5 square feet of brooder space per chick for the first two weeks.
 
 **Step 3: Use a quality chick starter.**
 Feed 20 to 22% protein chick starter for the first 16 to 18 weeks. Don't switch to layer feed before 18 weeks. The calcium in layer feed can stress developing kidneys in young birds. Any complete starter or flock raiser feed works, such as Purina Flock Raiser, as long as you keep it in front of the chicks at all times.
@@ -82,7 +82,7 @@ Pick them up, talk to them, let them sit in your hands. Easter Eggers respond we
 By 6 to 8 weeks, fully feathered chicks can go outside in mild weather. Introduce them to the main flock slowly, ideally with a see-through divider in the coop for 1 to 2 weeks before full integration. Easter Eggers usually adjust well, but smaller pullets still need protection from established adults.
 
 **Step 6: Watch for the first egg.**
-Combs and wattles redden noticeably in the weeks before laying. Your pullet will start investigating nesting boxes. Place a ceramic or wooden egg in the box to encourage the right spot. A quality nesting box pad like [RentACoop Nesting Box Pads](https://amzn.to/RentACoopPad) (affiliate link) keeps eggs clean and gives hens a comfortable surface.
+Combs and wattles redden noticeably in the weeks before laying. Your pullet will start investigating nesting boxes. Place a ceramic or wooden egg in the box to encourage the right spot. A quality nesting box pad like RentACoop Nesting Box Pads keeps eggs clean and gives hens a comfortable surface.
 
 ## Health Considerations and Common Issues
 
@@ -90,7 +90,7 @@ Easter Eggers are generally hardy birds. Because they're hybrids with a wide gen
 
 **Respiratory illness** is the most common issue in backyard flocks generally. Keep coops well-ventilated but draft-free. Ammonia buildup from wet bedding is a major respiratory irritant. Use the deep litter method or clean frequently, especially in wet seasons.
 
-**External parasites:** Particularly mites and lice, affect Easter Eggers like any other chicken. Check under wings and around the vent area monthly. Keep food-grade diatomaceous earth in dust bath areas as a preventive measure. Some keepers also stock [Vet-Rx Poultry Remedy](https://amzn.to/VetRxPoultry) (affiliate link) for respiratory support.
+**External parasites:** Particularly mites and lice, affect Easter Eggers like any other chicken. Check under wings and around the vent area monthly. Keep food-grade diatomaceous earth in dust bath areas as a preventive measure. Some keepers also stock Vet-Rx Poultry Remedy for respiratory support.
 
 **Egg-laying issues** are worth watching in high-production periods. Egg binding can affect any layer. If a hen is straining, sitting puffed up, or hasn't laid in more than 48 hours, a warm 20-minute soak can help. Keep a poultry-specific calcium supplement on hand, especially for older hens.
 
@@ -113,12 +113,6 @@ One thing specific to Easter Eggers: because they carry Araucana heritage, a sma
 The practical takeaway: if you want colorful eggs, a friendly bird, and an affordable price, Easter Eggers win. If you want to show birds or breed toward a standard, you need a true Ameraucana or Araucana from a certified breeder.
 
 Easter Eggers won't win any poultry show ribbons, and they'll never be perfectly predictable. But they are an easy bird to recommend to someone building their first backyard flock. The colored eggs are fun, the personalities are good, and the resilience is real. Give them decent feed, a clean coop, and a little daily attention, and they'll give you eggs and entertainment in equal measure for years.
-
-## Sources
-
-- [Brinsea EcoGlow](https://amzn.to/3EcoGlow)
-- [RentACoop Nesting Box Pads](https://amzn.to/RentACoopPad)
-- [Vet-Rx Poultry Remedy](https://amzn.to/VetRxPoultry)
 
 ## Further reading
 

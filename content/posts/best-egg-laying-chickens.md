@@ -18,7 +18,7 @@ faqs:
  - q: "Why did my hens suddenly stop laying?"
    a: "The most common causes are shorter daylight hours in fall and winter, the annual molt, a health issue like mites or worms, stress from a predator visit or new flock members, nutritional gaps (especially protein), or simply age. Walk through this checklist before assuming something is seriously wrong. Most sudden production drops have a straightforward fix once you identify the cause."
  - q: "What's the difference between brown and white eggs nutritionally?"
-   a: "Nutritionally, nothing significant. The shell color is determined by the breed, not the diet or quality of the egg. A brown egg from a stressed, grain-fed hen in a cramped coop is nutritionally inferior to a white egg from a well-fed hen with pasture access. What matters is how the hen is raised and fed, not what color shell she produces. The bottom line is that the best egg-laying chicken is the one that fits your specific setup, climate, and goals. Don't let the perfect be the enemy of the good. A backyard flock of Rhode Island Reds, Australorps, and a couple of Barred Rocks will keep most f"
+   a: "Nutritionally, nothing significant. The shell color is determined by the breed, not the diet or quality of the egg. A brown egg from a stressed, grain-fed hen in a cramped coop is nutritionally inferior to a white egg from a well-fed hen with pasture access. What matters is how the hen is raised and fed, not what color shell she produces. The bottom line is that the best egg-laying chicken is the one that fits your specific setup, climate, and goals. Don't let the perfect be the enemy of the good."
 author: "Chicken Keeper Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"

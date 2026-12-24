@@ -2,7 +2,7 @@
 title: "Why Easter Egger Chickens Lay Colored Eggs"
 date: 2026-05-29T19:14:48.905316+00:00
 draft: false
-description: "Discover everything about Easter Egger chickens, from their colorful egg varieties and friendly temperament to care tips, feeding needs, and why they make great"
+description: "Discover everything about Easter Egger chickens, from their colorful egg varieties and friendly temperament to care tips and feeding needs."
 image: "/img/heroes/38018637.jpg"
 categories: ["breeds"]
 tags: ["egg color", "chicken breeds"]

@@ -2,7 +2,7 @@
 title: "Why Orpington Chickens Win Over Backyard Flocks"
 date: 2026-05-23T21:54:38.700979+00:00
 draft: false
-description: "Discover the friendly and docile Orpington chicken breed. Learn about their history, temperament, egg production, and why they make perfect backyard flock addit"
+description: "Discover the friendly and docile Orpington chicken breed. Learn about their history, temperament, and why they make excellent backyard flock additions."
 image: "/img/heroes/36025495.jpg"
 categories: ["breeds"]
 tags: ["chicken breeds", "chicken behavior"]

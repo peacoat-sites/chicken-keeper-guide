@@ -2,7 +2,7 @@
 title: "Best Cold Hardy Chicken Breeds for Winter Coops"
 date: 2026-05-22T08:08:39.929857+00:00
 draft: false
-description: "Discover the best cold hardy chicken breeds that thrive in winter weather. Learn which breeds handle freezing temps best for a healthy, productive backyard floc"
+description: "Discover the best cold hardy chicken breeds that thrive in winter weather."
 image: "/img/heroes/21482856.jpg"
 categories: ["breeds"]
 tags: ["chicken breeds", "winter care"]

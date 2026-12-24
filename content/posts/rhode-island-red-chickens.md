@@ -2,7 +2,7 @@
 title: "Rhode Island Reds: The Backyard Chicken Breed That Lays Year-Round"
 date: 2026-05-26T22:04:09.125718+00:00
 draft: false
-description: "Discover everything about Rhode Island Red chickens, from their hardy nature and egg-laying ability to care tips, history, and why they make ideal backyard bird"
+description: "Discover everything about Rhode Island Red chickens, from their hardy nature and egg-laying ability to care tips and history."
 image: "/img/heroes/5371180.jpg"
 categories: ["breeds"]
 tags: ["chicken breeds", "egg laying"]

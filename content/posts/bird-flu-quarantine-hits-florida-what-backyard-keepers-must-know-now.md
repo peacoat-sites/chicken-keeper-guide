@@ -2,7 +2,7 @@
 title: "Bird Flu Quarantine Hits Florida: What Backyard Keepers Must Know Now"
 date: 2026-11-22T21:54:34.227957+00:00
 draft: false
-description: "Bird Flu Quarantine Hits Florida: What Backyard Keepers Must Know Now. Essential safety guidelines, containment protocols, and expert advice for protecting your"
+description: "Bird Flu Quarantine Hits Florida: What Backyard Keepers Must Know Now."
 image: "/img/heroes/36367455.jpg"
 categories: ["trending"]
 tags: ["avian influenza", "disease prevention"]

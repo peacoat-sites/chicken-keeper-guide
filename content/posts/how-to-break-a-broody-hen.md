@@ -2,7 +2,7 @@
 title: "Stop Your Broody Hen From Sitting: 5 Proven Methods"
 date: 2026-05-24T03:00:44.545772+00:00
 draft: false
-description: "Discover simple, humane methods to break a broody hen quickly and get her laying eggs again. Learn the most effective techniques every chicken keeper should kno"
+description: "Discover simple, humane methods to break a broody hen quickly and get her laying eggs again."
 image: "/img/heroes/10316778.jpg"
 categories: ["eggs"]
 tags: ["broody hens", "egg laying"]

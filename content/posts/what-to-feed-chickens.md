@@ -2,7 +2,7 @@
 title: "Feed Your Backyard Chickens Right: The Complete Guide"
 date: 2026-05-26T06:26:48.117830+00:00
 draft: false
-description: "Discover what to feed chickens for optimal health and egg production. Learn the best grains, vegetables, proteins, and foods to avoid for a happy, thriving floc"
+description: "Discover what to feed chickens for optimal health and egg production, including the best grains, vegetables, and proteins to offer."
 image: "/img/heroes/35479289.jpg"
 categories: ["feeding"]
 tags: ["chicken feed", "egg laying"]

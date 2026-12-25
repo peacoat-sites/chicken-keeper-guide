@@ -1,0 +1,92 @@
+{
+ "steps": {
+  "title": "Clean a visibly dirty egg",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "Wash in warmer water, right before use",
+   "Dry and refrigerate immediately",
+   "Use a dedicated egg towel"
+  ],
+  "watch": {
+   "2": "Washing also removes the thin protective coating (the bloom) that slows bacterial entry."
+  }
+ },
+ "decide": {
+  "title": "Do extra precautions apply to you?",
+  "intro": "Answer a few questions to see which extra cautions fit your situation.",
+  "start": "bird_sick",
+  "nodes": {
+   "bird_sick": {
+    "q": "Is the bird that laid this egg sick or laying oddly?",
+    "hint": "Signs include diarrhea, lethargy, or a drop in laying.",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "stop_eggs"
+     },
+     {
+      "label": "No",
+      "next": "recent_birds"
+     }
+    ]
+   },
+   "recent_birds": {
+    "q": "Did you recently add new birds to the flock?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "watch_new"
+     },
+     {
+      "label": "No",
+      "next": "immuno"
+     }
+    ]
+   },
+   "immuno": {
+    "q": "Are you immunocompromised as well as pregnant?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "ask_doctor"
+     },
+     {
+      "label": "No",
+      "next": "keep_routine"
+     }
+    ]
+   },
+   "stop_eggs": {
+    "tone": "stop",
+    "tag": "Set eggs aside",
+    "title": "Stop eating this bird's eggs",
+    "text": "Stop eating its eggs until a vet or your state extension office has looked at the flock.",
+    "cost": ""
+   },
+   "watch_new": {
+    "tone": "warn",
+    "tag": "Watch new birds",
+    "title": "Be extra careful for a while",
+    "text": "Be extra careful for the first few weeks while you watch for illness.",
+    "cost": ""
+   },
+   "ask_doctor": {
+    "tone": "stop",
+    "tag": "Call your doctor",
+    "title": "Check with your doctor",
+    "text": "Ask your doctor whether to avoid undercooked eggs entirely and whether any extra precautions apply.",
+    "cost": ""
+   },
+   "keep_routine": {
+    "tone": "ok",
+    "tag": "Routine rules apply",
+    "title": "Keep the standard routine",
+    "text": "Cook eggs until the yolk and white are firm, and refrigerate them at 45°F (7°C) or below.",
+    "cost": ""
+   }
+  }
+ }
+}

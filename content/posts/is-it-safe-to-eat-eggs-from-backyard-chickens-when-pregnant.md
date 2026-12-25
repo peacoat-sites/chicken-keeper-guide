@@ -1,5 +1,5 @@
 ---
-title: "Eating Backyard Chicken Eggs While Pregnant: What's Safe"
+title: "Eating Backyard Chicken Eggs While Pregnant: What's Safe?"
 date: 2026-12-25T12:34:19.677817+00:00
 draft: false
 description: "Learn how to safely eat eggs from your backyard chickens during pregnancy, including storage, cooking, and hygiene guidelines."

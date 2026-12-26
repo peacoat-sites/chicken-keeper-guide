@@ -99,25 +99,6 @@ You can check freshness with a float test. Fill a bowl with cool water and lower
 
 {{< ib "decide" />}}
 
-### Do I need to wash eggs from my backyard chickens?
-
-Only if they're visibly dirty, and only right before you use them. If you do wash, use water warmer than the egg, then refrigerate it. Lightly soiled eggs can usually be dry-cleaned with a brush or dry cloth instead.
-
-### How long do fresh backyard eggs last in the fridge?
-
-Several weeks is typical when they're kept refrigerated at 40°F or below and not washed. Use a float test or check the laying date if you're unsure, and discard any egg that smells off when cracked.
-
-### How often do hens lay an egg?
-
-Most hens lay about one egg every 24 to 26 hours once they're in full production. Many hens skip days, especially in winter, when they're molting, or when they're broody.
-
-### Why are my hens laying eggs on the floor?
-
-Usually because the nest boxes are too few, too dark, too crowded, or not where the hens want to lay. Check that the boxes are cleaned, filled with bedding, and placed in a quiet spot. Some hens just prefer a particular box, so add one if the rest of the flock is ignoring them.
-
-### Is it safe to eat a cracked egg from my flock?
-
-Don't eat cracked eggs. A cracked shell lets bacteria in, and the egg can't be sealed off from contamination once it's broken. Use cracked eggs for feed or compost only if you're comfortable with that, or discard them.
 
 ## Sources
 

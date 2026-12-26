@@ -106,25 +106,6 @@ Pine shavings are the common choice. Avoid cedar shavings, which some keepers re
 
 Pallet coops suit small flocks in mild or moderate climates where the keeper can monitor the birds and handle repairs. They're a poor fit if you need a coop for a large flock, if you live in a heavy-predator area and can't afford to lose birds, or if you're sourcing pallets from a place you can't verify. In those cases, a purpose-built coop from a reputable kit or a new lumber build with proper hardware cloth will cost more but save you headaches.
 
-### Can I use any pallet to build a chicken coop?
-
-No. Only use pallets stamped HT, which means heat-treated. Avoid MB-stamped pallets, which were fumigated with methyl bromide, and pass on any pallet with chemical staining or strong odors.
-
-### How much space does each chicken need in a pallet coop?
-
-A common guideline is about 4 square feet of coop floor per standard-size bird and 8 to 10 square feet of run per bird. Check your extension office for numbers tuned to your climate and breed size.
-
-### Is chicken wire strong enough for a pallet coop?
-
-No. Chicken wire keeps chickens contained but won't stop raccoons, foxes, or weasels from reaching them. Use 1/2-inch galvanized hardware cloth on every opening and bury or apron the run perimeter.
-
-### How long does a pallet coop last?
-
-It depends on the wood, the climate, and how well you seal it. Pallet wood is often softwood of mixed quality, so expect a few seasons rather than decades unless you treat and maintain it well. Check for rot and loose hardware every season.
-
-### Do I need a permit to build a backyard coop?
-
-It depends on your city or county. Many areas allow backyard chickens with setback rules, and some restrict coop size or placement. Call your local zoning or animal control office before you build.
 
 ## Sources
 

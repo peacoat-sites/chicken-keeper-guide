@@ -114,25 +114,6 @@ Avoid claims you can't back up. "Organic," "free range," "pasture raised," and "
 
 Finally, don't skip the basics because the operation is small. Clean nest boxes, daily collection, cold storage, and honest labels are what separate a seller people return to from one they quietly stop buying from.
 
-### Do I need a license to sell eggs from my backyard flock?
-
-It depends on your state and sometimes your flock size. Many states exempt very small producers from licensing for direct sales to consumers, but others require a registration or permit once you pass a set number of birds or sell to a store or restaurant. Call your state department of agriculture to confirm before you sell.
-
-### How much should I charge for a dozen eggs?
-
-Start with your real cost per dozen, including feed, cartons, and bedding, then add the margin you need. Many small sellers land somewhere above grocery-store prices in their area, since buyers often pay more for fresh eggs from a known source. Check local prices and adjust, but don't price below your costs for long.
-
-### Can I wash my eggs before selling them?
-
-You can, but washing removes the natural bloom that protects the shell. If you wash, use water warmer than the egg and a food-contact sanitizer, then refrigerate the eggs and keep them cold. Tell buyers which method you use, and check whether your state has a specific washing rule.
-
-### Do I need to refrigerate my eggs?
-
-Unwashed eggs can often be kept at room temperature for a time because the bloom protects them. Washed eggs should be refrigerated. Many states require a "keep refrigerated" statement on cartons regardless, so check your state's labeling rule and include the statement if it applies.
-
-### How many hens do I need to make selling worthwhile?
-
-There's no single answer, because feed prices, laying rates, and local demand all vary. A small flock of six hens averaging four eggs per week produces about 8.7 dozen a month, which is enough to supply a few regular buyers. The Egg Production Calc on this site can help you estimate your own weekly output.
 
 ## Sources
 

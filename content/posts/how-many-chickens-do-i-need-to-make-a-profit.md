@@ -97,25 +97,6 @@ If you're keeping chickens mainly for fresh eggs and the satisfaction of keeping
 
 {{< ib "decide" />}}
 
-### How many eggs does a backyard hen lay per year?
-
-Many high-production hybrids can lay around 200 to 250 eggs in their first full laying year, though heritage breeds usually lay fewer. Production drops with age, and molting and winter can slow laying for weeks at a time.
-
-### How much does it cost to feed one chicken?
-
-A laying hen eats roughly a quarter pound of feed per day, or about 90 pounds a year. At $0.50 per pound, that's around $45 a year in feed per hen, though your local prices will change that.
-
-### Can I make money selling eggs from a few hens?
-
-You can, especially if you sell at a higher price per dozen than store eggs cost in your area and keep your running costs low. Whether it's profitable depends on how many hens you keep, what you charge, and how much time you put in.
-
-### Do I need a license to sell eggs?
-
-It depends on your state and sometimes your county. Contact your state department of agriculture to find out what rules apply to selling eggs directly from a small flock.
-
-### Is it cheaper to buy eggs at the store?
-
-In most cases, yes, if you count feed, coop costs, and your time. Backyard eggs are usually better for flavor, freshness, and the experience of keeping hens, not for saving money.
 
 ## Sources
 

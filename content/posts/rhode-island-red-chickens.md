@@ -23,7 +23,7 @@ author: "Chicken Keeper Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-27T19:30:00Z
 ---
 Walk into almost any farm store during chick days and ask which breed beginners should start with. You'll walk out with a Rhode Island Red in your brooder box. That reputation is well earned. But new keepers often get blindsided by things nobody mentioned, like the split between production and heritage strains, molting pauses, and bossy roosters. Let's talk about the whole picture.
 
@@ -99,6 +99,20 @@ Trying to decide between a few popular options?
 
 The RIR sits in a sweet spot: near the top of the production charts with more calm and cold tolerance than a Leghorn, and more eggs than most dual-purpose breeds. If maximum egg production is your priority, only the Leghorn beats it. If temperament matters equally, the Australorp or Plymouth Rock might actually suit you better, especially in a family flock.
 
+## Which rooster breeds are black and red?
+
+If you have a red rooster with a black tail, a Rhode Island Red is one of the likeliest answers, but it isn't the only one. These breeds share the look:
+
+| Breed | What the rooster looks like | Egg color of the hens |
+| --- | --- | --- |
+| Rhode Island Red | Deep mahogany red body, black tail with a green sheen | Brown |
+| New Hampshire | Red body, black tail. It was [developed from Rhode Island Reds](https://extension.illinois.edu/history-breeds) | Brown |
+| Welsummer | Golden-red neck, red-brown back, mostly black breast and tail | Dark brown |
+| Brown Leghorn | Orange-red neck and back, black breast and tail, slim build | White |
+| Black Breasted Red game birds | Red back and neck, black breast and tail, long legs | Varies |
+
+Start with the breast. A red breast points to a Rhode Island Red or New Hampshire. A black breast points to a Welsummer, a Leghorn or a game bird. Mixed-breed roosters often have the same colors, so looks alone can't confirm a breed. Ask the hatchery or breeder if you need to know.
+
 ## Health Issues Specific to Rhode Island Reds
 
 RIRs are generally a healthy breed. They don't carry the genetic issues you see in heavily modified breeds, but they're not bulletproof.
@@ -115,6 +129,7 @@ Rhode Island Reds remain a reliable choice for backyard flocks. They're not glam
 
 ## Further reading
 
+- [History of Breeds (Illinois Extension)](https://extension.illinois.edu/history-breeds)
 - [Successfully Raising a Small Flock of Laying Chickens (Penn State Extension)](https://extension.psu.edu/successfully-raising-a-small-flock-of-laying-chickens)
 - [Raising Chickens for Egg Production (Cooperative Extension)](https://poultry.extension.org/articles/poultry-management/raising-chickens-for-egg-production/)
 - [Selecting a Chicken Breed for Small or Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/selecting-birds-to-get-for-a-small-or-backyard-poultry-flock/selecting-a-chicken-breed-for-small-or-backyard-poultry-flocks/)

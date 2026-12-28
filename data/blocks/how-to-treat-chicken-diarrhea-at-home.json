@@ -1,0 +1,79 @@
+{
+ "decide": {
+  "title": "Check the bird before you treat her",
+  "intro": "Answer these questions to see what to do next.",
+  "start": "dehydration",
+  "nodes": {
+   "dehydration": {
+    "q": "Does the bird show signs of dehydration?",
+    "hint": "A skin tent that stays up for more than a second or two, sunken eyes, a dry tacky beak, or lethargy.",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "stop_now"
+     },
+     {
+      "label": "No",
+      "next": "bloody_check"
+     }
+    ]
+   },
+   "bloody_check": {
+    "q": "Are the droppings bloody?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "vet_bloody"
+     },
+     {
+      "label": "No",
+      "next": "eating_check"
+     }
+    ]
+   },
+   "eating_check": {
+    "q": "Is the bird bright and eating?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "home_care"
+     },
+     {
+      "label": "No",
+      "next": "vet_not_eating"
+     }
+    ]
+   },
+   "stop_now": {
+    "tone": "stop",
+    "tag": "Call a vet today",
+    "title": "Dehydrated or lethargic bird",
+    "text": "Call a vet promptly if the bird is dehydrated, lethargic, or not drinking. Dehydration in a chicken can progress quickly.",
+    "cost": ""
+   },
+   "vet_bloody": {
+    "tone": "warn",
+    "tag": "Isolate and treat",
+    "title": "Bloody droppings in a young bird",
+    "text": "Isolate the bird. For a young bird with bloody droppings, a labeled anticoccidial is often appropriate. Call a vet if she is severe.",
+    "cost": ""
+   },
+   "home_care": {
+    "tone": "ok",
+    "tag": "Home care first",
+    "title": "Bright, eating, no blood",
+    "text": "Give fresh water with a poultry electrolyte product, offer her normal feed, and remove treats. Watch her for a day or two with supportive care.",
+    "cost": ""
+   },
+   "vet_not_eating": {
+    "tone": "stop",
+    "tag": "Call a vet",
+    "title": "Not eating and not bright",
+    "text": "A bird that is bloody, hunched, and not eating is not a home-care case. Call a vet.",
+    "cost": ""
+   }
+  }
+ }
+}

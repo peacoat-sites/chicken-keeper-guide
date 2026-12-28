@@ -56,8 +56,8 @@
    "vet_bloody": {
     "tone": "warn",
     "tag": "Isolate and treat",
-    "title": "Bloody droppings in a young bird",
-    "text": "Isolate the bird. For a young bird with bloody droppings, a labeled anticoccidial is often appropriate. Call a vet if she is severe.",
+    "title": "Bloody droppings",
+    "text": "Isolate the bird. For a young bird, a labeled anticoccidial is often appropriate. Call a vet if the bird is an adult, is weak or not eating, or is not improving within 24 hours.",
     "cost": ""
    },
    "home_care": {

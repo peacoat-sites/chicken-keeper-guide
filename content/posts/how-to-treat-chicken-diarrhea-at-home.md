@@ -28,7 +28,7 @@ faqs:
 
 Most diarrhea in backyard chickens comes from diet, stress, or a mild gut upset that clears in a day or two with clean water and rest. A few causes, though, can kill a bird within 24 to 48 hours, and they look similar at first. Your job is to isolate the sick bird, check her for dehydration, and decide quickly whether this is something you can handle at home or something that needs a vet or a lab.
 
-Start by knowing what normal looks like. A healthy chicken's droppings are a coil or pile with a dark center and a white or chalky cap, which is urate, the bird's version of urine. The consistency is firm to moist. Diarrhea is droppings that are watery, pasty, foamy, unusually green or yellow, or contain blood. Count it as diarrhea if the change lasts more than one bowel movement, and especially if it's on the bird's vent, tail, or legs. Note that a wet, sloppy dropping after a big watermelon treat is not an emergency. A bird that's making watery droppings every hour and sitting fluffed in a corner is.
+Start by knowing what normal looks like. Healthy droppings are [firm and grayish brown with white urine salts](https://extension.umn.edu/small-scale-poultry/raising-chickens-eggs), and roughly one in ten is normally light brown, somewhat foamy and smellier than the rest. Those occasional foamy ones are not diarrhea. Diarrhea is droppings that stay watery, are unusually green or yellow, or contain blood. Count it as diarrhea if the change lasts more than one bowel movement, and especially if it's on the bird's vent, tail, or legs. Note that a wet, sloppy dropping after a big watermelon treat is not an emergency. A bird that's making watery droppings every hour and sitting fluffed in a corner is.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Isolate any bird with diarrhea right away, and wash your hands before touching the rest of the flock.</li><li style="margin:5px 0">Check for dehydration: a skin tent that stays up, sunken eyes, or lethargy means call a vet the same day.</li><li style="margin:5px 0">Fresh water with a poultry electrolyte product supports most mild cases while you figure out the cause.</li><li style="margin:5px 0">Bloody droppings in young birds often mean coccidiosis, which responds to a labeled anticoccidial.</li><li style="margin:5px 0">Watery diarrhea plus sudden deaths, respiratory signs, or swollen combs means report it to your state veterinarian.</li></ul></div>
 
@@ -69,7 +69,7 @@ Probiotic products can help support gut recovery in some cases, but the evidence
 
 Medication is where many keepers go wrong. Some diarrhea needs an anticoccidial, some needs a vet-prescribed antibiotic, and some needs no drug at all. Giving the wrong one can delay the real diagnosis or hide signs while the bird keeps declining.
 
-Coccidiosis is the main case where a label-directed drug is often appropriate without a long diagnostic wait, especially in young birds with bloody droppings. Amprolium is a common option for chickens, sold as a water-soluble product. It works by interfering with the parasite's use of thiamine, and high doses or prolonged use can cause thiamine deficiency in the bird, so follow the label and ask a vet about supplements. Follow the label on dose, duration, and whether the product can be used in birds that lay eggs for eating. Many treatment courses run about five to seven days, but the label controls, so check it before you start.
+Coccidiosis is the main case where a label-directed drug is often appropriate without a long diagnostic wait, especially in young birds with bloody droppings. Amprolium is a common option for chickens, sold as a water-soluble product. It works by interfering with the parasite's use of thiamine, and high doses or prolonged use can cause thiamine deficiency in the bird, so follow the label and ask a vet about supplements. Follow the label on dose, duration, and whether the product can be used in birds that lay eggs for eating. As an example, [one amprolium label for poultry](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2af7f7e6-1cf8-4127-9493-30f25aa020e3) calls for three to five days at the treatment dose, then a lower dose for another one to two weeks. It also says to have the diagnosis confirmed if there is no improvement within three days. Products differ, so go by the label on yours.
 
 Antibiotics are different. In the United States, FDA moved medically important antibiotics that were previously sold over the counter for food-producing animals to prescription status in June 2023. That change, detailed in FDA's Guidance for Industry #263, means you generally need a veterinarian to prescribe and oversee these drugs. Don't assume a feed store product is harmless. If a vet tells you to use an antibiotic, follow the withdrawal period on the label before eating eggs or meat from the flock.
 
@@ -80,7 +80,8 @@ Worming is a separate question. Don't deworm on a fixed calendar if you can test
 Call a vet promptly if any of these apply:
 
 - The bird is dehydrated, lethargic, or not drinking.
-- Droppings are bloody, black, or foul, and the bird is not improving within 24 hours of supportive care.
+- Droppings are black, or an adult bird has bloody droppings.
+- A bird with any kind of diarrhea is not improving within 24 hours of supportive care.
 - She's hunched, fluffed, or standing with her eyes closed for long periods.
 - Two or more birds are sick, or birds are dying suddenly.
 - You see respiratory signs such as sneezing, gurgling, nasal discharge, or swollen face and comb.
@@ -102,6 +103,7 @@ Stress from crowding, predators, heat, or rapid flock changes can also trigger d
 ## Sources
 
 - [APHIS HPAI in Poultry](https://direct.aphis.usda.gov/livestock-poultry-disease/avian/avian-influenza/hpai-poultry): Sick-bird reporting and avian influenza guidance, including the hotline for reporting sick or dead birds.
-- [Merck Veterinary Manual: Poultry](https://www.merckvetmanual.com): Poultry section, including entries on coccidiosis, Salmonella, and internal parasites in chickens.
-- [Penn State Extension](https://extension.psu.edu): Poultry health publications on coccidiosis, worms, and backyard flock biosecurity.
-- [Cornell Cooperative Extension](https://cce.cornell.edu): Backyard poultry guidance and how to locate a diagnostic lab near you.
+- [Merck Veterinary Manual: Coccidiosis in Poultry](https://www.merckvetmanual.com/poultry/coccidiosis-in-poultry/coccidiosis-in-poultry): How coccidiosis spreads, and how amprolium works.
+- [DailyMed: amprolium solution for poultry](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2af7f7e6-1cf8-4127-9493-30f25aa020e3): Label directions for treating coccidiosis in chickens.
+- [University of Minnesota Extension: Raising chickens for eggs](https://extension.umn.edu/small-scale-poultry/raising-chickens-eggs): What normal droppings look like.
+- [FDA: GFI #263 questions and answers](https://www.fda.gov/animal-veterinary/antimicrobial-resistance/gfi-263-frequently-asked-questions-farmers-and-ranchers): Which livestock antibiotics now need a prescription.

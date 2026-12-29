@@ -48,7 +48,7 @@ The usual culprit is the chicken body louse, which stays on the skin around the 
 
 ## The 3-Week Treatment Schedule
 
-UC poultry specialists put the timing at [4 to 7 days for eggs to hatch, then 10 to 15 days to reach adulthood](https://ucanr.edu/sites/aves/files/335922.pdf). Treating again at 10 days hits the newly hatched lice before most of them can lay.
+Lice go through [a full life cycle in about 3 weeks](https://www.merckvetmanual.com/poultry/ectoparasites/lice-of-poultry), and the first treatment leaves the eggs alive. Treating again after 10 days is meant to catch the lice that have hatched since.
 
 | Day | What to do |
 | --- | --- |
@@ -106,7 +106,6 @@ Get help if a hen is weak, pale in the comb, losing weight or has broken, infect
 ## Sources
 
 - [Lice of Poultry (Merck Veterinary Manual)](https://www.merckvetmanual.com/poultry/ectoparasites/lice-of-poultry)
-- [Common Lice and Mites of Poultry (University of California)](https://ucanr.edu/sites/aves/files/335922.pdf)
 - [External Mite and Insect Parasites of Backyard Chickens (University of Kentucky)](https://entomology.ca.uky.edu/ef516)
 - [External Parasites in Chickens (Tennessee Department of Agriculture)](https://www.tn.gov/agriculture/animals/-c--e--kord-animal-health-diagnostic-lab/articles/external-parasites-in-chickens.html)
 - [Rules on Treating Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/2019/03/rules-and-regulations-with-regards-to-treating-backyard-poultry-flocks/)

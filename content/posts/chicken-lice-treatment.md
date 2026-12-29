@@ -2,7 +2,7 @@
 title: "Hen Lice Treatment That Works and When to Repeat It"
 date: 2026-05-27T20:54:47.700165+00:00
 draft: false
-description: "Hen lice treatment works best with 0.25% permethrin dust on every bird, repeated at 14 days. Learn how to confirm lice, treat the coop, and prevent a return."
+description: "Hen lice treatment: dust every bird with a poultry-labeled product, then repeat after 10 days because the eggs survive. How to confirm lice and stop a return."
 image: "/img/heroes/18903798.jpg"
 categories: ["health"]
 tags: ["parasites", "chicken health"]
@@ -10,131 +10,103 @@ slug: "chicken-lice-treatment"
 affiliate_disclosure: false
 faqs:
  - q: "Can chicken lice spread to humans or pets?"
-   a: "No. Chicken lice are host-specific parasites that evolved to live on poultry. They cannot complete their lifecycle on humans, dogs, cats, or other mammals. They might crawl onto you briefly when you're handling infested birds, but they won't establish themselves on your body or bite in any meaningful way. You don't need to treat yourself, your clothing beyond basic laundering, or your pets."
+   a: "No. Chicken lice are host-specific parasites that evolved to live on poultry. A few may crawl onto you while you handle infested birds, but they don't feed on people and drop off within hours. You don't need to treat yourself, your clothing beyond basic laundering, or your pets."
  - q: "How do I know when the infestation is fully cleared?"
    a: "You're looking for two things: no live lice visible when you part the feathers around the vent and under the wings, and no new egg clusters at the feather base. Old empty egg cases (which are slightly darker and dull) may remain attached to feathers for several weeks even after successful treatment, and that's normal. Your hens will molt them out over time."
  - q: "Will my hens' egg production go back to normal after treatment?"
-   a: "Yes, in most cases. Heavy lice infestations cause real stress, and stress suppresses laying. Once the infestation is cleared and your hens are comfortable, egg production typically rebounds within three to four weeks. If a hen was significantly underweight or had severe feather loss, recovery may take longer, especially if she goes into a partial molt during the process."
+   a: "Usually. Heavy infestations of the chicken body louse lower egg production, so laying should pick up once the lice are gone. Don't expect it overnight, and remember that molting and short winter days also stop eggs. If the lice are clear and a hen still looks thin or unwell, have a vet check her."
  - q: "My hen has bare patches around her vent from scratching. What should I do?"
-   a: "Bare patches and raw skin around the vent are common with heavy body louse infestations. Treat the lice as described above, and the skin usually heals on its own once the irritation source is removed. If the skin looks broken, infected, or if other hens are pecking at the area, separate the affected bird until she heals. A product like Vetericyn Plus Poultry Care Spray can help protect irritated skin during recovery (our site may earn a commission on purchases through Amazon)."
+   a: "Bare patches and raw skin around the vent are common with heavy body louse infestations. Treat the lice as described above, and the skin usually heals on its own once the irritation source is removed. If the skin looks broken, infected, or if other hens are pecking at the area, separate the affected bird until she heals."
  - q: "Do I need to treat my chickens differently in winter versus summer?"
    a: "The treatment protocol is the same year-round, but application in cold weather requires some practical adjustments. Dust treatments work in any temperature. Liquid spray products need to dry completely before birds go to roost, so apply them earlier in the day in winter. Avoid soaking birds in cold weather. Keep treated birds out of drafts until they're fully dry. Lice infestations can actually be worse in winter when birds spend more time in close contact inside the coop, so don't assume cold weather protects your flock."
 author: "Chicken Keeper Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-29T21:00:00Z
 ---
-**Treat every hen in the flock with 0.25% permethrin poultry dust, then repeat the treatment 14 days later.** Permethrin kills hatched lice but not eggs, and the lifecycle from egg to adult runs 18 to 25 days, so the second round catches the newly hatched generation. Spinosad is an organic-approved alternative, and ivermectin is not approved for laying hens in the US. Approval and egg withdrawal rules vary, so follow the product label.
+**Treat every hen in the flock with a poultry-labeled insecticide dust or spray, such as permethrin, then treat them all again after 10 days.** The second round isn't optional. The Merck Veterinary Manual says [treatment doesn't kill the eggs](https://www.merckvetmanual.com/poultry/ectoparasites/lice-of-poultry), so you have to come back for the lice that hatch later.
 
-The rest of the article covers how to confirm lice (as opposed to mites), why flocks get them, a day-by-day treatment schedule, coop cleaning, and prevention through quarantine and regular checks.
+Before you buy anything, read the label for two things: that it's approved for hens laying eggs you eat, and how long to discard eggs, if at all. Tennessee's state animal health lab warns that [some permethrin products aren't approved for laying hens](https://www.tn.gov/agriculture/animals/-c--e--kord-animal-health-diagnostic-lab/articles/external-parasites-in-chickens.html).
 
----
+## Is It Lice or Mites?
 
-## How to Actually Identify Chicken Lice (And Confirm That's What You're Dealing With)
+Part the feathers around the vent and under the wings in good light. The treatment schedule differs, so it's worth a minute to be sure.
 
-Chicken lice are chewing insects, not bloodsuckers like mites. They spend their entire life on the bird, feeding on dead skin cells, feather debris, and skin secretions. They don't survive long off the host, which cuts both ways. Good news: your coop isn't likely to be a reservoir the way it would be with [red mites](/mites-on-chickens/). Bad news: birds are constantly reinfesting each other through direct contact.
+| Sign | Lice | Northern fowl mites | Chicken (red) mites |
+| --- | --- | --- | --- |
+| Look | Straw-colored, flat, up to about 3.5 mm | Tiny dark specks, often with dirty-looking feathers at the vent | Tiny, gray to red after feeding |
+| When they're on the bird | Day and night | Day and night | Mostly at night |
+| Where the eggs are | White clumps glued to the base of feathers | On the bird | In cracks in the coop |
+| Main target for treatment | The birds | The birds | The coop |
 
-Here's what to look for. Part the feathers around the vent, under the wings, and at the base of the neck. Chicken lice are pale yellow to tan, about 2 to 3 millimeters long, and they move fast, if you see something race away from the light, that's almost certainly lice. If it moves slowly or doesn't move at all, you're probably looking at mites, dirt, or feather debris.
+If you find mites, use the [mite guide](/mites-on-chickens/) instead.
 
-The other giveaway is eggs, called nits. Lice glue their egg clusters to the base of the feather shaft in dense clumps of 50 to 300 eggs. They're white to cream-colored and won't brush off. Mites don't lay eggs on feathers at all.
-
-The most common species in backyard flocks are the chicken body louse (*Menacanthus stramineus*), the shaft louse (*Menopon gallinae*), and the fluff louse (*Goniocotes gallinae*). Body lice are the most damaging and most frequently misidentified. If your hens are losing condition, dropping egg production, and scratching constantly, body lice are often responsible even before you've spotted them.
-
----
-
-## Why Your Chickens Got Lice (And Why It's Not Your Fault)
-
-New birds are the single biggest vector. Pullets from what looks like a clean, well-managed flock can still carry a few lice, and a small population can show up in your pen within two weeks of arrival. Lice on a healthy-looking bird are easy to miss, so part the feathers around the vent and under the wings on every newcomer before it meets your flock. You can do everything right and still deal with this.
+The usual culprit is the chicken body louse, which stays on the skin around the vent, breast and thighs. It chews feathers and can also draw blood from growing pin feathers. Heavy numbers cut egg laying and irritate the skin enough to let infection in.
 
 ![A brown hen settled low on dry soil with fluffed feathers](/img/heroes/z2-chicken-lice-treatment.jpg)
 
-That said, some situations make flocks more vulnerable. Overcrowded coops accelerate spread because birds live in constant physical contact. Hens that can't dustbathe regularly lose one of their primary natural defenses. Wild birds, especially sparrows and starlings roosting near or inside your coop, can introduce lice. Even moving used equipment from one area to another can carry egg clusters.
+## The 3-Week Treatment Schedule
 
-Poor nutrition doesn't cause lice, but it makes infestations worse. A hen already run down from a protein-deficient diet or a heavy laying schedule will show signs of lice damage much faster than a bird in peak condition. If you're seeing significant feather damage and skin irritation, look hard at your feed quality alongside the treatment.
+UC poultry specialists put the timing at [4 to 7 days for eggs to hatch, then 10 to 15 days to reach adulthood](https://ucanr.edu/sites/aves/files/335922.pdf). Treating again at 10 days hits the newly hatched lice before most of them can lay.
 
----
+| Day | What to do |
+| --- | --- |
+| 0 | Treat every bird, including the ones that look clean. Clear out and replace the bedding |
+| 7 | Check five or six birds at the vent and under the wings. A few live lice at this point is normal |
+| 10 | Treat every bird again |
+| 20 to 21 | Check the whole flock. No live lice and no fresh white egg clumps means you're done |
 
-## Treating Chicken Lice: Your Real Options
+If you still see live lice at day 21, something was missed. The usual reasons are a bird nobody caught, dust that sat on top of the feathers, or new lice from wild birds or a new hen. Check the label for how often you may repeat the product before you go again.
 
-| Treatment Option | Active Ingredient | Approval Status for Layers | Residual Activity | Best Use Case |
-| --- | --- | --- | --- | --- |
-| Permethrin dust/spray | Permethrin 0.25% | Approved | Good | Primary treatment choice |
-| Pyrethrin products | Pyrethrin | Approved | Shorter | Alternative to permethrin |
-| Spinosad | Spinosad | Organic-approved | Good | Organic flocks, contact + ingestion |
-| Ivermectin | Ivermectin | Not approved for layers (US) | N/A | Only through a vet; no egg withdrawal established |
-| Diatomaceous earth | DE | N/A | Mild | Preventive only, not for active infestations |
+### How to Dust a Hen
 
-This is where confusion explodes. The internet is full of advice ranging from good to useless, and people waste time and money on things that don't work.
+{{< ib "steps" >}}
+1. Work outside or with the doors open. Wear gloves and a dust mask.
+2. Catch hens after dark, when they're calm on the roost, or shut them in the coop first thing in the morning.
+3. Hold the hen against your body with her tail toward you, and part the feathers at the vent.
+4. Get the dust down to the skin at the vent, under both wings and along the breast and thighs. Use the amount on the label.
+5. Keep dust out of her eyes, nose and mouth.
+6. Mark each treated bird with a leg band or a dab of livestock crayon so none gets skipped.
+{{< /ib >}}
 
-**Permethrin dust and sprays** are the workhorses. A 0.25% permethrin poultry dust applied directly to the bird, focusing on the vent area, under the wings, the neck, and the back, works well. You can get reliable permethrin poultry dust on Amazon (our site may earn a commission on purchases). Pyrethrin-based products also work but have shorter residual activity.
+## Which Treatment to Use
 
-**Spinosad** is another excellent option, especially if you want something with organic approval. It's available in liquid form and some premixed sprays, works through contact and ingestion, and has a good safety profile for birds.
+| Treatment | Good for | Watch out for |
+| --- | --- | --- |
+| Permethrin dust or spray | First choice. The University of Kentucky notes a [quick knockdown and fairly long-lasting effect](https://entomology.ca.uky.edu/ef516) | Not every product is approved for laying hens. Eggs survive, so repeat |
+| Pyrethrins | Fast knockdown when you want something short-lived | It wears off quickly, so follow-up matters more |
+| Diatomaceous earth and sand dust bath | Bringing numbers down and keeping them down | Too slow on its own for a bad infestation. Dusty, so ventilate and wear a mask |
+| Ivermectin | Not a lice treatment to try at home | Tennessee's lab says it takes [high, nearly toxic doses](https://www.tn.gov/agriculture/animals/-c--e--kord-animal-health-diagnostic-lab/articles/external-parasites-in-chickens.html) and isn't approved for chickens. See [why there is no approved dose](/ivermectin-for-chickens-dosage/) |
 
-**Ivermectin** is controversial for layers because it's not approved for use in laying hens in the United States, and there's no established withdrawal period for eggs. You'll see it recommended often online, but using it on hens legally has to go through a vet. See [why there is no approved dose](/ivermectin-for-chickens-dosage/).
+Don't use dog and cat flea products or garden insecticides on hens. If the label doesn't name poultry, it isn't for them.
 
-**Diatomaceous earth** is not reliable for active lice infestations. It works as a mild deterrent in dustbathing areas and can help reduce populations over time, but if you have confirmed lice, DE alone will leave your birds suffering for months.
+## Clean the Coop, but Don't Overdo It
 
-### Step-by-Step Treatment Protocol
+Lice live on the bird, not in the walls, so treating hens matters far more than spraying boards. They can last about a week off a bird, though, which is long enough to climb back on from old bedding or a borrowed crate.
 
-**Day 1:**
-- Catch and examine every bird individually. Look at the vent, under wings, and neck.
-- Treat every bird in the flock, not just the ones you can see lice on. Lice spread before you notice them.
-- Apply permethrin dust by parting the feathers and working the powder down to the skin. Wear gloves and a dust mask. Use roughly 1 to 2 tablespoons per bird.
-- Clean out the coop completely. Remove all litter, scrub surfaces, and let everything dry before adding fresh bedding.
+- Bag up all the litter and nest material on day 0, and again on day 10.
+- Leave crates, carriers and spare feeders empty for at least two weeks, or wash them.
+- Refill the nest boxes with fresh material. [Liner-style nesting pads on Amazon](https://www.amazon.com) can be swapped out easily (our site may earn a commission).
 
-**Day 7:**
-- Check all birds again. Lice numbers should be dropping but you'll likely still see activity.
-- Retreat if you see live lice or if egg clusters are still present.
+## Keep Lice From Coming Back
 
-**Day 14:**
-- This is the critical second treatment. Permethrin doesn't kill eggs, only hatched lice. The lifecycle from egg to adult is 18 to 25 days, so treating again at 14 days catches the newly hatched generation before they can lay new eggs.
-- Examine every bird again after treatment.
+**Give them a dust bath.** This is the one prevention step with a trial behind it. Hens given bins of about [50 pounds of washed play sand mixed with 6 cups of food-grade diatomaceous earth](https://www.merckvetmanual.com/poultry/ectoparasites/lice-of-poultry) ended up with far fewer lice. A plastic cement-mixing tub under cover works.
 
-**Day 21:**
-- Final check. If you're still seeing live lice, something is being missed. Either you have a bird you can't catch, wild bird exposure is continuing, or you need to switch products.
+**Quarantine new birds.** Keep them apart for 30 days and check under the wings on day 1, day 10 and day 21. Eggs laid before you bought the hen will have hatched by then.
 
----
+**Keep wild birds and borrowed gear out.** Lice usually arrive on other birds or on used crates and egg flats.
 
-## Treating the Coop and Environment
+**Check once a month.** Turn over three or four hens and look at the vent. Caught early, lice are a two-treatment job.
 
-Because lice spend their lives on birds rather than in the environment, coop treatment is less critical than with red mites. But don't skip it.
+## When to Call a Vet
 
-Lice can survive 24 to 48 hours off a host, and eggs on feather debris in the coop can hatch and reinfest birds quickly. When you clean the coop during treatment, remove and dispose of all bedding. Don't compost it and put it directly back in the run. Spraying the coop interior walls, roost bars, and nesting boxes with a diluted permethrin solution after cleaning adds protection.
+Get help if a hen is weak, pale in the comb, losing weight or has broken, infected skin, or if lice are still there after two full rounds. Lice often do best on birds that can't groom themselves, such as hens with a damaged or trimmed beak, so a hen that keeps getting them may have another problem.
 
-Nesting box pads are worth replacing at treatment time. Fresh pads reduce the debris lice can hide in. [Liner-style nesting pads on Amazon](https://www.amazon.com) can be swapped out easily (our site may earn a commission).
+## Sources
 
-A good dustbathing area is your best long-term prevention. A box or pit filled with dry dirt or a mixture of sand and wood ash gives hens what they need to keep parasite populations down naturally. Some people add food-grade diatomaceous earth to the dustbath mix as a maintenance measure.
-
----
-
-## A Quick Comparison of Treatment Options
-
-| Treatment | Kills Lice | Kills Eggs | Safe for Layers | Notes |
-|---|---|---|---|---|
-| Permethrin 0.25% dust | Yes | No | Yes (observe egg withdrawal on label) | Most widely available, effective |
-| Pyrethrin spray/dust | Yes | No | Yes | Shorter residual than permethrin |
-| Spinosad | Yes | No | Yes (organic) | Slightly slower acting |
-| Ivermectin | Yes | No | Not approved for US layers | No established egg withdrawal period |
-| Diatomaceous earth | Partial | No | Yes | Insufficient for active infestations |
-
-Regardless of which product you choose, the two-treatment protocol matters more than the product itself. Skipping the 14-day retreat is the number one reason people think a treatment "didn't work."
-
----
-
-## Protecting Your Flock Going Forward
-
-Lice will always be a possibility if you keep chickens. Wild birds are nearly impossible to exclude entirely. New birds, even from reputable sources, can carry lice. The goal isn't to achieve a zero-risk environment, it's to catch problems early and treat them quickly before birds lose significant condition.
-
-Check your birds monthly during coop cleanings. It takes 30 seconds to flip a hen over and look at her vent. If you develop the habit of doing this every time you clean nesting boxes, you'll catch lice within days of introduction instead of weeks.
-
-Quarantine new birds for at least 30 days before adding them to your flock, and examine them closely during that window. Even if you don't see lice on arrival day, some may be present at very low levels. A 30-day quarantine gives enough time for a small population to become visible.
-
----
-
-Dealing with lice is one of those unavoidable realities of keeping chickens. Once you've been through it once with a clear protocol, it stops being scary. The birds who matter most to you are resilient, and a well-executed two-week treatment will get your flock back to comfortable, productive, and healthy.
-
-## Further reading
-
-- [Pest Management Recommendations for Poultry (Penn State Extension)](https://extension.psu.edu/pest-management-recommendations-for-poultry)
+- [Lice of Poultry (Merck Veterinary Manual)](https://www.merckvetmanual.com/poultry/ectoparasites/lice-of-poultry)
+- [Common Lice and Mites of Poultry (University of California)](https://ucanr.edu/sites/aves/files/335922.pdf)
+- [External Mite and Insect Parasites of Backyard Chickens (University of Kentucky)](https://entomology.ca.uky.edu/ef516)
+- [External Parasites in Chickens (Tennessee Department of Agriculture)](https://www.tn.gov/agriculture/animals/-c--e--kord-animal-health-diagnostic-lab/articles/external-parasites-in-chickens.html)
 - [Rules on Treating Backyard Poultry Flocks (Cooperative Extension)](https://poultry.extension.org/2019/03/rules-and-regulations-with-regards-to-treating-backyard-poultry-flocks/)

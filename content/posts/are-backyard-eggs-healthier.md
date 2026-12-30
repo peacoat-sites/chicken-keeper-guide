@@ -2,7 +2,7 @@
 title: "Are Backyard Eggs Healthier? Nutrition, Salmonella and Lead Risks"
 date: 2026-12-30T12:51:26.697549+00:00
 draft: false
-description: "Backyard eggs aren't automatically healthier than store-bought. Diet shapes nutrition, while Salmonella and lead can still make them unsafe without careful."
+description: "Backyard eggs aren't automatically healthier than store-bought. Here's what changes nutrition, and how to handle Salmonella and lead risks."
 image: "/img/heroes/g-are-backyard-eggs-healthier.jpg"
 image_alt: "Abstract landscape illustration"
 categories: ["eggs"]
@@ -95,8 +95,8 @@ Salmonella precautions don't settle a bird flu question. If your flock may have 
 
 ## Sources
 
-- [DEVELOPING REGULATIONS FOR KEEPING URBAN CHICKENS](https://poultry.extension.org/articles/poultry-management/urban-poultry/developing-regulations-for-keeping-urban-chickens/), University of Kentucky / NC State Extension
-- [Publication : USDA ARS](https://www.ars.usda.gov/research/publications/publication/?seqNo115=335873)
+- [Developing regulations for keeping urban chickens](https://poultry.extension.org/articles/poultry-management/urban-poultry/developing-regulations-for-keeping-urban-chickens/), University of Kentucky / NC State Extension
+- [Study of egg nutrients and hen diet](https://www.ars.usda.gov/research/publications/publication/?seqNo115=335873), USDA Agricultural Research Service
 - [What You Need to Know About Egg Safety](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety), FDA
 - [Purchase, store, and prepare: Eggs](https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/eggs), UMN Extension
 - [Eggs from small flocks more likely to contain salmonella](https://www.farmanddairy.com/news/eggs-from-small-flocks-more-likely-to-contain-salmonella/383309.html), Farm and Dairy
@@ -104,5 +104,5 @@ Salmonella precautions don't settle a bird flu question. If your flock may have 
 - [Healthy Gardening Research](https://www.health.ny.gov/environmental/outdoors/garden/research.htm), NY State Dept of Health
 - [Lead Exposure from Backyard Chicken Eggs: A Public Health Risk?](https://pmc.ncbi.nlm.nih.gov/articles/PMC4141926/), PMC study article
 - [Safety tips for handling farm fresh eggs](https://extension.umn.edu/preserving-and-preparing/safety-tips-handling-farm-fresh-eggs), UMN Extension
-- [Publication : USDA ARS](https://www.ars.usda.gov/research/publications/publication/?seqNo115=423792)
+- [2025 review of backyard egg safety](https://www.ars.usda.gov/research/publications/publication/?seqNo115=423792), USDA Agricultural Research Service
 

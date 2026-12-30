@@ -1,0 +1,73 @@
+{
+ "steps": {
+  "title": "Check and test for lead",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Look for lead-risk spots",
+   "Keep hens off suspect soil",
+   "Get eggs tested for lead",
+   "Hold eggs from young children",
+   "Keep shells out of compost"
+  ],
+  "watch": {
+   "2": "Lead was more likely where hens spent time on soil with higher levels.",
+   "3": "Your hens won't necessarily warn you."
+  }
+ },
+ "decide": {
+  "title": "Bird flu check",
+  "intro": "Answer a few questions about your flock.",
+  "start": "sick_birds",
+  "nodes": {
+   "sick_birds": {
+    "q": "Are any birds sick or dying unexpectedly?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "call_vet"
+     },
+     {
+      "label": "No",
+      "next": "contact_check"
+     }
+    ]
+   },
+   "contact_check": {
+    "q": "Are you unsure whether your flock had contact with a known case?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes or not sure",
+      "next": "tracker"
+     },
+     {
+      "label": "No",
+      "next": "keep_care"
+     }
+    ]
+   },
+   "call_vet": {
+    "tone": "stop",
+    "tag": "Call a vet",
+    "title": "Set the eggs aside and call",
+    "text": "Set the eggs aside and call your state veterinarian. Ask whether anyone should eat them and whether your birds need testing.",
+    "cost": ""
+   },
+   "tracker": {
+    "tone": "warn",
+    "tag": "Check local cases",
+    "title": "Check confirmed cases",
+    "text": "You can see confirmed cases in your state on our bird flu tracker.",
+    "cost": ""
+   },
+   "keep_care": {
+    "tone": "ok",
+    "tag": "Routine egg care",
+    "title": "Keep normal egg care",
+    "text": "Salmonella precautions don't settle a bird flu question, so keep following the usual egg handling steps.",
+    "cost": ""
+   }
+  }
+ }
+}

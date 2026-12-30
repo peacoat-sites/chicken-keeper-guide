@@ -35,5 +35,3 @@ Winter production drops sharply, which raises your cost-per-dozen significantly 
 If your primary goal is financial savings, backyard chickens may disappoint you - especially once you factor in the upfront cost of a coop, waterers, feeders, and the time spent on daily care. The honest answer is that most people keep backyard chickens for reasons beyond economics: the quality and freshness of eggs, knowing exactly how their food is raised, the entertainment value of the birds, or the educational experience for children.
 
 When you account for those values, the math looks very different. A flock that costs $300 per year to maintain but produces high-quality eggs, reduces kitchen waste, and brings daily enjoyment to a family is a good investment for the right household.
-
-Ellen Barker has kept backyard chickens for over a decade and covers practical flock management at Chicken Keeper Guide.

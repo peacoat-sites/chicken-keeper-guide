@@ -33,5 +33,3 @@ This is why commercial operations replace hens annually, but backyard keepers of
 Egg production is directly tied to daylight hours. Hens need approximately 14-16 hours of light per day to maintain peak production. As days shorten in fall and winter, production drops significantly. Without any intervention, many flocks will lay at only 30-40 percent of their summer rate during the short days of December and January.
 
 Supplemental lighting is the most effective intervention. A simple incandescent or LED bulb on a timer, providing enough light to bring the coop to 14 hours of total light, can maintain near-peak production year-round. The light works best when added in the morning to extend the pre-dawn period rather than at dusk, as abrupt darkness helps hens settle to roost naturally.
-
-Ellen Barker has kept backyard chickens for over a decade and covers flock management, coop design, and egg production at Chicken Keeper Guide.

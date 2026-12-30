@@ -106,7 +106,7 @@ Here's the practical cleanup sequence:
 | Product | Use | Limitations |
 |---|---|---|
 | Corid (Amprolium) | Primary treatment | Depletes thiamine; don't give B vitamins during treatment |
-| Sulmet (Sulfadimethoxine) | Backup treatment | Longer withdrawal, harder on kidneys |
+| Di-Methox (sulfadimethoxine) | Backup treatment | Longer withdrawal, harder on kidneys |
 | Rooster Booster Poultry Cell | Supportive care | Not a treatment, use alongside Corid |
 | Agricultural lime | Environmental management | Doesn't kill oocysts directly |
 | Medicated chick starter | Prevention in young birds | Only effective for amprolium-susceptible strains |

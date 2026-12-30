@@ -43,9 +43,9 @@ enableEmoji = true
   trust_extra     = "Sources linked in every guide"
   impact_verification = ""
   impact_tracking_id  = ""
-  persona_name       = "Ellen Barker"
-  persona_title      = "Backyard Poultry Editor"
-  persona_bio        = "Ellen has kept backyard chickens for over a decade on her small hobby farm. She covers flock management, coop design, egg production, and chicken health from a hands-on owner’s perspective,  practical guidance from someone who has made every beginner mistake so you don’t have to."
+  persona_name       = "Chicken Keeper Guide Editorial Team"
+  persona_title      = "Editorial team"
+  persona_bio        = "Articles are drafted with AI writing tools from public sources and maintained by the site owner. See our editorial standards."
   disclaimer         = "This site shares general backyard poultry guidance drafted with AI tools from published sources. Consult a licensed veterinarian for diagnosis and treatment of sick birds. Local zoning and ordinance requirements for backyard flocks vary,  always check your local regulations."
 
 logo_text_1 = "Chicken"

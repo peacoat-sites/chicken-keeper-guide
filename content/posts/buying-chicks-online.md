@@ -12,7 +12,7 @@ faqs:
  - q: "Is it safe to ship chicks through the mail?"
    a: "Yes, with some caveats. Day-old chicks can survive 48-72 hours without food or water because they absorb the yolk before hatching. USPS Priority Mail Express is fast enough in most cases, but delays happen. Ordering in mild weather and arranging a post office pickup dramatically improves survival rates."
  - q: "What's the minimum number of chicks I can order?"
-   a: "Most major hatcheries like Meyer Hatchery allow orders of 3 chicks with a heat pack included. Murray McMurray has also moved toward small minimums in recent years. Avoid ordering fewer than 3 during cold months unless the hatchery specifically guarantees it with thermal packaging."
+   a: "It depends on the hatchery and the month. Meyer Hatchery ships as few as 3 standard chicks from April to November and 8 from December to March. Murray McMurray asks for 25 from January to March, 15 in April and 6 from May to September."
  - q: "How do I know if a hatchery is reputable?"
    a: "Check for NPIP certification first, which can be verified through the USDA APHIS website. Then look for clear refund or replacement policies for dead-on-arrival chicks. Reviews on BackyardChickens.com forums are useful here because people post real experiences, including the bad ones."
  - q: "What do I do if chicks arrive dead or dying?"
@@ -28,11 +28,11 @@ lastmod: 2026-07-08
 Ordering chicks online can feel reckless the first time. You pay $6 to $12 per chick, plus $30 or more in shipping, for birds you can't inspect, from a hatchery you've never visited, and they travel through the United States Postal Service. Most shipments arrive with chicks alive, alert, and loud, often at the local post office early in the morning, but some go badly wrong. Here's the real rundown.
 
 <div class="value-module">
- <div class="vm-head">Hatchery Comparison: Price, Minimums, Policies</div>
+ <div class="vm-head">Hatchery Comparison: Minimum Orders</div>
  <div class="vm-body">
- <p class="vm-intro">These five major online hatcheries differ significantly in minimum orders, shipping costs, and guarantee policies-factors that can swing your total cost by $50 or more.</p>
- <table><thead><tr><th>Hatchery</th><th>Typical Chick Price</th><th>Minimum Order</th><th>Shipping (Continental US)</th><th>Live Arrival Guarantee</th><th>Best For</th></tr></thead><tbody><tr><td>Murray McMurray</td><td>$4-$15</td><td>3 chicks (with heat pack)</td><td>$35-$50</td><td>Full refund or credit</td><td>Wide breed selection, heritage varieties</td></tr><tr><td>Meyer Hatchery</td><td>$4-$12</td><td>3 chicks (any season)</td><td>$30-$45</td><td>Refund or reship</td><td>Small orders, beginner-friendly policies</td></tr><tr><td>Cackle Hatchery</td><td>$3-$10</td><td>3 chicks (15 in cold months)</td><td>$25-$40</td><td>Credit toward next order</td><td>Budget-conscious, rare heritage breeds</td></tr><tr><td>Hoover's Hatchery</td><td>$3-$8</td><td>15 chicks (standard)</td><td>Often included in price</td><td>Refund or credit</td><td>Larger flocks, farm supply store stock</td></tr><tr><td>Greenfire Farms</td><td>$25-$100+</td><td>Varies by breed (often 6+)</td><td>$50-$75</td><td>Case-by-case</td><td>Rare imports, exhibition-quality genetics</td></tr></tbody></table>
- <p class="vm-note">General information for comparison, confirm specifics for your situation.</p>
+ <p class="vm-intro">Minimums change with the season because a fuller box of chicks stays warmer. These are for standard-size breeds, from each hatchery's own policy page.</p>
+ <table><thead><tr><th>Hatchery</th><th>Minimum order</th><th>Shipping or guarantee</th></tr></thead><tbody><tr><td><a href="https://www.meyerhatchery.com/pages/shipping-payment">Meyer Hatchery</a></td><td>3 chicks April to November, 8 December to March</td><td>$35 shipping for 3 to 24 chicks</td></tr><tr><td><a href="https://www.mcmurrayhatchery.com/faq.html">Murray McMurray</a></td><td>25 January to March, 15 April, 6 May to September</td><td>Live arrival and 48-hour livability guarantee</td></tr></tbody></table>
+ <p class="vm-note">Checked December 30, 2026. Confirm on the hatchery's page before you order.</p>
  </div>
 </div>
 
@@ -50,7 +50,7 @@ Not all hatcheries are the same, and this is where people make expensive mistake
 
 The big three that most people land on are Murray McMurray, Meyer Hatchery, and Cackle Hatchery. All three are NPIP-certified (National Poultry Improvement Plan), which means their flocks are tested for Pullorum-Typhoid and sometimes Avian Influenza. That certification actually matters. Ordering from a hatchery that isn't NPIP-listed is not advisable, and listings can be verified at the USDA APHIS website.
 
-Minimum order policies affect the actual cost more than most people expect. Murray McMurray dropped their minimums and now does 3 or more chicks on certain breeds, with heat packs included. Meyer lets you order as few as 3 chicks on most breeds. Cackle still leans toward larger minimums on some stock. This changes everything if you're a backyard keeper who wants 4 or 6 birds, not 25.
+Minimum order policies affect the actual cost more than most people expect. Murray McMurray [asks for 25 standard chicks early in the year](https://www.mcmurrayhatchery.com/faq.html), 15 in April and 6 from May to September. Meyer [ships as few as 3 from April to November](https://www.meyerhatchery.com/pages/shipping-payment). Cackle still leans toward larger minimums on some stock. This changes everything if you're a backyard keeper who wants 4 or 6 birds, not 25.
 
 Here's how the main options compare. Meyer is the strongest fit for small orders and breed selection, with low minimums and beginner-friendly policies. Before you buy, check recent customer service reviews and hatch-rate reports from any hatchery. Murray McMurray has a bigger catalog but pricing creeps higher, and the website can be hard to use during spring when half the dates are sold out. Cackle deserves consideration for heritage breeds at slightly lower price points. Greenfire operates in a totally different category, basically luxury heritage birds, with prices that match.
 

@@ -22,10 +22,7 @@ If you picked up baby chicks from a feed store or hatchery this spring, you need
 | Salmonella Strain | Confirmed Cases | Antibiotic Resistance Profile | Severity Note |
 | --- | --- | --- | --- |
 | Saintpaul | 133 | Ampicillin, ceftriaxone, ciprofloxacin, fosfomycin | Largest problem strain; fosfomycin resistance particularly concerning |
-| Enteritidis | Part of 513 total | Not specified in article | - |
-| Indiana | Part of 513 total | Not specified in article | - |
-| Infantis | Part of 513 total | Not specified in article | - |
-| Mbandaka | Part of 513 total | Not specified in article | - |
+| Enteritidis, Indiana, Infantis and Mbandaka | 380 together | Some strains resist fosfomycin | - |
 | **Total Outbreak** | **513 cases across 42 states + 1 territory** | **Multiple drug-resistant strains** | **53 hospitalizations, 1 death (Washington state)** |
 
 Five Salmonella strains are involved in this outbreak: Enteritidis, Indiana, Infantis, Mbandaka, and Saintpaul. Saintpaul is the biggest problem with 133 confirmed cases on its own. That name might not mean much to most backyard keepers, but it matters to doctors, because when whole genome sequencing was run on outbreak samples, the results showed predicted resistance to ampicillin, ceftriaxone, and ciprofloxacin. Those are frontline antibiotics, the drugs your child's pediatrician would reach for first if they were seriously ill. Some strains are also showing resistance to fosfomycin, which is genuinely a last-resort drug. That's not a phrase that gets used casually in medicine.

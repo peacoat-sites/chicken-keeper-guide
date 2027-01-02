@@ -87,7 +87,7 @@ Lice live on the bird, not in the walls, so treating hens matters far more than 
 
 - Bag up all the litter and nest material on day 0, and again on day 10.
 - Leave crates, carriers and spare feeders empty for at least two weeks, or wash them.
-- Refill the nest boxes with fresh material. [Liner-style nesting pads on Amazon](https://www.amazon.com) can be swapped out easily (our site may earn a commission).
+- Refill the nest boxes with fresh material. Liner-style nesting pads can be swapped out easily.
 
 ## Keep Lice From Coming Back
 

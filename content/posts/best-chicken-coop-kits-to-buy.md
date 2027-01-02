@@ -23,7 +23,7 @@ author: "Chicken Keeper Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:45:00Z
 ---
 Many chicken coop kits look fine in the box and fall apart inside two winters. Thin panels, weak hardware, and unsealed wood are the usual causes. Before you buy, check the panel thickness, the type of wire on the windows and run, and the latches. Those three details tell you more than the photos do. Here is how to avoid the common failures.
 
@@ -33,7 +33,7 @@ If you're reading this, you're probably somewhere between "I just ordered my chi
   <div class="vm-head">Kit Coop Comparison by Real Capacity</div>
   <div class="vm-body">
     <p class="vm-intro">Here's how popular kit coops stack up when you apply honest 4 sq ft/bird interior standards instead of marketing claims.</p>
-    <table><thead><tr><th>Coop Model</th><th>Price Range</th><th>Interior Sq Ft</th><th>Marketed Capacity</th><th>Realistic Capacity</th><th>Run Sq Ft</th><th>Hardware Cloth?</th><th>Assembly Time</th><th>Best For</th></tr></thead><tbody><tr><td>Pets Imperial Clarence</td><td>$350-$400</td><td>12-14</td><td>5-6 birds</td><td>3-4 birds</td><td>24</td><td>Yes</td><td>2-3 hrs</td><td>Beginners, small flocks</td></tr><tr><td>OverEZ Medium</td><td>$600-$700</td><td>24</td><td>10 birds</td><td>5-6 birds</td><td>None included</td><td>Yes</td><td>1-2 hrs</td><td>Expandable setups</td></tr><tr><td>Producers Pride Defender</td><td>$400-$500</td><td>16</td><td>6-8 birds</td><td>4 birds</td><td>32</td><td>No (chicken wire)</td><td>3-4 hrs</td><td>Budget with upgrades planned</td></tr><tr><td>Omlet Eglu Cube</td><td>$900-$1,100</td><td>11</td><td>6-10 birds</td><td>2-3 birds</td><td>36 (extendable)</td><td>Yes (welded mesh)</td><td>30 min</td><td>Predator-heavy areas, easy cleaning</td></tr><tr><td>Costco Kirkland Coop</td><td>$250-$300</td><td>8-10</td><td>4-6 birds</td><td>2 birds</td><td>16</td><td>No</td><td>2-3 hrs</td><td>Temporary or seasonal use</td></tr><tr><td>Pawhut 114" Wooden Coop</td><td>$280-$350</td><td>10</td><td>4-6 birds</td><td>2-3 birds</td><td>20</td><td>No</td><td>3-4 hrs</td><td>Mild climates only</td></tr></tbody></table>
+    <table><thead><tr><th>Coop Model</th><th>Price Range</th><th>Interior Sq Ft</th><th>Marketed Capacity</th><th>Realistic Capacity</th><th>Run Sq Ft</th><th>Hardware Cloth?</th><th>Assembly Time</th><th>Best For</th></tr></thead><tbody><tr><td>Pets Imperial Clarence</td><td>$350-$400</td><td>12-14</td><td>5-6 birds</td><td>3-4 birds</td><td>24</td><td>Yes</td><td>2-3 hrs</td><td>Beginners, small flocks</td></tr><tr><td>OverEZ Medium</td><td>$600-$700</td><td>24</td><td>10 birds</td><td>5-6 birds</td><td>None included</td><td>Yes</td><td>1-2 hrs</td><td>Expandable setups</td></tr><tr><td>Producers Pride Defender</td><td>$400-$500</td><td>16</td><td>6-8 birds</td><td>4 birds</td><td>32</td><td>No (chicken wire)</td><td>3-4 hrs</td><td>Budget with upgrades planned</td></tr><tr><td>Omlet Eglu Cube</td><td>$900-$1,100</td><td>11</td><td>6-10 birds</td><td>2-3 birds</td><td>36 (extendable)</td><td>Yes (welded mesh)</td><td>30 min</td><td>Predator-heavy areas, easy cleaning</td></tr><tr><td>Pawhut 114" Wooden Coop</td><td>$280-$350</td><td>10</td><td>4-6 birds</td><td>2-3 birds</td><td>20</td><td>No</td><td>3-4 hrs</td><td>Mild climates only</td></tr></tbody></table>
     <p class="vm-note">General information for comparison, confirm specifics for your situation.</p>
   </div>
 </div>
@@ -81,8 +81,6 @@ If you want more than 8 birds: seriously consider building or buying a converted
 For anything over 10 birds, building or converting is almost always smarter financially within two years. The 20-bird kit coops exist, but they're a constant maintenance project and the ventilation and structural integrity don't hold up at that scale.
 
 The right kit coop, reinforced properly and sized honestly, will serve you well for years. Just go in knowing that "some assembly required" always means more than the box implies, and "holds 6 chickens" almost never does.
-
-*By Maria Vasquez*
 
 ## Further reading
 

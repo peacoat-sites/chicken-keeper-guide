@@ -25,7 +25,9 @@ author_title: "Editorial team"
 author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-You go out to the coop on a Tuesday morning with your coffee, same as always, and one of your hens is just standing there. Not eating. Puffed up like a ball. Tail down. Every experienced chicken keeper knows that sick-bird posture, and if you're seeing it for the first time, your stomach drops. The problem is what comes next: you search online, you find seventeen different possibilities ranging from "she's a little cold" to "your whole flock is about to die," and you close the laptop more confused than when you opened it. That's what this article is for. It cuts through the noise to cover what's actually likely to be wrong, what you can do about it today, and when you need a vet.
+The most common backyard chicken problems are respiratory infections, coccidiosis, mites and lice, crop trouble and egg-laying problems. If a hen is puffed up, not eating and standing apart, separate her from the flock first. Then match what you see to the table below.
+
+Rattling breath, bloody droppings and a hen that strains without laying are the urgent ones. The table lists the likely causes and what to do first, and the sections after it cover each problem and when to call a vet.
 
 ---
 
@@ -102,7 +104,7 @@ When you find a bird that's "off," don't panic. Work through this systematically
 
 **Step 5: Take her temperature if possible.** A chicken's normal temperature is 104 to 107 degrees Fahrenheit. A significantly low temperature in a sick bird is serious.
 
-**Step 7: Decide on action.** Some things, mild respiratory symptoms, early coccidiosis, mites, you can handle at home confidently. Others, egg binding that won't resolve, suspected Marek's, severe neurological symptoms, need a poultry vet. Not every vet sees chickens. Find an avian vet or farm vet with poultry experience before you're in crisis mode.
+**Step 6: Decide on action.** Some things, mild respiratory symptoms, early coccidiosis, mites, you can handle at home confidently. Others, egg binding that won't resolve, suspected Marek's, severe neurological symptoms, need a poultry vet. Not every vet sees chickens. Find an avian vet or farm vet with poultry experience before you're in crisis mode.
 
 ---
 

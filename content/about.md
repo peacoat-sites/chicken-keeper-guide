@@ -2,9 +2,9 @@
 title: "About Chicken Keeper Guide"
 hide_title: true
 date: 2026-05-18
-lastmod: 2026-12-18
+lastmod: 2027-01-01
 draft: false
-description: "What Chicken Keeper Guide covers, who writes it and how articles are produced."
+description: "What Chicken Keeper Guide covers, who runs it and how articles are produced."
 layout: "about-page"
 ---
 
@@ -12,7 +12,11 @@ layout: "about-page"
 
 Chicken Keeper Guide is a practical resource for backyard and homestead flocks: breeds, coops, feed, egg production and flock health.
 
-## Who writes here
+## Who runs this site
+
+Chicken Keeper Guide is owned and run by Stephen Brenish, who is responsible for everything published here: choosing topics, the tools and data pages, the editorial process, and fixing errors readers report. Articles are not reviewed by a veterinarian, so call one if a bird is seriously ill.
+
+## Who writes here
 
 Every article is published under one byline, the Chicken Keeper Guide Editorial Team. The site does not use individual author personas or author photos. [See all articles and how the team works](/editorial-team/).
 

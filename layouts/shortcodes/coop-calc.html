@@ -46,6 +46,8 @@
       </label>
     </div>
 
+    <p id="cc-msg" role="alert" style="display:none;margin:0">Enter a whole number of chickens, 1 or more.</p>
+
     <div class="cc-results" id="cc-results">
       <div class="rc"><span class="rl">Min. Coop Interior</span><span class="rv" id="cc-min-coop">—</span><span class="rs">sq ft</span></div>
       <div class="rc"><span class="rl">Recommended Coop</span><span class="rv" id="cc-rec-coop">—</span><span class="rs">sq ft</span></div>
@@ -56,7 +58,7 @@
     </div>
 
     <div class="cc-callout">
-      <b>Rule of thumb:</b> Allow 4 sq ft per bird inside the coop and 10 sq ft per bird in the outdoor run. More space means less stress, lower disease risk, and better egg production.
+      <b>Rule of thumb:</b> For standard hens, allow 4 sq ft per bird inside the coop. In the run, 8 sq ft per bird is the minimum and 10 is better. More space means less stress, lower disease risk, and better egg production.
     </div>
 
     <p class="cc-note">⚠️ Local zoning may limit flock size. Check your municipal regulations before expanding your flock. These are minimum recommendations. More space is always better.</p>
@@ -69,7 +71,11 @@
   var runSqft    = {bantam:4, standard:8, large:10};
 
   function calc(){
-    var n       = Math.max(1, parseInt(document.getElementById('cc-num').value)||6);
+    var n       = Number(document.getElementById('cc-num').value);
+    var ok      = Number.isInteger(n) && n >= 1 && n <= 10000;
+    document.getElementById('cc-msg').style.display = ok ? 'none' : 'block';
+    document.getElementById('cc-results').style.display = ok ? '' : 'none';
+    if(!ok) return;
     var breed   = document.getElementById('cc-breed').value;
     var style   = document.getElementById('cc-style').value;
     var climate = document.getElementById('cc-climate').value;

@@ -23,7 +23,7 @@ author: "Chicken Keeper Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Chicken Keeper Guide Editorial Team is the single byline for every article on Chicken Keeper Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:45:00Z
 ---
 Most new chicken keepers walk into a feed store for the first time, stare at a wall of bags labeled "starter," "grower," "layer," "flock raiser," and "finisher," and leave with whatever has the prettiest rooster on the label. It happens more than you'd think. The wrong feed won't always cause an obvious crisis right away, but over months it'll show up as poor egg production, weak shells, slow growth, rough feathering, and birds that just look tired. Understanding what's actually in those bags is one of the most practical moves you can make for your flock.
 
@@ -31,31 +31,35 @@ Most new chicken keepers walk into a feed store for the first time, stare at a w
 
 Chicken feed isn't just grain. Commercial poultry feed is a formulated blend built to hit specific nutritional targets based on the bird's age and purpose. The core usually comes down to corn, soybean meal, wheat middlings, and a vitamin/mineral premix. Some feeds throw in limestone for calcium, fish meal or dried insects for extra protein, and synthetic methionine, an amino acid chickens can't make in sufficient quantities on their own.
 
-The key numbers on any feed label: protein percentage, calcium percentage, and phosphorus percentage. Layer feed typically runs 16% protein and around 3.5-4% calcium. Chick starter runs 18-22% protein and minimal calcium, usually under 1%. Those gaps aren't arbitrary. Excess calcium in young birds can wreck their kidneys before the organs are developed enough to handle it. Laying hens that don't get enough protein end up with shabby feathers and drops in egg output. The numbers actually matter.
+The key numbers on any feed label: protein percentage, calcium percentage, and phosphorus percentage. Layer feed typically runs 16-18% protein and around 3.5-4.5% calcium. Chick starter runs about 20% protein and about 1% calcium. Those gaps aren't arbitrary. Excess calcium in young birds can wreck their kidneys before the organs are developed enough to handle it. Laying hens that don't get enough protein end up with shabby feathers and drops in egg output. The numbers actually matter.
 
 Feed also comes in different physical forms. Crumbles are pellets broken into smaller pieces, sized for younger birds. Pellets are compressed cylinders, usually about half an inch long, and waste less than other forms. Mash is finely ground and uncompressed, the oldest option, and chickens pick through it, flinging the parts they don't want. Most experienced keepers go pellets for adult birds.
 
 ## Breaking Down the Feed Types by Life Stage
 
-| Feed Type | Life Stage | Protein % | Calcium % | Purpose |
+| Feed type | Age | Protein | Calcium | Use |
 | --- | --- | --- | --- | --- |
-| Chick Starter | 0-8 weeks | 18-22% | <1% | High protein, minimal calcium for young chicks |
-| Grower/Developer | 8-18 weeks | 16-18% | Low | Transition phase between starter and layer |
-| Layer Feed | 18+ weeks or when laying | 16% | 3.5-4% | Ongoing egg production in laying hens |
-| Flock Raiser/All-Flock | Mixed ages & types | 20% | ~1% | Single feed for roosters, hens, meat birds, waterfowl |
-| Broiler Finisher | 0-10 weeks (meat birds) | 22-24% | High | Maximum weight gain for fast-growing breeds |
+| Chick starter | 1-6 weeks | 20% | 1% | Young laying-breed chicks |
+| Grower | 7-18 weeks | 17% | 0.95% | Pullets before they lay |
+| Layer feed | 19 weeks on, once laying | 16-18% | 3.5-4.5% | Hens in egg production |
+| All-flock (flock raiser) | Mixed ages | 20% | 0.8-1.3% | Mixed flocks, with oyster shell on the side for layers |
+| Broiler starter | 1-3 weeks | 22% | 0.95% | Meat chicks |
+| Broiler grower | 4-6 weeks | 20% | 0.9% | Growing meat birds |
+| Broiler finisher | 7 weeks on | 18% | 0.85% | Meat birds near processing |
+
+These are typical values from the [University of Georgia's backyard flock guide](https://fieldreport.caes.uga.edu/publications/C954/nutrition-for-the-backyard-flock/). The all-flock row is one brand's label, [Purina Flock Raiser](https://www.purinamills.com/chicken-feed/products/detail/purina-flock-raiser). Brands differ, so go by the tag on your bag.
 
 This is where most people get lost.
 
-**Chick Starter (0-8 weeks):** High protein, usually 18-22%, with zero added calcium. Medicated versions contain amprolium to prevent coccidiosis, a protozoan infection that kills young chicks. Non-medicated starter works fine if your chicks were vaccinated at the hatchery. Using medicated feed on vaccinated chicks won't hurt them, but it partially undermines the vaccine. If you ordered from a hatchery that vaccinates by default, ask before you buy medicated feed.
+**Chick Starter (first 6 weeks or so):** High protein, about 20%, with only about 1% calcium. Medicated versions contain amprolium to prevent coccidiosis, a protozoan infection that kills young chicks. Non-medicated starter works fine if your chicks were vaccinated at the hatchery. Using medicated feed on vaccinated chicks won't hurt them, but it partially undermines the vaccine. If you ordered from a hatchery that vaccinates by default, ask before you buy medicated feed.
 
-**Grower or Developer Feed (8-18 weeks):** Protein dips to around 16-18%, calcium stays low. This is the awkward teenager phase. Some keepers skip it and just extend starter, which works. Others use flock raiser style feed through this phase and beyond.
+**Grower or Developer Feed (about 7-18 weeks):** Protein dips to around 17%, and calcium stays near 1%. This is the awkward teenager phase. Some keepers skip it and just extend starter, which works. Others use flock raiser style feed through this phase and beyond.
 
-**Layer Feed (18 weeks and up, or when laying begins):** This is what most backyard keepers know best. Protein sits around 16%, calcium jumps to 3.5-4%, and it's built for ongoing egg production. Don't start layer feed too early. Pullets fed layer feed before they lay are getting calcium their kidneys can't process yet.
+**Layer Feed (when laying begins, often around 19 weeks):** This is what most backyard keepers know best. Protein sits around 16-18%, calcium jumps to 3.5-4.5%, and it's built for ongoing egg production. Don't start layer feed too early. Pullets fed layer feed before they lay are getting calcium their kidneys can't process yet.
 
 **Flock Raiser or All-Flock Feed:** 20% protein with moderate calcium, usually around 1%. It's designed to feed mixed flocks: roosters, hens of various ages, meat birds, ducks, turkeys all in one go. Use flock raiser with laying hens, and you'll need to offer oyster shell separately in a free-choice container so they self-regulate calcium. This system is more flexible and less stressful than juggling multiple feed types, because one feed and one side dish of oyster shell covers chicks, roosters, and laying hens alike.
 
-**Meat Bird Feed / Broiler Finisher:** High protein, high calories, for Cornish Cross or similar fast-growing breeds. Protein often hits 22-24% in starter and stays high throughout. The goal is maximum weight gain in 8-10 weeks, so the nutritional profile looks nothing like laying bird feed. Don't use this on backyard layers unless the goal is some very round chickens.
+**Meat Bird Feed:** For Cornish Cross or similar fast-growing breeds. Protein starts around 22% and steps down to about 18% in the finisher. Calcium stays under 1%, far below layer feed, so don't swap one for the other. The goal is fast weight gain. Don't use this on backyard layers unless the goal is some very round chickens.
 
 ## Organic, Non-GMO, and Specialty Feed Options
 
@@ -91,24 +95,11 @@ Most backyard keepers use free-choice feeders, keeping them filled. This works f
 
 ---
 
-## Comparison Table: Feed Types at a Glance
-
-| Feed Type | Age/Use | Protein % | Calcium % | Notes |
-|---|---|---|---|---|
-| Chick Starter (Medicated) | 0-8 weeks | 18-22% | < 1% | Contains amprolium; skip if vaccinated |
-| Chick Starter (Non-medicated) | 0-8 weeks | 18-22% | < 1% | Use with vaccinated chicks |
-| Grower/Developer | 8-18 weeks | 16-18% | < 1% | Bridge between starter and layer |
-| Layer Feed | 18 weeks+ | 15-18% | 3.5-4% | Standard for laying hens |
-| Flock Raiser/All-Flock | All ages | 18-20% | ~1% | Add oyster shell free-choice for layers |
-| Broiler/Meat Bird | 0-8+ weeks | 22-24% | 1-2% | High calorie, fast growth |
-| Fermented Feed | Any age | Varies | Varies | DIY; improves gut health, reduces waste |
-
----
-
 Get the life-stage match right. Keep your feed fresh. Don't overdo the scratch. You're already ahead of most people. Pair solid feed management with good [coop ventilation](/chicken-coop-ventilation/) and a smart setup from the start, and your birds will show it. Better feathers, more energy, better egg production. Feed is probably the most controllable variable you have.
 
 ## Further reading
 
+- [Nutrition for the Backyard Flock (University of Georgia Extension)](https://fieldreport.caes.uga.edu/publications/C954/nutrition-for-the-backyard-flock/)
 - [Basic Poultry Nutrition (Cooperative Extension)](https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/basic-poultry-nutrition/)
 - [Feeding Chickens for Egg Production in Small and Backyard Flocks (Cooperative Extension)](https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/feeding-chickens-for-egg-production/)
 

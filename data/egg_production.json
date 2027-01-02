@@ -1,70 +1,90 @@
 {
-  "breeds": {
-    "Leghorn": {
-      "annual_eggs": 320,
-      "color": "white",
-      "size": "medium",
-      "description": "Best layers, extremely productive"
+  "source": "The Livestock Conservancy, Heritage Chicken Breed Comparison Chart (2026)",
+  "source_url": "https://livestockconservancy.org/wp-content/uploads/2026/03/PickaBreedChickens2026.pdf",
+  "breeds": [
+    {
+      "breed": "Leghorn (non-industrial)",
+      "annual_eggs": "250 to 300",
+      "color": "White",
+      "climate": "Hot to moderate",
+      "sits": "No"
     },
-    "Rhode Island Red": {
-      "annual_eggs": 260,
-      "color": "brown",
-      "size": "large",
-      "description": "Reliable, cold-hardy"
+    {
+      "breed": "Australorp",
+      "annual_eggs": "About 250",
+      "color": "Brown",
+      "climate": "Hot and cold",
+      "sits": "Yes"
     },
-    "Araucana": {
-      "annual_eggs": 250,
-      "color": "blue/green",
-      "size": "medium",
-      "description": "Unique egg color, friendly"
+    {
+      "breed": "Dominique",
+      "annual_eggs": "230 to 275",
+      "color": "Brown",
+      "climate": "Any climate",
+      "sits": "Varies"
     },
-    "Sussex": {
-      "annual_eggs": 250,
-      "color": "brown",
-      "size": "large",
-      "description": "Curious, active foragers"
+    {
+      "breed": "Hamburg",
+      "annual_eggs": "200 to 225",
+      "color": "White",
+      "climate": "Any climate",
+      "sits": "No"
     },
-    "Australorp": {
-      "annual_eggs": 250,
-      "color": "brown",
-      "size": "large",
-      "description": "Calm, broody tendency"
+    {
+      "breed": "Polish",
+      "annual_eggs": "200 or more",
+      "color": "White",
+      "climate": "Hot and cold, not extremes",
+      "sits": "No"
     },
-    "Wyandotte": {
-      "annual_eggs": 240,
-      "color": "brown",
-      "size": "large",
-      "description": "Cold-hardy, broody"
+    {
+      "breed": "Araucana",
+      "annual_eggs": "About 200",
+      "color": "Blue",
+      "climate": "Hot and cold",
+      "sits": "Yes"
     },
-    "Buff Orpington": {
-      "annual_eggs": 200,
-      "color": "brown",
-      "size": "large",
-      "description": "Friendly, broody, dual-purpose"
+    {
+      "breed": "Sussex",
+      "annual_eggs": "About 200",
+      "color": "Tan to brown",
+      "climate": "Hot and cold",
+      "sits": "Yes"
     },
-    "Silkie": {
-      "annual_eggs": 150,
-      "color": "cream",
-      "size": "small",
-      "description": "Broody, great mothers, fluffy"
+    {
+      "breed": "Delaware",
+      "annual_eggs": "150 to 200",
+      "color": "Brown",
+      "climate": "Hot and cold",
+      "sits": "Yes"
     },
-    "Polish": {
-      "annual_eggs": 200,
-      "color": "white",
-      "size": "medium",
-      "description": "Ornamental, flighty"
+    {
+      "breed": "Jersey Giant",
+      "annual_eggs": "175 to 185",
+      "color": "Brown",
+      "climate": "Cooler climates",
+      "sits": "Yes"
+    },
+    {
+      "breed": "Dorking",
+      "annual_eggs": "About 150",
+      "color": "White",
+      "climate": "Any climate",
+      "sits": "Yes"
+    },
+    {
+      "breed": "Buckeye",
+      "annual_eggs": "120 to 150",
+      "color": "Brown",
+      "climate": "Cold, adapts to heat",
+      "sits": "Varies"
+    },
+    {
+      "breed": "Cochin",
+      "annual_eggs": "Up to 140",
+      "color": "Brown",
+      "climate": "Cold",
+      "sits": "Yes"
     }
-  },
-  "peak_production_years": "1-2",
-  "annual_decline": "8-10%",
-  "cold_hardy_best": [
-    "Leghorn",
-    "Rhode Island Red",
-    "Wyandotte"
-  ],
-  "broodiness_high": [
-    "Buff Orpington",
-    "Silkie",
-    "Wyandotte"
   ]
 }

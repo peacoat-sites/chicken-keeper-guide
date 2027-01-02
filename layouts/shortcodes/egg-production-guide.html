@@ -1,11 +1,12 @@
-<div class="egg-production-guide">
+<div class="egg-production-guide" style="overflow-x:auto">
 {{- $data := site.Data.egg_production -}}
 <table style="width:100%; border-collapse:collapse; font-size:0.9em;">
-<thead><tr style="background:#f5f5f5;"><th style="padding:8px; border:1px solid #ddd;">Breed</th><th style="padding:8px; border:1px solid #ddd;">Annual Eggs</th><th style="padding:8px; border:1px solid #ddd;">Egg Color</th><th style="padding:8px; border:1px solid #ddd;">Size</th><th style="padding:8px; border:1px solid #ddd;">Notes</th></tr></thead>
+<thead><tr><th style="padding:8px; border:1px solid #ddd;">Breed</th><th style="padding:8px; border:1px solid #ddd;">Eggs per year</th><th style="padding:8px; border:1px solid #ddd;">Egg color</th><th style="padding:8px; border:1px solid #ddd;">Best climate</th><th style="padding:8px; border:1px solid #ddd;">Sits on eggs?</th></tr></thead>
 <tbody>
-{{- range $breed, $data := $data.breeds }}
-<tr><td style="padding:8px; border:1px solid #ddd;"><strong>{{ $breed }}</strong></td><td style="padding:8px; border:1px solid #ddd; text-align:center;"><strong>{{ $data.annual_eggs }}</strong></td><td style="padding:8px; border:1px solid #ddd;">{{ $data.color }}</td><td style="padding:8px; border:1px solid #ddd;">{{ $data.size }}</td><td style="padding:8px; border:1px solid #ddd;">{{ $data.description }}</td></tr>
+{{- range $data.breeds }}
+<tr><td style="padding:8px; border:1px solid #ddd;"><strong>{{ .breed }}</strong></td><td style="padding:8px; border:1px solid #ddd;"><strong>{{ .annual_eggs }}</strong></td><td style="padding:8px; border:1px solid #ddd;">{{ .color }}</td><td style="padding:8px; border:1px solid #ddd;">{{ .climate }}</td><td style="padding:8px; border:1px solid #ddd;">{{ .sits }}</td></tr>
 {{- end }}
 </tbody>
 </table>
+<p style="font-size:0.85em">Source: <a href="{{ $data.source_url }}">{{ $data.source }}</a></p>
 </div>
